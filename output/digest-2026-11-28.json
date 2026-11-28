@@ -1,0 +1,173 @@
+{
+  "digest": {
+    "headline": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
+    "tldr": "Today's digest covers 15 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy (InfoQ). Magi2: Try the MAGI-2 AI Video Generator with Synced Audio in Your Browser (Dev.to AI). One Permission Policy for Every AI Agent Action: Allow, Hold or Block (Dev.to AI). How are you protecting action-taking AI agents from prompt injection? (Dev.to AI). How to Test LLM State Tracking With a StateBench-Style Deployment Log (Towards Data Science)."
+      },
+      {
+        "title": "Salesforce & AWS",
+        "body": "AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts (InfoQ)."
+      },
+      {
+        "title": "Other Tech",
+        "body": "Code Mode vs. Tool Calling Benchmarks Find a 16-Tool Crossover (Towards Data Science)."
+      }
+    ],
+    "key_takeaway": "Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans. By Daniel Dominguez"
+  },
+  "articles": [
+    {
+      "id": "e2f40955eb74",
+      "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
+      "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans. By Daniel Dominguez",
+      "source": "InfoQ",
+      "published": "2026-11-28T10:08:00+00:00",
+      "score": 4.38,
+      "image": "https://res.infoq.com/news/2026/11/anthropic-claude-ship/en/headerimage/header-1795792564565.jpg"
+    },
+    {
+      "id": "3cf10f24ce24",
+      "title": "Magi2: Try the MAGI-2 AI Video Generator with Synced Audio in Your Browser",
+      "url": "https://dev.to/magi2app/magi2-try-the-magi-2-ai-video-generator-with-synced-audio-in-your-browser-ogf",
+      "summary": "I recently launched Magi2, a browser workspace for trying MAGI-2, a unified audio-video AI model from Sand.ai, without needing a local GPU. Here is a quick overview of what it does and who it is for.\n\n\n  \n  \n  What is MAGI-2?\n\n\nMAGI-2 is a frontier audio-video generation model built on a single-stream sparse Mixture-of-Experts architecture called MagiMoE (about 480 billion total parameters, 28 billion active per token). Instead of generating video first and adding sound later, it produces cinematic video and synchronized native audio in one forward pass: dialogue with lip-sync, foley, ambient ",
+      "source": "Dev.to AI",
+      "published": "2026-11-28T15:48:39+00:00",
+      "score": 4.1,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx0a2qqmwf6768s9sbsay.png"
+    },
+    {
+      "id": "9ec686e1e1a1",
+      "title": "One Permission Policy for Every AI Agent Action: Allow, Hold or Block",
+      "url": "https://dev.to/bugbountybeyond/one-permission-policy-for-every-ai-agent-action-allow-hold-or-block-4kjh",
+      "summary": "In the last six labs, AI agents were tricked by a resume, a receipt image, a poisoned memory, another agent, a web page and their own made-up answers. Every time, the model proposed something bad and the app ran it.\n\nThis lab gives one agent all of those powers: it reads pages, remembers things, sends email and updates accounts. Then it puts one permission policy between the model and every tool. The model proposes, and code decides: ALLOW, HOLD (the user approves it) or BLOCK.\n\n  \n  \n\n\n\n  \n  \n  The four questions\n\n\n\n\n\nQuestion\nRule\n\n\n\n\n\nWho is this for? (identity)\nActions only touch the signe",
+      "source": "Dev.to AI",
+      "published": "2026-11-28T15:49:56+00:00",
+      "score": 4.0,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fusinha79%2Fhack-it-then-fix-it%2F7bcccf10e996f5094104d5a4335b4220822df41e%2Fthumbs%2Fep15_thumb_A.jpg"
+    },
+    {
+      "id": "74e8576cc949",
+      "title": "How are you protecting action-taking AI agents from prompt injection?",
+      "url": "https://dev.to/izgorodin/how-are-you-protecting-action-taking-ai-agents-from-prompt-injection-2n1o",
+      "summary": "I would answer it with a rule set before the run: an agent takes instructions only from text chosen in advance, and everything a tool returns is data, error messages included. In a client that means parsing each tool result against the schema it expects and either dropping the fields addressed to the model or showing them to the user. Error messages are where I would look first now. On 24 November a developer in r/ClaudeCode published what Notion's official MCP server sends back when a workspace runs out of its hourly SQL query allowance, and most of the instruction is in the error.\n\nThe tool ",
+      "source": "Dev.to AI",
+      "published": "2026-11-28T15:47:00+00:00",
+      "score": 3.89,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwcfymu7ava7c6rjs5i81.png"
+    },
+    {
+      "id": "dde2a9be48e8",
+      "title": "How to Test LLM State Tracking With a StateBench-Style Deployment Log",
+      "url": "https://towardsdatascience.com/how-to-test-llm-state-tracking-with-a-statebench-style-deployment-log/",
+      "summary": "Nine promotion histories, a Python replay, and a four-variant prompt with an UNKNOWN option show whether a release assistant tracks state or just reads the last line.\nThe post How to Test LLM State Tracking With a StateBench-Style Deployment Log appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-11-28T13:00:00+00:00",
+      "score": 3.64,
+      "image": null
+    },
+    {
+      "id": "e864b5a6c821",
+      "title": "AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts",
+      "url": "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "AWS recently introduced Account Access Manager to centrally assign workforce users and groups to existing IAM roles across an organization, preserving custom trust policies and ABAC configurations while improving individual identity attribution and auditability. By Renato Losio",
+      "source": "InfoQ",
+      "published": "2026-11-28T07:57:00+00:00",
+      "score": 3.56,
+      "image": "https://res.infoq.com/news/2026/11/aws-centralized-workforce-access/en/headerimage/generatedHeaderImage-1794557351701.jpg"
+    },
+    {
+      "id": "b0392de566ce",
+      "title": "A Korean indie app market reached 878 services in 5 days. The numbers are about distribution, not building.",
+      "url": "https://dev.to/cpcai_studio/a-korean-indie-app-market-reached-878-services-in-5-days-the-numbers-are-about-distribution-not-2be6",
+      "summary": "Shipping stopped being the hard part.\n\nWith AI coding tools, a solo builder can put a working web app online in a week that would have taken a small team a quarter two years ago. What did not get faster is the step after that: getting anyone to open it. App stores are saturated, launch posts disappear in a day, and a product with no audience competes with a million others for the same search box.\n\nThat gap is what a small Korean marketplace called BlackMango (검은망고, mangomarket.ai.kr) is built around. It opened on November 24, 2026, and five days later it had 878 services listed. I went through",
+      "source": "Dev.to AI",
+      "published": "2026-11-28T15:47:02+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "0e526719b4fc",
+      "title": "Route reasoning models to work you can check",
+      "url": "https://dev.to/conorbronsdon/route-reasoning-models-to-work-you-can-check-2jam",
+      "summary": "Send a task to a reasoning model when you can try several tactics and check which one worked; that is the clearest case in Dan Klein's account. Without that check, keep the standard model unless a test on your own tasks shows the extra pass pays off in quality, latency, and cost. If a checked solve is already stored, return the stored result and skip a fresh solve.\n\nDan Klein, co-founder and CTO of Scaled Cognition and a professor of computer science at UC Berkeley, talked through when trying several tactics beats a baseline, and when practice should replace solving from scratch, on Chain of T",
+      "source": "Dev.to Programming",
+      "published": "2026-11-28T15:30:06+00:00",
+      "score": 3.48,
+      "image": null
+    },
+    {
+      "id": "34533da17344",
+      "title": "From Testnet to Mainnet: iBird's Journey to Production on Hedera",
+      "url": "https://dev.to/iassets/from-testnet-to-mainnet-ibirds-journey-to-production-on-hedera-nkc",
+      "summary": "Follow iBird's technical journey from Hedera testnet to mainnet launch. Learn about the challenges, optimizations, and infrastructure decisions that enabled a production-ready decentralized social media platform.\n\n\n  \n  \n  The Testnet Foundation: Building on Solid Ground\n\n\nWhen we began building iBird, the choice was clear: start on Hedera testnet to validate the architecture before committing to mainnet costs. Unlike other blockchain networks where testnet and mainnet behave differently, Hedera's testnet mirrors mainnet performance exactly — same throughput, same 3-second finality, same conse",
+      "source": "Dev.to Programming",
+      "published": "2026-11-28T15:30:02+00:00",
+      "score": 3.48,
+      "image": null
+    },
+    {
+      "id": "0596e5f7efe1",
+      "title": "Docs Changelog and Release Notes: What to Write and When",
+      "url": "https://dev.to/jeff_pdc/docs-changelog-and-release-notes-what-to-write-and-when-po4",
+      "summary": "Quick answer: A changelog and release notes are two artifacts built from the same set of changes, not one document with two names. The changelog is a dated, reverse-chronological record of every user-facing change, kept for reference. Release notes are a curated story for one release that explains what shipped, why it matters, and what the reader has to do. Most teams need both, and the entries should line up with semantic versioning.\n\n\n  \n  \n  The two jobs, side by side\n\n\nConflating the two is how a team ends up with a page that is too thin to audit and too dry to read.\n\n\n\n\nFactor\nChangelog\nR",
+      "source": "Dev.to Programming",
+      "published": "2026-11-28T15:28:09+00:00",
+      "score": 3.48,
+      "image": null
+    },
+    {
+      "id": "a628a8ad47f0",
+      "title": "Grafana Begins Its Biggest UI Refresh Since Version 7",
+      "url": "https://www.infoq.com/news/2026/11/grfana-ui-refresh/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Grafana Labs has introduced the first phase of its biggest visual refresh since Grafana 7, bringing updated themes, more consistent interface components, and improved visual hierarchy to its observability platform. By Craig Risi",
+      "source": "InfoQ",
+      "published": "2026-11-27T12:00:00+00:00",
+      "score": 2.75,
+      "image": null
+    },
+    {
+      "id": "efaeb4502ef5",
+      "title": "Netflix Builds Quasar to Measure the Blast Radius of Library API Changes",
+      "url": "https://www.infoq.com/news/2026/11/netflix-quasar-api-impact/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Netflix developed Quasar, an internal tool that combines semantic code indexing and API comparisons to identify downstream consumers affected by library changes. Using SCIP, Amazon S3, and Athena, it traces API references across repositories, helping maintainers assess migration impact and make informed release decisions. Netflix is also exploring agent-assisted consumer migrations. By Leela Kumili",
+      "source": "InfoQ",
+      "published": "2026-11-27T14:35:00+00:00",
+      "score": 2.69,
+      "image": null
+    },
+    {
+      "id": "1bacdd91ea2c",
+      "title": "Presentation: From Fan-Out to Fast: Sub-100ms API Design in Distributed Systems",
+      "url": "https://www.infoq.com/presentations/sub-100ms-latency-distributed-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Saranya Vedagiri explains how to design resilient, low-latency distributed APIs under 100ms. Drawing on practical scale at eBay, she discusses hop-by-hop latency budgets, async fanout tradeoffs, thread pool sizing, caching, and circuit breakers. Learn actionable strategies to eliminate tail-latency bottlenecks and establish performance-first engineering practices. By Saranya Vedagiri",
+      "source": "InfoQ",
+      "published": "2026-11-27T11:00:00+00:00",
+      "score": 2.1,
+      "image": null
+    },
+    {
+      "id": "0123ee4fb16d",
+      "title": "Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.",
+      "url": "https://towardsdatascience.com/speculative-decoding-makes-tool-calls-faster-agents-need-a-cache/",
+      "summary": "Benchmarks with Qwen3 and Llama on llama.cpp show a draft model sped up code, JSON, and tool calls up to 1.7x, while uncached agent loops ran 6% slower.\nThe post Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache. appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-11-27T14:00:00+00:00",
+      "score": 2.06,
+      "image": null
+    },
+    {
+      "id": "e51b4af2d0f1",
+      "title": "Code Mode vs. Tool Calling Benchmarks Find a 16-Tool Crossover",
+      "url": "https://towardsdatascience.com/code-mode-vs-tool-calling-benchmarks-find-a-16-tool-crossover/",
+      "summary": "For agent builders with many MCP integrations, Code Mode was 120x cheaper and 18x faster on 100-item fan-outs but less reliable on single lookups.\nThe post Code Mode vs. Tool Calling Benchmarks Find a 16-Tool Crossover appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-11-27T12:00:00+00:00",
+      "score": 1.95,
+      "image": null
+    }
+  ]
+}
