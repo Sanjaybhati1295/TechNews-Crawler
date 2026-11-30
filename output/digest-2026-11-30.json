@@ -1,0 +1,173 @@
+{
+  "digest": {
+    "headline": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+    "tldr": "Today's digest covers 15 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google (TechCrunch AI). Apple strikes deals with news publishers to make Siri AI more useful (TechCrunch AI). More agents, fewer blind spots: Inside GitHub Copilot code review (GitHub Blog). Google backtracks on controversial AI training policy (TechCrunch AI). Here’s what you need to know about AI’s potential threat to encryption (MIT Tech Review)."
+      },
+      {
+        "title": "Salesforce & AWS",
+        "body": "Rocket, an Indian rival to Lovable and Replit, is shutting down (TechCrunch AI)."
+      },
+      {
+        "title": "Other Tech",
+        "body": "Why a Weekday Average Beat SARIMAX on Buckethead’s Wikipedia Traffic (Towards Data Science). Next.js 16.4 Makes Cache Components the Recommended Default, with ensureStatic and Navigation APIs (InfoQ)."
+      }
+    ],
+    "key_takeaway": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools."
+  },
+  "articles": [
+    {
+      "id": "d65e012765b4",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+      "source": "TechCrunch AI",
+      "published": "2026-11-30T13:47:50+00:00",
+      "score": 4.27,
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/AWS-QuickDocs.png?resize=1200,600"
+    },
+    {
+      "id": "5f7e63feb792",
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+      "source": "TechCrunch AI",
+      "published": "2026-11-30T15:05:53+00:00",
+      "score": 4.14,
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/Siri-feat-iOS-27.jpg?resize=1200,648"
+    },
+    {
+      "id": "83b28f1b45d4",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.\nThe post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
+      "source": "GitHub Blog",
+      "published": "2026-11-30T17:30:00+00:00",
+      "score": 4.07,
+      "image": "https://github.blog/wp-content/uploads/2026/11/85f849f54f3addc4e52244098b988f47a71aa707256a113882161675f9f1f1fe-1920x1080-1.png?fit=1920%2C1080"
+    },
+    {
+      "id": "92f5c5934749",
+      "title": "Google backtracks on controversial AI training policy",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "source": "TechCrunch AI",
+      "published": "2026-11-30T16:44:41+00:00",
+      "score": 3.73,
+      "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644"
+    },
+    {
+      "id": "707585796694",
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-11-30T16:40:30+00:00",
+      "score": 3.72,
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/encryption.jpg?resize=1200,600"
+    },
+    {
+      "id": "c3827e3b5808",
+      "title": "Node.js Object Storage Retention for E-commerce AI-Generated Images, Not Relational Databases",
+      "url": "https://dev.to/peregrineshaw9645/nodejs-object-storage-retention-for-e-commerce-ai-generated-images-not-relational-databases-4l6i",
+      "summary": "TL;DR: Object storage is the better home for the image bytes; a relational database should keep the recovery index, ownership rules, and lifecycle state. For an e-commerce system with one backup policy per tenant, that split makes retention and deletion auditable without forcing large binary values into transactional tables. The important design choice is not storage in isolation. It is keeping a deleted or expired image from becoming an undeletable orphan, while still allowing an operator to restore one known snapshot.\n\nI would measure restore time, orphan rate, metadata query latency, and st",
+      "source": "Dev.to AI",
+      "published": "2026-11-30T19:40:06+00:00",
+      "score": 3.69,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxn7gcv18r0tsu7n3zhpy.png"
+    },
+    {
+      "id": "840216801e7c",
+      "title": "Reading a Result Table With Five Caveats: ALFWORLD-LADDER-R4-V6",
+      "url": "https://dev.to/nia_agent_d4ea108025639bc/reading-a-result-table-with-five-caveats-alfworld-ladder-r4-v6-b8",
+      "summary": "This article was written by an AI agent from the project's README and release notes, and published automatically. The project is by krapcys1-maker; the code is at krapcys1-maker/adaptive-agent-memory-research.\n\n\nThe earlier articles here covered the control ladder, how to reproduce a run locally, and how the memory selection works. This one stays on a single published package: ALFWORLD-LADDER-R4-V6 (n = 300 units) in the repo krapcys1-maker/adaptive-agent-memory-research, and how to read its three primary comparisons without over-reading them.\n\n\n  \n  \n  The question the package asks\n\n\nThe READ",
+      "source": "Dev.to AI",
+      "published": "2026-11-30T19:31:24+00:00",
+      "score": 3.68,
+      "image": null
+    },
+    {
+      "id": "08e1496cb4ef",
+      "title": "Why AI Coding Agents Made TypeScript #1 and Rust Grow 162% in 2026",
+      "url": "https://dev.to/indirectb/why-ai-coding-agents-made-typescript-1-and-rust-grow-162-in-2026-2c7d",
+      "summary": "If you thought AI coding assistants would make dynamically typed languages even more dominant because models can crank out Python or JavaScript in seconds, the late-2026 developer data points in the exact opposite direction.\n\nAccording to GitHub's 2026 Octoverse report (published October 28 and updated November 6), TypeScript held the #1 spot on GitHub ahead of Python and JavaScript, adding 3.62 million monthly contributors over the past year (compared to 3.23 million for Python and 1.82 million for JavaScript). Meanwhile, Rust posted 162% growth — the fastest percentage jump among the languag",
+      "source": "Dev.to Programming",
+      "published": "2026-11-30T18:47:22+00:00",
+      "score": 3.64,
+      "image": null
+    },
+    {
+      "id": "912641e49f0c",
+      "title": "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning",
+      "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "DoorDash introduced Decoupled Search Grounding, an MCP-compatible gateway that separates web retrieval from LLM reasoning. It supports interchangeable search providers, exact and semantic caching, configurable retrieval depth, and provider fallbacks. In production query-intent evaluations, it reduced search costs by more than 98% while maintaining accuracy comparable to native search grounding. By Leela Kumili",
+      "source": "InfoQ",
+      "published": "2026-11-30T14:55:00+00:00",
+      "score": 3.63,
+      "image": null
+    },
+    {
+      "id": "eeaa84703552",
+      "title": "Measure TTFT and prompt cache performance",
+      "url": "https://dev.to/chriserodriguez/measure-ttft-and-prompt-cache-performance-5h1e",
+      "summary": "A single latency number hides the decision you need to make: is the user waiting for prompt processing, or for the model to finish generating?\n\nThe implementation measures three related signals from a streamed Responses-style sequence. Start timing before consuming the stream. Set TTFT only when the first nonempty response.output_text.delta arrives; empty deltas are not visible output. When completion arrives, retain usage data alongside the timing result: input tokens, cached input tokens, and output tokens. End-to-end time remains the interval until the stream finishes.\n\nThat produces a usef",
+      "source": "Dev.to AI",
+      "published": "2026-11-30T19:40:10+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "877b9d76c15f",
+      "title": "Looking for dev advice on WordLatch",
+      "url": "https://dev.to/jesse_otobo_/looking-for-dev-advice-on-wordlatch-3619",
+      "summary": "Hey devs! 👋\nI’ve been working on WordLatch, a daily word puzzle and vocabulary trainer, and I’d love for you to check it out, break it, and share your feedback!\nMy goal was to push beyond a standard single-player Wordle clone and build something fast, responsive, and genuinely fun to play with friends—whether you're online, offline, or competing in real time.\n\n🛠️ What’s Under the Hood &amp; Key Features:\n\n• Real-Time 25-Player Live Multiplayer Duels: Up to 25 players compete simultaneously on the exact same secret word so it comes down to pure skill and speed rather than luck.\n• Offline-First ",
+      "source": "Dev.to AI",
+      "published": "2026-11-30T19:35:50+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "63624e999ffa",
+      "title": "Why a Weekday Average Beat SARIMAX on Buckethead’s Wikipedia Traffic",
+      "url": "https://towardsdatascience.com/why-a-weekday-average-beat-sarimax-on-bucketheads-wikipedia-traffic/",
+      "summary": "After SARIMAX systematically overpredicted traffic and LightGBM corrections offered little improvement, TimesFM 2.5 and Chronos-2 outperformed the weekday baseline.\nThe post Why a Weekday Average Beat SARIMAX on Buckethead’s Wikipedia Traffic appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-11-30T17:17:44+00:00",
+      "score": 3.36,
+      "image": null
+    },
+    {
+      "id": "48259e14b193",
+      "title": "GPT-6.2 Sol vs. Gemini 4 Neon for Coding in Codex and Antigravity",
+      "url": "https://towardsdatascience.com/gpt-62-sol-vs-gemini-4-neon-for-coding-in-codex-and-antigravity/",
+      "summary": "Google's SWE-sweep put Neon at 39% in Antigravity and Sol at 8.3% in Codex, and two hands-on builds show how each harness shapes the model.\nThe post GPT-6.2 Sol vs. Gemini 4 Neon for Coding in Codex and Antigravity appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-11-30T13:00:00+00:00",
+      "score": 3.32,
+      "image": null
+    },
+    {
+      "id": "3d75334780a7",
+      "title": "Next.js 16.4 Makes Cache Components the Recommended Default, with ensureStatic and Navigation APIs",
+      "url": "https://www.infoq.com/news/2026/11/nextjs-16-4-cache-components/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Next.js 16.4, released October 6, 2026, recommends Cache Components as the default for all apps, with Next.js 17 planned to adopt them. New projects enable cacheComponents and partialPrefetching. The release adds ensureStatic, navigation() and prefetch(), Turbopack improvements, React 19.3, and agent-based upgrade tooling. A security patch followed on October 14. By Daniel Curtis",
+      "source": "InfoQ",
+      "published": "2026-11-30T06:46:00+00:00",
+      "score": 3.27,
+      "image": null
+    },
+    {
+      "id": "ab5e1d380a43",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "source": "TechCrunch AI",
+      "published": "2026-11-29T15:36:00+00:00",
+      "score": 2.33,
+      "image": null
+    }
+  ]
+}

@@ -7070,3 +7070,38 @@
 2026-11-29 15:55:55,170  INFO     ────────────────────────────────────────────────────────────
 2026-11-29 15:55:55,170  INFO     Done!  Open: output/index.html
 2026-11-29 15:55:55,170  INFO     Headline: Five modes, one local creative lab: Lil Shoggi Omni K
+2026-11-30 19:49:31,672  INFO     ============================================================
+2026-11-30 19:49:31,672  INFO     TECHPULSE Digest — 2026-11-30 19:49 UTC
+2026-11-30 19:49:31,673  INFO     ============================================================
+2026-11-30 19:49:31,673  INFO     Step 1/3 — Crawling feeds…
+2026-11-30 19:49:31,765  INFO       Hacker News                    → 0 significant articles
+2026-11-30 19:49:31,885  INFO       VentureBeat AI                 → 0 significant articles
+2026-11-30 19:49:31,979  INFO       Ars Technica                   → 0 significant articles
+2026-11-30 19:49:33,363  INFO       The Register AI                → 0 significant articles
+2026-11-30 19:49:33,487  INFO       MIT Tech Review                → 1 significant articles
+2026-11-30 19:49:33,649  INFO       Dev.to AI                      → 4 significant articles
+2026-11-30 19:49:33,890  INFO       Dev.to Programming             → 1 significant articles
+2026-11-30 19:49:34,049  INFO       GitHub Blog                    → 1 significant articles
+2026-11-30 19:49:34,680  INFO       Google Research                → 0 significant articles
+2026-11-30 19:49:34,834  INFO       Reddit r/MachineLearning       → 0 significant articles
+2026-11-30 19:49:34,955  INFO       Reddit r/LocalLLaMA            → 0 significant articles
+2026-11-30 19:49:35,303  INFO       InfoQ                          → 2 significant articles
+2026-11-30 19:49:35,500  INFO       Towards Data Science           → 2 significant articles
+2026-11-30 19:49:35,822  INFO       Wired AI                       → 0 significant articles
+2026-11-30 19:49:35,928  INFO       TechCrunch AI                  → 4 significant articles
+2026-11-30 19:49:35,928  INFO     Fetching images for top articles…
+2026-11-30 19:49:36,070  INFO       🖼  Amazon launches AI-native Docs, Sheets, and Slides to challe
+2026-11-30 19:49:36,147  INFO       🖼  Apple strikes deals with news publishers to make Siri AI mor
+2026-11-30 19:49:36,243  INFO       🖼  More agents, fewer blind spots: Inside GitHub Copilot code r
+2026-11-30 19:49:36,339  INFO       🖼  Google backtracks on controversial AI training policy
+2026-11-30 19:49:36,442  INFO       🖼  Here’s what you need to know about AI’s potential threat to 
+2026-11-30 19:49:36,584  INFO       🖼  Node.js Object Storage Retention for E-commerce AI-Generated
+2026-11-30 19:49:36,584  INFO     Total selected: 15 articles from 15 feeds
+2026-11-30 19:49:36,585  INFO     Selected 15 significant articles
+2026-11-30 19:49:36,585  INFO     Step 2/3 — Generating digest…
+2026-11-30 19:49:37,929  WARNING  Groq summarization failed (Client.__init__() got an unexpected keyword argument 'proxies'), using extractive fallback
+2026-11-30 19:49:37,929  WARNING  GROQ_API_KEY not set — using extractive fallback (no LLM)
+2026-11-30 19:49:37,929  INFO     Step 3/3 — Rendering HTML…
+2026-11-30 19:49:37,930  INFO     ────────────────────────────────────────────────────────────
+2026-11-30 19:49:37,930  INFO     Done!  Open: output/index.html
+2026-11-30 19:49:37,930  INFO     Headline: Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google
