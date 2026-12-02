@@ -1,0 +1,179 @@
+{
+  "digest": {
+    "headline": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+    "tldr": "Today's digest covers 16 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’ (TechCrunch AI). How I Cut Multi-Agent Fixed Prefix Tokens by 94% (50k to 2.7k) Across 5 AI Coding Agents on Windows 11 (Dev.to AI). Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder (TechCrunch AI). Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes (InfoQ). AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work (InfoQ)."
+      },
+      {
+        "title": "Other Tech",
+        "body": "Why a Weekday Average Beat SARIMAX on Buckethead’s Wikipedia Traffic (Towards Data Science)."
+      }
+    ],
+    "key_takeaway": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers."
+  },
+  "articles": [
+    {
+      "id": "34c5bbb61c7d",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-01T17:45:00+00:00",
+      "score": 4.14,
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-exhaust.png?resize=1200,600"
+    },
+    {
+      "id": "e525b01016c6",
+      "title": "How I Cut Multi-Agent Fixed Prefix Tokens by 94% (50k to 2.7k) Across 5 AI Coding Agents on Windows 11",
+      "url": "https://dev.to/csa7mdm/how-i-cut-multi-agent-fixed-prefix-tokens-by-94-50k-to-27k-across-5-ai-coding-agents-on-windows-3f99",
+      "summary": "Mizan is an open-source, zero-dependency, local-first multi-agent control plane and 4-tool stdio SQLite FTS5 MCP hub for Claude Code, Codex, Cursor, OpenCode, and Antigravity.\n\nCanonical repository (MIT License, CI Green, 8-page Wiki): https://github.com/csa7mdm/mizan\n\nBy Ahmed Mustafa, AI-Native Solutions Architect &amp; R&amp;D Lead.\n\n\n\n\nWhen I first started working with AI tools, before agentic workflows were even standard, the question was simple: how do I get a model to actually execute real work?\n\nThen agentic tools arrived. Models could edit files, run terminals, drive browsers, and con",
+      "source": "Dev.to AI",
+      "published": "2026-12-02T03:41:41+00:00",
+      "score": 3.9,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbf7dcrhorwoosk8bpz33.jpg"
+    },
+    {
+      "id": "a5f58c414f4a",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-01T21:21:29+00:00",
+      "score": 3.84,
+      "image": "https://techcrunch.com/wp-content/uploads/2025/04/Screenshot-2025-04-22-at-1.24.23PM.png?resize=1200,672"
+    },
+    {
+      "id": "245bcc8aae4e",
+      "title": "Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes",
+      "url": "https://www.infoq.com/news/2026/12/huggingface-harness-adapters/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Hugging Face has released a reproducible recipe and open LoRA adapters that train a frozen base model, with reinforcement learning, inside the coding agent it will actually run in. By Daniel Dominguez",
+      "source": "InfoQ",
+      "published": "2026-12-01T10:08:00+00:00",
+      "score": 3.82,
+      "image": "https://res.infoq.com/news/2026/12/huggingface-harness-adapters/en/headerimage/generatedHeaderImage-1796073209548.jpg"
+    },
+    {
+      "id": "437fcd49e840",
+      "title": "AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work",
+      "url": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "AWS’s Strands team has open-sourced Strands Factory, a reference architecture for a software factory built on the Strands Harness and Harness SDK. Arron Bailiss and Murat Kaan Meral describe it as an autonomous agent system for day-to-day engineering work such as triaging issues, reproducing bugs, writing fixes, reviewing pull requests and scheduled codebase hygiene. By Robert Krzaczyński",
+      "source": "InfoQ",
+      "published": "2026-12-01T19:50:00+00:00",
+      "score": 3.66,
+      "image": "https://res.infoq.com/news/2026/12/aws-strands-rust-preview/en/card_header_image/generatedCard-1796146300777.jpg"
+    },
+    {
+      "id": "009531a027bb",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-01T20:16:23+00:00",
+      "score": 3.48,
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2151031610.jpeg?resize=1200,900"
+    },
+    {
+      "id": "d8653797f3b7",
+      "title": "Enterprise RAG Advent Calendar: 24 Days to Shape a Perfect Pipeline",
+      "url": "https://towardsdatascience.com/enterprise-rag-advent-calendar-24-days-to-shape-a-perfect-pipeline/",
+      "summary": "A 24-day calendar for AI engineers covering parsing, retrieval, validated generation, and controlled agents, starting with the case for keyword search.\nThe post Enterprise RAG Advent Calendar: 24 Days to Shape a Perfect Pipeline appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-01T18:54:46+00:00",
+      "score": 3.41,
+      "image": null
+    },
+    {
+      "id": "7bca0090a315",
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-12-01T13:10:00+00:00",
+      "score": 3.29,
+      "image": null
+    },
+    {
+      "id": "bd0ad0ab0884",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-12-01T10:25:16+00:00",
+      "score": 3.14,
+      "image": null
+    },
+    {
+      "id": "4554733ce433",
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-01T14:00:00+00:00",
+      "score": 3.13,
+      "image": null
+    },
+    {
+      "id": "10b1c8b2dabe",
+      "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-01T08:00:00+00:00",
+      "score": 2.8,
+      "image": null
+    },
+    {
+      "id": "904d0e220fb4",
+      "title": "A/B Testing Explained: Three Methods, One 0.82-Point Retention Drop",
+      "url": "https://towardsdatascience.com/ab-testing-explained-three-methods-one-082-point-retention-drop/",
+      "summary": "A step-by-step Python case study on synthetic Cookie Cats data, from an SRM check and outlier removal to bootstrap intervals and power analysis.\nThe post A/B Testing Explained: Three Methods, One 0.82-Point Retention Drop appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-01T12:00:00+00:00",
+      "score": 2.62,
+      "image": null
+    },
+    {
+      "id": "626298eceea6",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.\nThe post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
+      "source": "GitHub Blog",
+      "published": "2026-11-30T17:30:00+00:00",
+      "score": 2.3,
+      "image": null
+    },
+    {
+      "id": "707585796694",
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-11-30T16:40:30+00:00",
+      "score": 1.95,
+      "image": null
+    },
+    {
+      "id": "92f5c5934749",
+      "title": "Google backtracks on controversial AI training policy",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "source": "TechCrunch AI",
+      "published": "2026-11-30T16:44:41+00:00",
+      "score": 1.95,
+      "image": null
+    },
+    {
+      "id": "63624e999ffa",
+      "title": "Why a Weekday Average Beat SARIMAX on Buckethead’s Wikipedia Traffic",
+      "url": "https://towardsdatascience.com/why-a-weekday-average-beat-sarimax-on-bucketheads-wikipedia-traffic/",
+      "summary": "After SARIMAX systematically overpredicted traffic and LightGBM corrections offered little improvement, TimesFM 2.5 and Chronos-2 outperformed the weekday baseline.\nThe post Why a Weekday Average Beat SARIMAX on Buckethead’s Wikipedia Traffic appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-11-30T17:17:44+00:00",
+      "score": 1.58,
+      "image": null
+    }
+  ]
+}
