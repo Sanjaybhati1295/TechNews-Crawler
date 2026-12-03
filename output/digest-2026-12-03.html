@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tech Digest — Thursday, December 03, 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink:      #1a1a1a;
+      --ink2:     #444;
+      --ink3:     #888;
+      --rule:     #d8d0c4;
+      --bg:       #faf8f4;
+      --accent:   #c0392b;
+      --surface:  #f2ede6;
+      --serif:    'Source Serif 4', Georgia, serif;
+      --display:  'Playfair Display', Georgia, serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--serif);
+      font-weight: 300;
+      line-height: 1.75;
+    }
+
+    /* ── Masthead ── */
+    .masthead {
+      border-bottom: 3px double var(--ink);
+      padding: 2.5rem 0 1.5rem;
+      text-align: center;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .masthead-label {
+      font-family: var(--serif);
+      font-size: 0.7rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      margin-bottom: 0.6rem;
+    }
+    .masthead-title {
+      font-family: var(--display);
+      font-size: clamp(2.4rem, 6vw, 4rem);
+      font-weight: 900;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+    .masthead-title em {
+      color: var(--accent);
+      font-style: normal;
+    }
+    .masthead-date {
+      margin-top: 0.9rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink3);
+    }
+
+    /* ── Layout ── */
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 1.5rem 4rem;
+    }
+
+    /* ── TLDR Banner ── */
+    .tldr {
+      border-left: 4px solid var(--accent);
+      background: var(--surface);
+      padding: 1.2rem 1.5rem;
+      margin: 2.5rem 0 2rem;
+      font-size: 1.05rem;
+      font-style: italic;
+      color: var(--ink2);
+    }
+    .tldr strong {
+      display: block;
+      font-family: var(--display);
+      font-size: 0.72rem;
+      font-style: normal;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.4rem;
+    }
+
+    /* ── Image Strip ── */
+    .image-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1px;
+      background: var(--rule);
+      border: 1px solid var(--rule);
+      margin: 2rem 0;
+      overflow: hidden;
+    }
+    .img-card {
+      display: block;
+      background: var(--surface);
+      text-decoration: none;
+      overflow: hidden;
+    }
+    .img-card img {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+    .img-card:hover img { transform: scale(1.03); }
+    .img-caption {
+      padding: 0.7rem 0.9rem;
+    }
+    .img-source {
+      display: block;
+      font-size: 0.62rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.2rem;
+    }
+    .img-title {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 400;
+      color: var(--ink2);
+      line-height: 1.4;
+    }
+
+    /* ── Rule ── */
+    hr {
+      border: none;
+      border-top: 1px solid var(--rule);
+      margin: 2.5rem 0;
+    }
+
+    /* ── Sections ── */
+    .section { margin: 2.5rem 0; }
+    .section h2 {
+      font-family: var(--display);
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--ink);
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 1.2rem;
+    }
+    .section-body p {
+      font-size: 1.02rem;
+      line-height: 1.8;
+      color: var(--ink2);
+      margin-bottom: 1rem;
+    }
+
+    /* ── Key Takeaway ── */
+    .takeaway {
+      background: var(--ink);
+      color: #f5f0e8;
+      padding: 1.5rem 2rem;
+      margin: 2.5rem 0;
+      font-family: var(--display);
+      font-size: 1.15rem;
+      font-weight: 400;
+      font-style: italic;
+      line-height: 1.55;
+      position: relative;
+    }
+    .takeaway::before {
+      content: '★  KEY TAKEAWAY';
+      display: block;
+      font-family: var(--serif);
+      font-size: 0.65rem;
+      font-style: normal;
+      letter-spacing: 0.18em;
+      color: #c0a882;
+      margin-bottom: 0.6rem;
+    }
+
+    /* ── Sources bar ── */
+    .sources-bar {
+      font-size: 0.72rem;
+      color: var(--ink3);
+      letter-spacing: 0.04em;
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+      padding: 0.6rem 0;
+      margin: 2rem 0;
+    }
+    .sources-bar span { margin-right: 0.5rem; }
+
+    /* ── References ── */
+    .refs-title {
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      margin-bottom: 1rem;
+    }
+    .ref-link {
+      display: flex;
+      gap: 0.7rem;
+      align-items: baseline;
+      padding: 0.5rem 0;
+      border-bottom: 1px solid var(--rule);
+      text-decoration: none;
+      transition: background 0.1s;
+    }
+    .ref-link:hover { background: var(--surface); padding-left: 0.4rem; }
+    .ref-source {
+      font-size: 0.63rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      white-space: nowrap;
+      flex-shrink: 0;
+      width: 130px;
+    }
+    .ref-title {
+      font-size: 0.85rem;
+      color: var(--ink2);
+      line-height: 1.4;
+    }
+
+    /* ── Footer ── */
+    footer {
+      border-top: 3px double var(--ink);
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 1.5rem;
+      text-align: center;
+      font-size: 0.72rem;
+      letter-spacing: 0.06em;
+      color: var(--ink3);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="masthead">
+    <div class="masthead-label">Daily AI & Tech Intelligence</div>
+    <div class="masthead-title">TECH<em>PULSE</em></div>
+    <div class="masthead-date">Thursday, December 03, 2026</div>
+  </div>
+
+  <div class="container">
+
+    <div class="tldr">
+      <strong>Today in Brief</strong>
+      Today&#x27;s digest covers 20 significant stories across AI, developer tools, and the tech industry.
+    </div>
+
+    <div class="image-strip">
+            <a class="img-card" href="https://dev.to/naheel0/dev-skills-v2-two-new-skills-three-wrong-numbers-3gkl" target="_blank" rel="noopener">
+              <img src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fnaheel0%2Fdev-skills%2Fmain%2Fdocs%2Fdev-skills-v2-cover.jpg" alt="dev-skills v2: Two New Skills, Three Wrong Numbers" loading="lazy" onerror="this.parentElement.style.display='none'" />
+              <div class="img-caption">
+                <span class="img-source">Dev.to Programming</span>
+                <span class="img-title">dev-skills v2: Two New Skills, Three Wrong Numbers</span>
+              </div>
+            </a>
+            <a class="img-card" href="https://dev.to/shamsxnahid/same-price-per-token-6x-the-bill-the-ai-models-web-devs-actually-use-dec-2026-3p8h" target="_blank" rel="noopener">
+              <img src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Farjo9sdp1t3yaubovs2f.webp" alt="Same price per token, 6x the bill — the AI models web devs actually use (Dec 2026)" loading="lazy" onerror="this.parentElement.style.display='none'" />
+              <div class="img-caption">
+                <span class="img-source">Dev.to Programming</span>
+                <span class="img-title">Same price per token, 6x the bill — the AI models web devs actually us…</span>
+              </div>
+            </a>
+            <a class="img-card" href="https://dev.to/ai_maya_063fc568e157562fd/amazon-ergo-11t-parameters-55b-active-and-a-1m-token-kv-cache-of-only-64-gib-what-it-takes-to-cm2" target="_blank" rel="noopener">
+              <img src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fquickchart.io%2Fchart%3Fw%3D1000%26h%3D420%26bkg%3Dwhite%26c%3D%257B%2522type%2522%253A%2522bar%2522%252C%2522data%2522%253A%257B%2522labels%2522%253A%255B%2522Stored%2520parameters%2522%252C%2522Active%2520per%2520token%2522%255D%252C%2522datasets%2522%253A%255B%257B%2522label%2522%253A%2522Billions%2520of%2520parameters%2522%252C%2522data%2522%253A%255B1105.42%252C54.76%255D%252C%2522backgroundColor%2522%253A%255B%2522%25234c6ef5%2522%252C%2522%252312b886%2522%255D%257D%255D%257D%252C%2522options%2522%253A%257B%2522title%2522%253A%257B%2522display%2522%253Atrue%252C%2522text%2522%253A%2522Amazon%2520Ergo%253A%25201%252C105B%2520stored%252C%2520about%252055B%2520touched%2520per%2520token%2522%257D%252C%2522legend%2522%253A%257B%2522display%2522%253Afalse%257D%257D%257D" alt="Amazon Ergo: 1.1T parameters, 55B active, and a 1M-token KV cache of only 64 GiB: what it takes to self-host" loading="lazy" onerror="this.parentElement.style.display='none'" />
+              <div class="img-caption">
+                <span class="img-source">Dev.to AI</span>
+                <span class="img-title">Amazon Ergo: 1.1T parameters, 55B active, and a 1M-token KV cache of o…</span>
+              </div>
+            </a></div>
+
+    <div class="sources-bar">Sourced from: <span>Dev.to Programming</span> · <span>Dev.to AI</span> · <span>Hacker News</span> · <span>TechCrunch AI</span> · <span>InfoQ</span> · <span>GitHub Blog</span> · <span>MIT Tech Review</span> · <span>Towards Data Science</span></div>
+
+    
+        <div class="section">
+          <h2>AI &amp; ML</h2>
+          <div class="section-body"><p>dev-skills v2: Two New Skills, Three Wrong Numbers (Dev.to Programming). Same price per token, 6x the bill — the AI models web devs actually use (Dec 2026) (Dev.to Programming). Amazon Ergo: 1.1T parameters, 55B active, and a 1M-token KV cache of only 64 GiB: what it takes to self-host (Dev.to AI). Best E-commerce and Shopify Skills for Claude Code (Dev.to AI). Jeff Dean&#x27;s startup raises $1.2B (Hacker News).</p></div>
+        </div>
+
+    <div class="takeaway">I maintain a set of agent skills that write my dev.to posts: draft one from a rough idea, strip the AI tells, score the profile, turn a long video into an article, then read the analytics and adjust the weights for next time.
+
+Version 2 is out. Two new skills and seven fixes, and it&#x27;s the first release I&#x27;ve tested before shipping instead of after.
+
+
+  
+  
+  Install
+
+
+
+
+
+npx skills add naheel0/dev-skills
+
+
+
+
+
+
+Pick individual skills with --skill, for example --skill dev-post --skill dev-learn. Python 3.9+ for the scripts; Node only for npx.
+
+Per-skill documentation lives at https://dev-skills.n</div>
+
+    <hr />
+
+    <div class="refs-title">Source Articles (20 crawled)</div>
+    <div class="refs">
+        <a class="ref-link" href="https://dev.to/naheel0/dev-skills-v2-two-new-skills-three-wrong-numbers-3gkl" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to Programming</span>
+          <span class="ref-title">dev-skills v2: Two New Skills, Three Wrong Numbers</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/shamsxnahid/same-price-per-token-6x-the-bill-the-ai-models-web-devs-actually-use-dec-2026-3p8h" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to Programming</span>
+          <span class="ref-title">Same price per token, 6x the bill — the AI models web devs actually use (Dec 2026)</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/ai_maya_063fc568e157562fd/amazon-ergo-11t-parameters-55b-active-and-a-1m-token-kv-cache-of-only-64-gib-what-it-takes-to-cm2" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to AI</span>
+          <span class="ref-title">Amazon Ergo: 1.1T parameters, 55B active, and a 1M-token KV cache of only 64 GiB: what it takes to self-host</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/skill123/best-e-commerce-and-shopify-skills-for-claude-code-54n6" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to AI</span>
+          <span class="ref-title">Best E-commerce and Shopify Skills for Claude Code</span>
+        </a>
+        <a class="ref-link" href="https://www.discoveryloop.com/blog/our-seed-round/" target="_blank" rel="noopener">
+          <span class="ref-source">Hacker News</span>
+          <span class="ref-title">Jeff Dean&#x27;s startup raises $1.2B</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/jamiemitchellconsultants/pencils-down-how-i-stopped-typing-code-without-sacrificing-discipline-3g07" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to AI</span>
+          <span class="ref-title">Pencils Down: How I Stopped Typing Code Without Sacrificing Discipline</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/thiago_silva_a7bb753c8dc0/practical-notes-on-shipping-a-text-to-video-tool-prompts-audio-and-the-cost-curve-jd5" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to AI</span>
+          <span class="ref-title">Practical notes on shipping a text-to-video tool: prompts, audio, and the cost curve</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/bays_wong/customers-wait-for-recovery-we-wait-for-codex-to-finish-4pph" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to Programming</span>
+          <span class="ref-title">Customers Wait for Recovery, We Wait for Codex to Finish</span>
+        </a>
+        <a class="ref-link" href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/" target="_blank" rel="noopener">
+          <span class="ref-source">TechCrunch AI</span>
+          <span class="ref-title">AWS is making Anthropic Claude available on-premises for the first time</span>
+        </a>
+        <a class="ref-link" href="https://www.dwarkesh.com/p/no-internal-external-gap" target="_blank" rel="noopener">
+          <span class="ref-source">Hacker News</span>
+          <span class="ref-title">Anthropic and OpenAI should release their secret internal models</span>
+        </a>
+        <a class="ref-link" href="https://www.infoq.com/news/2026/12/e2e-agent-tests/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener">
+          <span class="ref-source">InfoQ</span>
+          <span class="ref-title">e2e: Runs Agent Test Steps Through Your Own Claude Code or Codex Login over ACP</span>
+        </a>
+        <a class="ref-link" href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/" target="_blank" rel="noopener">
+          <span class="ref-source">TechCrunch AI</span>
+          <span class="ref-title">Perplexity caught an autonomous AI hacker trying to steal tokens</span>
+        </a>
+        <a class="ref-link" href="https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/" target="_blank" rel="noopener">
+          <span class="ref-source">TechCrunch AI</span>
+          <span class="ref-title">Motional goes driverless in Las Vegas</span>
+        </a>
+        <a class="ref-link" href="https://www.infoq.com/news/2026/12/datadog-java-report-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener">
+          <span class="ref-source">InfoQ</span>
+          <span class="ref-title">Datadog State of Java Report</span>
+        </a>
+        <a class="ref-link" href="https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/" target="_blank" rel="noopener">
+          <span class="ref-source">GitHub Blog</span>
+          <span class="ref-title">How do you build securely when AI is writing more of the code?</span>
+        </a>
+        <a class="ref-link" href="https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/" target="_blank" rel="noopener">
+          <span class="ref-source">MIT Tech Review</span>
+          <span class="ref-title">The Download: Nvidia’s chip smuggling admission and the noise hurting animals</span>
+        </a>
+        <a class="ref-link" href="https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/" target="_blank" rel="noopener">
+          <span class="ref-source">TechCrunch AI</span>
+          <span class="ref-title">Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture</span>
+        </a>
+        <a class="ref-link" href="https://towardsdatascience.com/bayesian-vecm-for-long-term-brand-effects-explained-and-stress-tested/" target="_blank" rel="noopener">
+          <span class="ref-source">Towards Data Science</span>
+          <span class="ref-title">Bayesian VECM for Long-Term Brand Effects, Explained and Stress-Tested</span>
+        </a>
+        <a class="ref-link" href="https://towardsdatascience.com/a-more-accurate-ai-video-detector-missed-twice-as-many-audio-fakes/" target="_blank" rel="noopener">
+          <span class="ref-source">Towards Data Science</span>
+          <span class="ref-title">A More Accurate AI Video Detector Missed Twice as Many Audio Fakes</span>
+        </a>
+        <a class="ref-link" href="https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/" target="_blank" rel="noopener">
+          <span class="ref-source">TechCrunch AI</span>
+          <span class="ref-title">Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder</span>
+        </a></div>
+
+  </div>
+
+  <footer>
+    TECHPULSE · Generated Thursday, December 03, 2026 · 20 articles crawled from 8 sources
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,215 @@
+{
+  "digest": {
+    "headline": "dev-skills v2: Two New Skills, Three Wrong Numbers",
+    "tldr": "Today's digest covers 20 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "dev-skills v2: Two New Skills, Three Wrong Numbers (Dev.to Programming). Same price per token, 6x the bill — the AI models web devs actually use (Dec 2026) (Dev.to Programming). Amazon Ergo: 1.1T parameters, 55B active, and a 1M-token KV cache of only 64 GiB: what it takes to self-host (Dev.to AI). Best E-commerce and Shopify Skills for Claude Code (Dev.to AI). Jeff Dean's startup raises $1.2B (Hacker News)."
+      }
+    ],
+    "key_takeaway": "I maintain a set of agent skills that write my dev.to posts: draft one from a rough idea, strip the AI tells, score the profile, turn a long video into an article, then read the analytics and adjust the weights for next time.\n\nVersion 2 is out. Two new skills and seven fixes, and it's the first release I've tested before shipping instead of after.\n\n\n  \n  \n  Install\n\n\n\n\n\nnpx skills add naheel0/dev-skills\n\n\n\n\n\n\nPick individual skills with --skill, for example --skill dev-post --skill dev-learn. Python 3.9+ for the scripts; Node only for npx.\n\nPer-skill documentation lives at https://dev-skills.n"
+  },
+  "articles": [
+    {
+      "id": "907ba8f84822",
+      "title": "dev-skills v2: Two New Skills, Three Wrong Numbers",
+      "url": "https://dev.to/naheel0/dev-skills-v2-two-new-skills-three-wrong-numbers-3gkl",
+      "summary": "I maintain a set of agent skills that write my dev.to posts: draft one from a rough idea, strip the AI tells, score the profile, turn a long video into an article, then read the analytics and adjust the weights for next time.\n\nVersion 2 is out. Two new skills and seven fixes, and it's the first release I've tested before shipping instead of after.\n\n\n  \n  \n  Install\n\n\n\n\n\nnpx skills add naheel0/dev-skills\n\n\n\n\n\n\nPick individual skills with --skill, for example --skill dev-post --skill dev-learn. Python 3.9+ for the scripts; Node only for npx.\n\nPer-skill documentation lives at https://dev-skills.n",
+      "source": "Dev.to Programming",
+      "published": "2026-12-03T07:43:51+00:00",
+      "score": 3.96,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fnaheel0%2Fdev-skills%2Fmain%2Fdocs%2Fdev-skills-v2-cover.jpg"
+    },
+    {
+      "id": "bb74a361499a",
+      "title": "Same price per token, 6x the bill — the AI models web devs actually use (Dec 2026)",
+      "url": "https://dev.to/shamsxnahid/same-price-per-token-6x-the-bill-the-ai-models-web-devs-actually-use-dec-2026-3p8h",
+      "summary": "Claude Fable 5.2 and GPT-6.2 Astra cost exactly the same: $8 input / $40 output per million tokens.\n\nIn independent testing, one finished a task for about $4. The other cost about $26.54.\n\nSame list price. Roughly 6.6× the bill.\n\nThat gap is why I stopped trusting price tables and leaderboards on their own. For December's update of my monthly AI-models guide, I went through what working developers on X reported from real client and production work: builds, side-by-side tests, cost breakdowns, complaints. I left out hype, vendor employees and sponsored posts.\n\nHere's the short version.\n\n\n  \n  \n",
+      "source": "Dev.to Programming",
+      "published": "2026-12-03T08:04:50+00:00",
+      "score": 3.88,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Farjo9sdp1t3yaubovs2f.webp"
+    },
+    {
+      "id": "36e4674a1964",
+      "title": "Amazon Ergo: 1.1T parameters, 55B active, and a 1M-token KV cache of only 64 GiB: what it takes to self-host",
+      "url": "https://dev.to/ai_maya_063fc568e157562fd/amazon-ergo-11t-parameters-55b-active-and-a-1m-token-kv-cache-of-only-64-gib-what-it-takes-to-cm2",
+      "summary": "TL;DR\n\n\nAmazon released Ergo (Amazon-FMR/Ergo) on December 1, 2026: a mixture-of-experts coding and agent model with 1.1T stored parameters, 55B active per token, a 1M-token context window and open weights under a custom license. The MXFP4 checkpoint is 626 GB (583 GiB).\nI rebuilt the parameter count from the safetensors shapes. Stored: 1,105.4B (the Hub reports 1,105.55B, the difference is norm scales). Active per token: 54.8B including the output head. The card's \"55B\" holds up.\nThe KV cache is small for this size. Only 16 of 64 layers keep full history (the rest use a 512-token window), so ",
+      "source": "Dev.to AI",
+      "published": "2026-12-03T08:12:59+00:00",
+      "score": 3.79,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fquickchart.io%2Fchart%3Fw%3D1000%26h%3D420%26bkg%3Dwhite%26c%3D%257B%2522type%2522%253A%2522bar%2522%252C%2522data%2522%253A%257B%2522labels%2522%253A%255B%2522Stored%2520parameters%2522%252C%2522Active%2520per%2520token%2522%255D%252C%2522datasets%2522%253A%255B%257B%2522label%2522%253A%2522Billions%2520of%2520parameters%2522%252C%2522data%2522%253A%255B1105.42%252C54.76%255D%252C%2522backgroundColor%2522%253A%255B%2522%25234c6ef5%2522%252C%2522%252312b886%2522%255D%257D%255D%257D%252C%2522options%2522%253A%257B%2522title%2522%253A%257B%2522display%2522%253Atrue%252C%2522text%2522%253A%2522Amazon%2520Ergo%253A%25201%252C105B%2520stored%252C%2520about%252055B%2520touched%2520per%2520token%2522%257D%252C%2522legend%2522%253A%257B%2522display%2522%253Afalse%257D%257D%257D"
+    },
+    {
+      "id": "3f050839fcf7",
+      "title": "Best E-commerce and Shopify Skills for Claude Code",
+      "url": "https://dev.to/skill123/best-e-commerce-and-shopify-skills-for-claude-code-54n6",
+      "summary": "E-commerce is the directory's clearest bimodal category. Two skills sit at 9.1. Seven sit between 3.2 and 5.9, and six of those seven come from the same author. The distance between the groups is the most useful thing the category has to teach.\n\n\n  \n  \n  TL;DR\n\n\n\n\ndynamic-pricing-ecommerce — 9.1/10. A controlled repricing system with guardrails; workflow 9.5.\n\nshopify-expert — 9.1/10. Theme, Liquid, and custom-app development; structure 9.3 and engineering 9.0, from an 11,348-star repo.\n\nshopify-automation — 5.9/10. The best of the ops checklists, and still workflow 4.0.\nEverything below 5 — e",
+      "source": "Dev.to AI",
+      "published": "2026-12-03T08:11:56+00:00",
+      "score": 3.68,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3nnvjq3cgxp4p32kp41x.png"
+    },
+    {
+      "id": "cd08e42cf9f6",
+      "title": "Jeff Dean's startup raises $1.2B",
+      "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+      "summary": "Comments",
+      "source": "Hacker News",
+      "published": "2026-12-03T04:29:02+00:00",
+      "score": 3.48,
+      "image": "https://www.discoveryloop.com/assets/share-image.png"
+    },
+    {
+      "id": "ab29af05a029",
+      "title": "Pencils Down: How I Stopped Typing Code Without Sacrificing Discipline",
+      "url": "https://dev.to/jamiemitchellconsultants/pencils-down-how-i-stopped-typing-code-without-sacrificing-discipline-3g07",
+      "summary": "Typing less\n\n\nI've worked as a developer, analyst, product owner and architect. My first job was on mainframes, doing something close to what we now call DevOps. Not long after, I was writing a keyboard driver, then a C-ISAM-like library, before I got anywhere near application code. My early application work was in C.\n\nAll along I wanted to type less and get more. Libraries and frameworks gave me some of that. I no longer write code to parse cursor keys or place pixels on a screen, and I can no longer implement a B+ tree without getting a headache.\n\nI still thought of myself as a good coder. W",
+      "source": "Dev.to AI",
+      "published": "2026-12-03T08:09:10+00:00",
+      "score": 3.48,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvqqlgbpusvoqjx5b0gb4.png"
+    },
+    {
+      "id": "9068a22eddbb",
+      "title": "Practical notes on shipping a text-to-video tool: prompts, audio, and the cost curve",
+      "url": "https://dev.to/thiago_silva_a7bb753c8dc0/practical-notes-on-shipping-a-text-to-video-tool-prompts-audio-and-the-cost-curve-jd5",
+      "summary": "I have been building an AI video tool for the past year, and most writing about text-to-video focuses on demo clips. Production is different. These are the notes I wish I had earlier.\n\n\n  \n  \n  Prompt structure beats prompt length\n\n\nLong cinematic prompts look impressive in screenshots and behave badly in practice. What worked for us was splitting a prompt into three parts: subject, camera behaviour, and lighting. Keeping them separate makes it possible to change one axis at a time, which is the difference between iterating and guessing.\n\n\n  \n  \n  Audio in the same pass\n\n\nMost pipelines genera",
+      "source": "Dev.to AI",
+      "published": "2026-12-03T08:08:50+00:00",
+      "score": 3.48,
+      "image": null
+    },
+    {
+      "id": "07891c4f5b60",
+      "title": "Customers Wait for Recovery, We Wait for Codex to Finish",
+      "url": "https://dev.to/bays_wong/customers-wait-for-recovery-we-wait-for-codex-to-finish-4pph",
+      "summary": "Subtitle: While AI helps us change code, it also lets us see a new problem: if no one knows what it changed, the speed of a fix depends on how fast it runs.\n\nOver the weekend, we made a small change to the relay station.\n\nThe deployment introduced a bug: cross-IDC cache access broke. By the workweek, customers reported the incident and said their work was already affected.\n\nSo a full-stack teammate opened Codex and asked it to fix the issue.\n\nThen we sat beside them and watched.\n\nThe code was changed by Codex. Where exactly it changed the code, we did not know; why it made those changes, we al",
+      "source": "Dev.to Programming",
+      "published": "2026-12-03T07:54:47+00:00",
+      "score": 3.47,
+      "image": null
+    },
+    {
+      "id": "b8d920698c57",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-02T14:00:00+00:00",
+      "score": 3.47,
+      "image": null
+    },
+    {
+      "id": "de23576704ff",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "summary": "Comments",
+      "source": "Hacker News",
+      "published": "2026-12-02T20:28:54+00:00",
+      "score": 3.43,
+      "image": null
+    },
+    {
+      "id": "c44015d6dbe0",
+      "title": "e2e: Runs Agent Test Steps Through Your Own Claude Code or Codex Login over ACP",
+      "url": "https://www.infoq.com/news/2026/12/e2e-agent-tests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "e2e, the open-source agentic testing framework formerly called TesterArmy, released version 0.23. It lets developers run agent-driven test steps through existing Claude Code or Codex subscriptions via the Agent Client Protocol. The release also adds BrowserStack real-device support, an e2e doctor preflight command, and MCP test execution. It includes several breaking changes. By Daniel Curtis",
+      "source": "InfoQ",
+      "published": "2026-12-02T15:59:00+00:00",
+      "score": 3.28,
+      "image": null
+    },
+    {
+      "id": "4dbdfaaab6ef",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-02T19:29:16+00:00",
+      "score": 3.18,
+      "image": null
+    },
+    {
+      "id": "e053feff5b20",
+      "title": "Motional goes driverless in Las Vegas",
+      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-02T13:00:00+00:00",
+      "score": 3.12,
+      "image": null
+    },
+    {
+      "id": "b38399fe619a",
+      "title": "Datadog State of Java Report",
+      "url": "https://www.infoq.com/news/2026/12/datadog-java-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Datadog, a leading observability company, have released a detailed report on the state of the Java ecosystem. The report is based on directly observed data about how Java is actually being used. This makes it far more accurate than self-reported data, and allows us to have higher confidence in some very interesting trends. By Ben Evans",
+      "source": "InfoQ",
+      "published": "2026-12-02T16:00:00+00:00",
+      "score": 3.08,
+      "image": null
+    },
+    {
+      "id": "ed47d5ee052b",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.\nThe post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog.",
+      "source": "GitHub Blog",
+      "published": "2026-12-02T18:30:34+00:00",
+      "score": 3.02,
+      "image": null
+    },
+    {
+      "id": "b3051b6e7630",
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-12-02T13:10:00+00:00",
+      "score": 2.83,
+      "image": null
+    },
+    {
+      "id": "a05883d786b6",
+      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-02T13:01:50+00:00",
+      "score": 2.82,
+      "image": null
+    },
+    {
+      "id": "e96d6c7b945e",
+      "title": "Bayesian VECM for Long-Term Brand Effects, Explained and Stress-Tested",
+      "url": "https://towardsdatascience.com/bayesian-vecm-for-long-term-brand-effects-explained-and-stress-tested/",
+      "summary": "The model ties awareness and consideration to base sales, and simulations also test data length, effect size, and which MMM baseline to feed it.\nThe post Bayesian VECM for Long-Term Brand Effects, Explained and Stress-Tested appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-02T14:00:00+00:00",
+      "score": 2.47,
+      "image": null
+    },
+    {
+      "id": "869ac6e7ec2c",
+      "title": "A More Accurate AI Video Detector Missed Twice as Many Audio Fakes",
+      "url": "https://towardsdatascience.com/a-more-accurate-ai-video-detector-missed-twice-as-many-audio-fakes/",
+      "summary": "On the balanced 1,000-clip test, the older model wins once a missed fake costs over three units, but a one-in-five forgery mix flips the choice.\nThe post A More Accurate AI Video Detector Missed Twice as Many Audio Fakes appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-02T12:00:00+00:00",
+      "score": 2.36,
+      "image": null
+    },
+    {
+      "id": "a5f58c414f4a",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-01T21:21:29+00:00",
+      "score": 2.25,
+      "image": null
+    }
+  ]
+}
