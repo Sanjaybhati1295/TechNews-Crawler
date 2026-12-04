@@ -1,0 +1,169 @@
+{
+  "digest": {
+    "headline": "How to Use Vercel AI SDK Without OpenRouter (Drop-In Multi-Provider Setup)",
+    "tldr": "Today's digest covers 15 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "How to Use Vercel AI SDK Without OpenRouter (Drop-In Multi-Provider Setup) (Dev.to AI). AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents (InfoQ). [ Video ] Local AI: Testing SenseNova 9B on a 16GB MacBook Pro (Dev.to AI). Ctrl+K Is for Everyone Now: GitHub's Command Palette, Rebuilt (Dev.to Programming). Python 3.10 is end of life. \"It still works\" is the reason to upgrade, not the reason to wait. (Dev.to Programming)."
+      },
+      {
+        "title": "Other Tech",
+        "body": "Devframe: a Framework-Neutral Foundation for Pluggable DevTools (InfoQ)."
+      }
+    ],
+    "key_takeaway": "Short answer: You don't need a custom provider package to route the Vercel AI SDK across DeepSeek, Claude, GPT, Qwen, and Gemini. Using @ai-sdk/openai-compatible pointed at https://api.switchrouter.dev/v1, you get a drop-in OpenRouter alternative with automatic cross-provider failover, prompt-cache-aware routing, and prepaid Naira (NGN) billing via Paystack.\n\n\n  \n  \n  Why teams look for an OpenRouter alternative with the Vercel AI SDK\n\n\nIf you are building a Next.js or Node.js app with ai (the Vercel AI SDK), OpenRouter is usually the first gateway people try. It works well until you hit one o"
+  },
+  "articles": [
+    {
+      "id": "64cce3a4eeaa",
+      "title": "How to Use Vercel AI SDK Without OpenRouter (Drop-In Multi-Provider Setup)",
+      "url": "https://dev.to/kabcoder/how-to-use-vercel-ai-sdk-without-openrouter-drop-in-multi-provider-setup-3khi",
+      "summary": "Short answer: You don't need a custom provider package to route the Vercel AI SDK across DeepSeek, Claude, GPT, Qwen, and Gemini. Using @ai-sdk/openai-compatible pointed at https://api.switchrouter.dev/v1, you get a drop-in OpenRouter alternative with automatic cross-provider failover, prompt-cache-aware routing, and prepaid Naira (NGN) billing via Paystack.\n\n\n  \n  \n  Why teams look for an OpenRouter alternative with the Vercel AI SDK\n\n\nIf you are building a Next.js or Node.js app with ai (the Vercel AI SDK), OpenRouter is usually the first gateway people try. It works well until you hit one o",
+      "source": "Dev.to AI",
+      "published": "2026-12-04T15:18:29+00:00",
+      "score": 4.29,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv870tt1enaueqjtwf8yt.jpg"
+    },
+    {
+      "id": "7f7116d35116",
+      "title": "AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents",
+      "url": "https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "AWS has put Greenlight into preview, a service that drafts agent rules from documents and traces, checks them with automated reasoning, and enforces approved policies outside the agent. By Daniel Dominguez",
+      "source": "InfoQ",
+      "published": "2026-12-04T10:33:00+00:00",
+      "score": 4.12,
+      "image": "https://res.infoq.com/news/2026/12/aws-greenlight-agents/en/headerimage/generatedHeaderImage-1796312480405.jpg"
+    },
+    {
+      "id": "52998871e2d9",
+      "title": "[ Video ] Local AI: Testing SenseNova 9B on a 16GB MacBook Pro",
+      "url": "https://dev.to/dragos_roua/-video-local-ai-testing-sensenova-9b-on-a-16gb-macbook-pro-5b9d",
+      "summary": "For the 18th video in the series where I test local AI models that fit on a 16GB MacBook Pro, I ran SenseNova Loop 9B, a model released by SenseTime around mid-November 2026. It is a 9 billion parameter loop model that handles both text and images, with a 512 KB context window. I used the 4-bit MLX quant but ran everything in the MLX chat command-line interface rather than the usual mlx-serve setup.\n\nThe two standard tests were the usual ones: a short “what is a dolphin?” prompt and a small utility that counts words in files inside a folder.\n\nOutput quality was good. The dolphin answer was tho",
+      "source": "Dev.to AI",
+      "published": "2026-12-04T15:22:54+00:00",
+      "score": 3.79,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9j1ac2xozg8ej1obs3fh.png"
+    },
+    {
+      "id": "85b3d6a695db",
+      "title": "Ctrl+K Is for Everyone Now: GitHub's Command Palette, Rebuilt",
+      "url": "https://dev.to/gioboa/ctrlk-is-for-everyone-now-githubs-command-palette-rebuilt-3ef8",
+      "summary": "On December 1, 2026, GitHub announced that its command palette \"has been rebuilt from the ground up, and it's now generally available\". The key detail is in the next sentence: \n\n\n\"After five years in feature preview.\" A feature that many developers never found is now there for everyone.\n\n\n\n  \n  \n  What it does\n\n\nPress Ctrl+K on Windows and Linux, or Command+K on a Mac, from anywhere on GitHub.com. A panel opens, and you type.\n\nAccording to GitHub's changelog, the rebuilt palette lets you:\n\n\n\nNavigate and search across repositories, users, organizations, issues, pull requests, files, projects, ",
+      "source": "Dev.to Programming",
+      "published": "2026-12-04T15:06:40+00:00",
+      "score": 3.78,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhpspe8fpj05y3l97qyof.png"
+    },
+    {
+      "id": "bda55f3cbdac",
+      "title": "Python 3.10 is end of life. \"It still works\" is the reason to upgrade, not the reason to wait.",
+      "url": "https://dev.to/getversyka/python-310-is-end-of-life-it-still-works-is-the-reason-to-upgrade-not-the-reason-to-wait-3o51",
+      "summary": "Don't run Python 3.10: your prod lost security fixes October 1. Python 3.10 reached end of life in October 2026. Nothing breaks on that day, which is exactly why teams stay.\n\n\n  \n  \n  What end of life means\n\n\n\nNo more security releases. The next CVE in 3.10's standard library stays open on your servers.\nPackages start dropping it. New releases set requires-python &gt;= 3.11, so your lockfile freezes on older versions of everything.\nThe jump grows. Every month on 3.10, the move gets bigger.\n\n\n\n  \n  \n  The smallest safe move\n\n\n\n\n\nVersion\nSupported until\n\n\n\n\n3.11\nOctober 2027\n\n\n3.12\nOctober 2028\n",
+      "source": "Dev.to Programming",
+      "published": "2026-12-04T15:00:00+00:00",
+      "score": 3.77,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdapkrmjmy0wd5stwk3ye.png"
+    },
+    {
+      "id": "e7b0933be366",
+      "title": "QLoRA Fine-Tuning on One RTX 4090 Doubled Qwen's Working Blender Scripts",
+      "url": "https://towardsdatascience.com/qlora-fine-tuning-on-one-rtx-4090-doubled-qwens-working-blender-scripts/",
+      "summary": "How QLoRA, gradient checkpointing, and loss chunking fit a 27B fine-tune into 24 GiB, trained overnight on 2,000 Sonnet-written diorama scripts.\nThe post QLoRA Fine-Tuning on One RTX 4090 Doubled Qwen's Working Blender Scripts appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-04T12:00:00+00:00",
+      "score": 3.5,
+      "image": null
+    },
+    {
+      "id": "f769959bb378",
+      "title": "How AI-Powered UI Components Manage Real-Time User Edits Without State Conflicts",
+      "url": "https://dev.to/mspk97/how-ai-powered-ui-components-manage-real-time-user-edits-without-state-conflicts-27kc",
+      "summary": "You’re typing away in an AI-powered text editor or form, and suddenly the AI’s suggestion overwrites the word you just fixed. Or worse, you fix a typo, but after a second, it’s back again ,  like your correction never happened. Frustrating, right?\n\nI hit this exact annoyance building an interface where AI suggestions stream in live as the user edits. The core challenge? The AI and the user are both trying to update the same piece of UI state at the same time. Without careful handling, their changes collide, causing a buggy mess.\n\nLet’s unpack how these components manage to merge the user’s rea",
+      "source": "Dev.to AI",
+      "published": "2026-12-04T15:17:42+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "a82d16b3b39b",
+      "title": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ",
+      "url": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Microsoft has made Azure HorizonDB, its PostgreSQL-compatible database with disaggregated compute and storage, generally available in 13 regions, a year after its Ignite 2025 preview. The release adds in-database AI functions and hybrid search, while a serverless Fabric HorizonDB enters preview and several operational features remain missing. By Steef-Jan Wiggers",
+      "source": "InfoQ",
+      "published": "2026-12-04T08:13:00+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "65c68bfa98c8",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-04T00:14:12+00:00",
+      "score": 3.05,
+      "image": null
+    },
+    {
+      "id": "f87e4b793237",
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-03T16:40:08+00:00",
+      "score": 2.63,
+      "image": null
+    },
+    {
+      "id": "03c5ab9b1652",
+      "title": "Devframe: a Framework-Neutral Foundation for Pluggable DevTools",
+      "url": "https://www.infoq.com/news/2026/12/devframe-dev-tools/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Anthony Fu has introduced Devframe, a framework-neutral foundation for defining a devtool once and delivering it through adapters such as a CLI, Vite DevTools plugin, MCP server, or static report. Vite DevTools and Nuxt DevTools v4 build on it. RPC functions stay private to coding agents unless exposed. Devframe v1.0 is MIT-licensed. By Daniel Curtis",
+      "source": "InfoQ",
+      "published": "2026-12-03T18:44:00+00:00",
+      "score": 2.55,
+      "image": null
+    },
+    {
+      "id": "9f8537e6809c",
+      "title": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-12-03T14:00:00+00:00",
+      "score": 2.48,
+      "image": null
+    },
+    {
+      "id": "68c196859e8f",
+      "title": "The Download: A renewables power couple and encryption alarm bells",
+      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly,&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-12-03T13:10:00+00:00",
+      "score": 2.44,
+      "image": null
+    },
+    {
+      "id": "2fb4bd4a40dd",
+      "title": "AI Agent Memory Explained: Trimming vs. Summarization With the OpenAI API",
+      "url": "https://towardsdatascience.com/ai-agent-memory-explained-trimming-vs-summarization-with-the-openai-api/",
+      "summary": "Part 1: How AI agents keep track of a conversation and what to do when it gets too long, with hands-on Python code\nThe post AI Agent Memory Explained: Trimming vs. Summarization With the OpenAI API appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-03T12:00:00+00:00",
+      "score": 2.37,
+      "image": null
+    },
+    {
+      "id": "453de692709b",
+      "title": "The Quantum Computing Stack, Explained",
+      "url": "https://towardsdatascience.com/the-quantum-computing-stack-explained/",
+      "summary": "A layer-by-layer map from competing qubit hardware to algorithmic primitives and transpilation, with the skills and players each layer needs.\nThe post The Quantum Computing Stack, Explained appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-03T14:00:00+00:00",
+      "score": 2.08,
+      "image": null
+    }
+  ]
+}

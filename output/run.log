@@ -7175,3 +7175,37 @@
 2026-12-03 08:28:16,619  INFO     ────────────────────────────────────────────────────────────
 2026-12-03 08:28:16,619  INFO     Done!  Open: output/index.html
 2026-12-03 08:28:16,619  INFO     Headline: dev-skills v2: Two New Skills, Three Wrong Numbers
+2026-12-04 15:31:15,379  INFO     ============================================================
+2026-12-04 15:31:15,379  INFO     TECHPULSE Digest — 2026-12-04 15:31 UTC
+2026-12-04 15:31:15,379  INFO     ============================================================
+2026-12-04 15:31:15,379  INFO     Step 1/3 — Crawling feeds…
+2026-12-04 15:31:15,595  INFO       Hacker News                    → 0 significant articles
+2026-12-04 15:31:15,721  INFO       VentureBeat AI                 → 0 significant articles
+2026-12-04 15:31:15,858  INFO       Ars Technica                   → 0 significant articles
+2026-12-04 15:31:16,454  INFO       The Register AI                → 0 significant articles
+2026-12-04 15:31:16,666  INFO       MIT Tech Review                → 2 significant articles
+2026-12-04 15:31:16,747  INFO       Dev.to AI                      → 3 significant articles
+2026-12-04 15:31:16,918  INFO       Dev.to Programming             → 2 significant articles
+2026-12-04 15:31:17,091  INFO       GitHub Blog                    → 0 significant articles
+2026-12-04 15:31:17,825  INFO       Google Research                → 0 significant articles
+2026-12-04 15:31:18,079  INFO       Reddit r/MachineLearning       → 0 significant articles
+2026-12-04 15:31:18,183  INFO       Reddit r/LocalLLaMA            → 0 significant articles
+2026-12-04 15:31:18,466  INFO       InfoQ                          → 3 significant articles
+2026-12-04 15:31:18,621  INFO       Towards Data Science           → 3 significant articles
+2026-12-04 15:31:18,877  INFO       Wired AI                       → 0 significant articles
+2026-12-04 15:31:18,964  INFO       TechCrunch AI                  → 2 significant articles
+2026-12-04 15:31:18,964  INFO     Fetching images for top articles…
+2026-12-04 15:31:19,110  INFO       🖼  How to Use Vercel AI SDK Without OpenRouter (Drop-In Multi-P
+2026-12-04 15:31:19,321  INFO       🖼  AWS Introduces Greenlight to Draft and Formally Verify Polic
+2026-12-04 15:31:19,386  INFO       🖼  [ Video ] Local AI: Testing SenseNova 9B on a 16GB MacBook P
+2026-12-04 15:31:19,438  INFO       🖼  Ctrl+K Is for Everyone Now: GitHub's Command Palette, Rebuil
+2026-12-04 15:31:19,486  INFO       🖼  Python 3.10 is end of life. "It still works" is the reason t
+2026-12-04 15:31:19,525  INFO     Total selected: 15 articles from 15 feeds
+2026-12-04 15:31:19,525  INFO     Selected 15 significant articles
+2026-12-04 15:31:19,525  INFO     Step 2/3 — Generating digest…
+2026-12-04 15:31:19,920  WARNING  Groq summarization failed (Client.__init__() got an unexpected keyword argument 'proxies'), using extractive fallback
+2026-12-04 15:31:19,920  WARNING  GROQ_API_KEY not set — using extractive fallback (no LLM)
+2026-12-04 15:31:19,921  INFO     Step 3/3 — Rendering HTML…
+2026-12-04 15:31:19,921  INFO     ────────────────────────────────────────────────────────────
+2026-12-04 15:31:19,922  INFO     Done!  Open: output/index.html
+2026-12-04 15:31:19,922  INFO     Headline: How to Use Vercel AI SDK Without OpenRouter (Drop-In Multi-Provider Setup)
