@@ -7209,3 +7209,38 @@
 2026-12-04 15:31:19,921  INFO     ────────────────────────────────────────────────────────────
 2026-12-04 15:31:19,922  INFO     Done!  Open: output/index.html
 2026-12-04 15:31:19,922  INFO     Headline: How to Use Vercel AI SDK Without OpenRouter (Drop-In Multi-Provider Setup)
+2026-12-05 15:59:55,088  INFO     ============================================================
+2026-12-05 15:59:55,088  INFO     TECHPULSE Digest — 2026-12-05 15:59 UTC
+2026-12-05 15:59:55,088  INFO     ============================================================
+2026-12-05 15:59:55,088  INFO     Step 1/3 — Crawling feeds…
+2026-12-05 15:59:55,199  INFO       Hacker News                    → 0 significant articles
+2026-12-05 15:59:55,293  INFO       VentureBeat AI                 → 0 significant articles
+2026-12-05 15:59:55,565  INFO       Ars Technica                   → 0 significant articles
+2026-12-05 15:59:56,129  INFO       The Register AI                → 0 significant articles
+2026-12-05 15:59:56,261  INFO       MIT Tech Review                → 0 significant articles
+2026-12-05 15:59:56,407  INFO       Dev.to AI                      → 6 significant articles
+2026-12-05 15:59:56,588  INFO       Dev.to Programming             → 1 significant articles
+2026-12-05 15:59:56,751  INFO       GitHub Blog                    → 0 significant articles
+2026-12-05 15:59:57,576  INFO       Google Research                → 0 significant articles
+2026-12-05 15:59:57,714  INFO       Reddit r/MachineLearning       → 0 significant articles
+2026-12-05 15:59:57,803  INFO       Reddit r/LocalLLaMA            → 0 significant articles
+2026-12-05 15:59:57,970  INFO       InfoQ                          → 4 significant articles
+2026-12-05 15:59:58,090  INFO       Towards Data Science           → 2 significant articles
+2026-12-05 15:59:58,295  INFO       Wired AI                       → 0 significant articles
+2026-12-05 15:59:58,386  INFO       TechCrunch AI                  → 0 significant articles
+2026-12-05 15:59:58,386  INFO     Fetching images for top articles…
+2026-12-05 15:59:58,535  INFO       🖼  I checked my projects for post-quantum encryption with Claud
+2026-12-05 15:59:58,634  INFO       🖼  Mochi 1: Make Free AI Videos With Genmo's Open-Source 10B Mo
+2026-12-05 15:59:58,744  INFO       🖼  China Unveils 'Dasheng', Its First Humanoid Robot Soldier — 
+2026-12-05 15:59:58,844  INFO       🖼  Sandchart: an open-source chart app where an AI agent trades
+2026-12-05 15:59:59,087  INFO       🖼  Google Open-Sources ABFS to Accelerate Development in Large 
+2026-12-05 15:59:59,191  INFO       🖼  Staff and measure an engineering AI tool rollout
+2026-12-05 15:59:59,192  INFO     Total selected: 13 articles from 15 feeds
+2026-12-05 15:59:59,192  INFO     Selected 13 significant articles
+2026-12-05 15:59:59,192  INFO     Step 2/3 — Generating digest…
+2026-12-05 15:59:59,517  WARNING  Groq summarization failed (Client.__init__() got an unexpected keyword argument 'proxies'), using extractive fallback
+2026-12-05 15:59:59,517  WARNING  GROQ_API_KEY not set — using extractive fallback (no LLM)
+2026-12-05 15:59:59,517  INFO     Step 3/3 — Rendering HTML…
+2026-12-05 15:59:59,518  INFO     ────────────────────────────────────────────────────────────
+2026-12-05 15:59:59,518  INFO     Done!  Open: output/index.html
+2026-12-05 15:59:59,518  INFO     Headline: I checked my projects for post-quantum encryption with Claude Code. None passed

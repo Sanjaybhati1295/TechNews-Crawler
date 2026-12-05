@@ -1,0 +1,145 @@
+{
+  "digest": {
+    "headline": "I checked my projects for post-quantum encryption with Claude Code. None passed",
+    "tldr": "Today's digest covers 13 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "I checked my projects for post-quantum encryption with Claude Code. None passed (Dev.to AI). Mochi 1: Make Free AI Videos With Genmo's Open-Source 10B Model — No Powerful PC Needed (Dev.to AI). China Unveils 'Dasheng', Its First Humanoid Robot Soldier — With Robot Wolves at Its Side (Dev.to AI). Sandchart: an open-source chart app where an AI agent trades history without seeing the future (Dev.to AI). Google Open-Sources ABFS to Accelerate Development in Large Git Repositories (InfoQ)."
+      }
+    ],
+    "key_takeaway": "Last week my timeline filled up with post-quantum encryption. The NSA published a getting started guide. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle signed a joint statement on moving to it. Anthropic released a set of papers on lattice cryptography.\n\nSo I did the thing you probably should: I checked my own projects. All of them. Not one fully reached post-quantum ready. And it was never the main site, it was always some admin panel or an API I had stopped thinking about.\n\nI turned that work into a skill so you don’t have to repeat it. Here’s the 10 second versio"
+  },
+  "articles": [
+    {
+      "id": "c665ff9dc7d3",
+      "title": "I checked my projects for post-quantum encryption with Claude Code. None passed",
+      "url": "https://dev.to/dani_avila7/i-checked-my-projects-for-post-quantum-encryption-with-claude-code-none-passed-65c",
+      "summary": "Last week my timeline filled up with post-quantum encryption. The NSA published a getting started guide. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle signed a joint statement on moving to it. Anthropic released a set of papers on lattice cryptography.\n\nSo I did the thing you probably should: I checked my own projects. All of them. Not one fully reached post-quantum ready. And it was never the main site, it was always some admin panel or an API I had stopped thinking about.\n\nI turned that work into a skill so you don’t have to repeat it. Here’s the 10 second versio",
+      "source": "Dev.to AI",
+      "published": "2026-12-05T15:53:33+00:00",
+      "score": 4.39,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fahxisknyffpwxcns679x.jpeg"
+    },
+    {
+      "id": "3cdacae020a1",
+      "title": "Mochi 1: Make Free AI Videos With Genmo's Open-Source 10B Model — No Powerful PC Needed",
+      "url": "https://dev.to/haroonch_rashid_72f1d7e31/mochi-1-make-free-ai-videos-with-genmos-open-source-10b-model-no-powerful-pc-needed-m47",
+      "summary": "Mochi 1 is a text-to-video model that lets anyone create AI videos for free — no powerful PC, no credit card, no experience needed.\n\n\n  \n  \n  What is Mochi 1?\n\n\nMochi 1 is Genmo's open-source text-to-video model. Built on a 10-billion-parameter architecture and released under the Apache 2.0 licence, it was the largest openly released video model of its time when it launched in October 2024, and it is still one of the best free ways to make AI videos. It produces 480p videos up to 5.4 seconds long at 30 frames per second.\n\n\n  \n  \n  3 ways to use Mochi 1\n\n\n1. Genmo Playground — the easiest route",
+      "source": "Dev.to AI",
+      "published": "2026-12-05T15:49:51+00:00",
+      "score": 4.39,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa7zdooeg1zcmeekjkwr1.png"
+    },
+    {
+      "id": "6c300eeb7bb0",
+      "title": "China Unveils 'Dasheng', Its First Humanoid Robot Soldier — With Robot Wolves at Its Side",
+      "url": "https://dev.to/haroonch_rashid_72f1d7e31/china-unveils-dasheng-its-first-humanoid-robot-soldier-with-robot-wolves-at-its-side-g3i",
+      "summary": "China has unveiled \"Dasheng\", its first humanoid robot soldier — and brought along a pack of four-legged \"robot wolves\".\n\n\n  \n  \n  A first look at Dasheng\n\n\nThe unveiling came in footage on the CCTV military channel on 3 December 2026. A life-size, helmeted humanoid is shown crawling across the ground and placing a dummy demolition charge, alongside three robotic quadrupeds, to clear the way for human troops. The robot was built by China North Industries Group (NORINCO), and the footage looks like a teaser for a public display at Airshow China in Zhuhai next week.\n\n\"Dasheng\" is the codename, a",
+      "source": "Dev.to AI",
+      "published": "2026-12-05T15:47:58+00:00",
+      "score": 4.39,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw5l2kfubly8dkg8jdgf9.png"
+    },
+    {
+      "id": "d7ed303c489d",
+      "title": "Sandchart: an open-source chart app where an AI agent trades history without seeing the future",
+      "url": "https://dev.to/bonki/sandchart-an-open-source-chart-app-where-an-ai-agent-trades-history-without-seeing-the-future-33o8",
+      "summary": "TradingView's free plan gets tighter every year. Reviews list two indicators per chart, one chart per tab, a few alerts, ads and a limited bar replay. Paid plans cost about $13 to $240 a month. Its new AI Copilot is a separate paid add-on.\n\nSandchart is a free alternative for crypto charts. It is a desktop app for macOS, Windows and Linux, open source under MIT/Apache-2.0. There is no account, no subscription, no ads and no telemetry. It has custom indicators, bar replay with paper trading, alerts, and an MCP server so your AI agent can work with your charts.\n\nRepository: github.com/kennnyz/sa",
+      "source": "Dev.to AI",
+      "published": "2026-12-05T15:50:47+00:00",
+      "score": 3.89,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnnrj9xhpftxl06je3e6d.jpg"
+    },
+    {
+      "id": "75bb16e64d32",
+      "title": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories",
+      "url": "https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Recently released on GitHub, Google ABFS (Another Build File Service) aims to accelerate development on large Git repositories by reducing checkout and build times. Originally developed to speed up Android builds, ABFS is being extended to work with Bazel and Chromium. By Sergio De Simone",
+      "source": "InfoQ",
+      "published": "2026-12-05T12:00:00+00:00",
+      "score": 3.78,
+      "image": "https://res.infoq.com/news/2026/12/google-abfs-large-git-repos/en/headerimage/google-adk-java-1-0-1796468730920.jpeg"
+    },
+    {
+      "id": "2d7701ebbdd6",
+      "title": "Staff and measure an engineering AI tool rollout",
+      "url": "https://dev.to/conorbronsdon/staff-and-measure-an-engineering-ai-tool-rollout-2809",
+      "summary": "Give one senior, long-tenured engineer ownership of AI adoption, post every experiment where the team can see it, and score the rollout on whether coding agents or automations raised overall velocity. Claire Vo called that appointment the shift that made the biggest difference in engineering adoption at LaunchDarkly. The reports she counted came back as two helpful wins for every one total dud.\n\nClaire Vo, then chief product and technology officer at LaunchDarkly, is founder of ChatPRD and host of the How I AI podcast. This episode aired in August 2025.\n\n\n  \n  \n  How do you pick the engineer w",
+      "source": "Dev.to Programming",
+      "published": "2026-12-05T15:30:10+00:00",
+      "score": 3.67,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fchainofthought.show%2Fog%2Fepisode-cards%2F36-how-ai-velocity-is-rewriting-the-rules-for-engineering-leaders-chatprds-claire-vo.jpg"
+    },
+    {
+      "id": "8d0a33754047",
+      "title": "Who refuses the double booking?",
+      "url": "https://dev.to/kayashaolu/who-refuses-the-double-booking-4pem",
+      "summary": "A guest has a listing booked for nights 10 through 14. Another guest asks for night 12 only.\n\nTheir dates do not match. The start is different, the end is different. If your check compares check-in to check-in, it waves this booking through.\n\nThat is a perfectly reasonable first thing to write. Compare the dates, see they differ, move on. It is also where the bug lives.\n\nThe real test is a range test. Two stays clash when each one starts before the other one ends. Night 12 inside a five-night stay fails that test, so that is the test case to write first. If your code passes it, you have the ri",
+      "source": "Dev.to AI",
+      "published": "2026-12-05T15:44:59+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "1c3fd90fe2ae",
+      "title": "Build an AI API Site You Can Monetize: Customer Onboarding and Per-Customer Keys",
+      "url": "https://dev.to/germey/build-an-ai-api-site-you-can-monetize-customer-onboarding-and-per-customer-keys-47i3",
+      "summary": "An AI API business needs more than model endpoints. A customer must be able to discover a service, understand its price, create an account, obtain a credential, and make a small verified request without receiving a secret from the site operator.\n\nThis tutorial covers that complete onboarding path for an Ace Data Cloud white-label API portal. The goal is a branded developer storefront—not a separately deployed gateway or an isolated tenant identity system. Ace Data Cloud supplies the underlying platform; you configure the customer-facing brand, catalog, pricing, documentation, and support path.",
+      "source": "Dev.to AI",
+      "published": "2026-12-05T15:42:34+00:00",
+      "score": 3.48,
+      "image": null
+    },
+    {
+      "id": "1a6f1645c325",
+      "title": "Why Softmax Classifiers Never Say \"None\" Until You Train on No-Answer Cases",
+      "url": "https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/",
+      "summary": "An ablation on 7,537 cases shows a plain softmax with a threshold falls to 61% right decisions, while models trained on no-answer cases reach about 69%.\nThe post Why Softmax Classifiers Never Say &quot;None&quot; Until You Train on No-Answer Cases appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-05T15:00:00+00:00",
+      "score": 3.44,
+      "image": null
+    },
+    {
+      "id": "16d1186cd485",
+      "title": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm",
+      "url": "https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Cloudflare has introduced QuePaxa, a novel consensus algorithm designed to maintain progress without relying on a stable leader. Unlike traditional leader-based approaches, QuePaxa allows nodes to make progress despite leader failures, potentially reducing delays caused by leader election and recovery. By Renato Losio",
+      "source": "InfoQ",
+      "published": "2026-12-05T05:42:00+00:00",
+      "score": 3.13,
+      "image": null
+    },
+    {
+      "id": "7f7116d35116",
+      "title": "AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents",
+      "url": "https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "AWS has put Greenlight into preview, a service that drafts agent rules from documents and traces, checks them with automated reasoning, and enforces approved policies outside the agent. By Daniel Dominguez",
+      "source": "InfoQ",
+      "published": "2026-12-04T10:33:00+00:00",
+      "score": 2.76,
+      "image": null
+    },
+    {
+      "id": "e7b0933be366",
+      "title": "QLoRA Fine-Tuning on One RTX 4090 Doubled Qwen's Working Blender Scripts",
+      "url": "https://towardsdatascience.com/qlora-fine-tuning-on-one-rtx-4090-doubled-qwens-working-blender-scripts/",
+      "summary": "How QLoRA, gradient checkpointing, and loss chunking fit a 27B fine-tune into 24 GiB, trained overnight on 2,000 Sonnet-written diorama scripts.\nThe post QLoRA Fine-Tuning on One RTX 4090 Doubled Qwen's Working Blender Scripts appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-04T12:00:00+00:00",
+      "score": 2.14,
+      "image": null
+    },
+    {
+      "id": "a82d16b3b39b",
+      "title": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ",
+      "url": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Microsoft has made Azure HorizonDB, its PostgreSQL-compatible database with disaggregated compute and storage, generally available in 13 regions, a year after its Ignite 2025 preview. The release adds in-database AI functions and hybrid search, while a serverless Fabric HorizonDB enters preview and several operational features remain missing. By Steef-Jan Wiggers",
+      "source": "InfoQ",
+      "published": "2026-12-04T08:13:00+00:00",
+      "score": 2.13,
+      "image": null
+    }
+  ]
+}

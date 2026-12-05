@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tech Digest — Saturday, December 05, 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink:      #1a1a1a;
+      --ink2:     #444;
+      --ink3:     #888;
+      --rule:     #d8d0c4;
+      --bg:       #faf8f4;
+      --accent:   #c0392b;
+      --surface:  #f2ede6;
+      --serif:    'Source Serif 4', Georgia, serif;
+      --display:  'Playfair Display', Georgia, serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--serif);
+      font-weight: 300;
+      line-height: 1.75;
+    }
+
+    /* ── Masthead ── */
+    .masthead {
+      border-bottom: 3px double var(--ink);
+      padding: 2.5rem 0 1.5rem;
+      text-align: center;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .masthead-label {
+      font-family: var(--serif);
+      font-size: 0.7rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      margin-bottom: 0.6rem;
+    }
+    .masthead-title {
+      font-family: var(--display);
+      font-size: clamp(2.4rem, 6vw, 4rem);
+      font-weight: 900;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+    .masthead-title em {
+      color: var(--accent);
+      font-style: normal;
+    }
+    .masthead-date {
+      margin-top: 0.9rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink3);
+    }
+
+    /* ── Layout ── */
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 1.5rem 4rem;
+    }
+
+    /* ── TLDR Banner ── */
+    .tldr {
+      border-left: 4px solid var(--accent);
+      background: var(--surface);
+      padding: 1.2rem 1.5rem;
+      margin: 2.5rem 0 2rem;
+      font-size: 1.05rem;
+      font-style: italic;
+      color: var(--ink2);
+    }
+    .tldr strong {
+      display: block;
+      font-family: var(--display);
+      font-size: 0.72rem;
+      font-style: normal;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.4rem;
+    }
+
+    /* ── Image Strip ── */
+    .image-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1px;
+      background: var(--rule);
+      border: 1px solid var(--rule);
+      margin: 2rem 0;
+      overflow: hidden;
+    }
+    .img-card {
+      display: block;
+      background: var(--surface);
+      text-decoration: none;
+      overflow: hidden;
+    }
+    .img-card img {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+    .img-card:hover img { transform: scale(1.03); }
+    .img-caption {
+      padding: 0.7rem 0.9rem;
+    }
+    .img-source {
+      display: block;
+      font-size: 0.62rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.2rem;
+    }
+    .img-title {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 400;
+      color: var(--ink2);
+      line-height: 1.4;
+    }
+
+    /* ── Rule ── */
+    hr {
+      border: none;
+      border-top: 1px solid var(--rule);
+      margin: 2.5rem 0;
+    }
+
+    /* ── Sections ── */
+    .section { margin: 2.5rem 0; }
+    .section h2 {
+      font-family: var(--display);
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--ink);
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 1.2rem;
+    }
+    .section-body p {
+      font-size: 1.02rem;
+      line-height: 1.8;
+      color: var(--ink2);
+      margin-bottom: 1rem;
+    }
+
+    /* ── Key Takeaway ── */
+    .takeaway {
+      background: var(--ink);
+      color: #f5f0e8;
+      padding: 1.5rem 2rem;
+      margin: 2.5rem 0;
+      font-family: var(--display);
+      font-size: 1.15rem;
+      font-weight: 400;
+      font-style: italic;
+      line-height: 1.55;
+      position: relative;
+    }
+    .takeaway::before {
+      content: '★  KEY TAKEAWAY';
+      display: block;
+      font-family: var(--serif);
+      font-size: 0.65rem;
+      font-style: normal;
+      letter-spacing: 0.18em;
+      color: #c0a882;
+      margin-bottom: 0.6rem;
+    }
+
+    /* ── Sources bar ── */
+    .sources-bar {
+      font-size: 0.72rem;
+      color: var(--ink3);
+      letter-spacing: 0.04em;
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+      padding: 0.6rem 0;
+      margin: 2rem 0;
+    }
+    .sources-bar span { margin-right: 0.5rem; }
+
+    /* ── References ── */
+    .refs-title {
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      margin-bottom: 1rem;
+    }
+    .ref-link {
+      display: flex;
+      gap: 0.7rem;
+      align-items: baseline;
+      padding: 0.5rem 0;
+      border-bottom: 1px solid var(--rule);
+      text-decoration: none;
+      transition: background 0.1s;
+    }
+    .ref-link:hover { background: var(--surface); padding-left: 0.4rem; }
+    .ref-source {
+      font-size: 0.63rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      white-space: nowrap;
+      flex-shrink: 0;
+      width: 130px;
+    }
+    .ref-title {
+      font-size: 0.85rem;
+      color: var(--ink2);
+      line-height: 1.4;
+    }
+
+    /* ── Footer ── */
+    footer {
+      border-top: 3px double var(--ink);
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 1.5rem;
+      text-align: center;
+      font-size: 0.72rem;
+      letter-spacing: 0.06em;
+      color: var(--ink3);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="masthead">
+    <div class="masthead-label">Daily AI & Tech Intelligence</div>
+    <div class="masthead-title">TECH<em>PULSE</em></div>
+    <div class="masthead-date">Saturday, December 05, 2026</div>
+  </div>
+
+  <div class="container">
+
+    <div class="tldr">
+      <strong>Today in Brief</strong>
+      Today&#x27;s digest covers 13 significant stories across AI, developer tools, and the tech industry.
+    </div>
+
+    <div class="image-strip">
+            <a class="img-card" href="https://dev.to/dani_avila7/i-checked-my-projects-for-post-quantum-encryption-with-claude-code-none-passed-65c" target="_blank" rel="noopener">
+              <img src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fahxisknyffpwxcns679x.jpeg" alt="I checked my projects for post-quantum encryption with Claude Code. None passed" loading="lazy" onerror="this.parentElement.style.display='none'" />
+              <div class="img-caption">
+                <span class="img-source">Dev.to AI</span>
+                <span class="img-title">I checked my projects for post-quantum encryption with Claude Code. No…</span>
+              </div>
+            </a>
+            <a class="img-card" href="https://dev.to/haroonch_rashid_72f1d7e31/mochi-1-make-free-ai-videos-with-genmos-open-source-10b-model-no-powerful-pc-needed-m47" target="_blank" rel="noopener">
+              <img src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa7zdooeg1zcmeekjkwr1.png" alt="Mochi 1: Make Free AI Videos With Genmo&#x27;s Open-Source 10B Model — No Powerful PC Needed" loading="lazy" onerror="this.parentElement.style.display='none'" />
+              <div class="img-caption">
+                <span class="img-source">Dev.to AI</span>
+                <span class="img-title">Mochi 1: Make Free AI Videos With Genmo&#x27;s Open-Source 10B Model — No P…</span>
+              </div>
+            </a>
+            <a class="img-card" href="https://dev.to/haroonch_rashid_72f1d7e31/china-unveils-dasheng-its-first-humanoid-robot-soldier-with-robot-wolves-at-its-side-g3i" target="_blank" rel="noopener">
+              <img src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw5l2kfubly8dkg8jdgf9.png" alt="China Unveils &#x27;Dasheng&#x27;, Its First Humanoid Robot Soldier — With Robot Wolves at Its Side" loading="lazy" onerror="this.parentElement.style.display='none'" />
+              <div class="img-caption">
+                <span class="img-source">Dev.to AI</span>
+                <span class="img-title">China Unveils &#x27;Dasheng&#x27;, Its First Humanoid Robot Soldier — With Robot…</span>
+              </div>
+            </a></div>
+
+    <div class="sources-bar">Sourced from: <span>Dev.to AI</span> · <span>InfoQ</span> · <span>Dev.to Programming</span> · <span>Towards Data Science</span></div>
+
+    
+        <div class="section">
+          <h2>AI &amp; ML</h2>
+          <div class="section-body"><p>I checked my projects for post-quantum encryption with Claude Code. None passed (Dev.to AI). Mochi 1: Make Free AI Videos With Genmo&#x27;s Open-Source 10B Model — No Powerful PC Needed (Dev.to AI). China Unveils &#x27;Dasheng&#x27;, Its First Humanoid Robot Soldier — With Robot Wolves at Its Side (Dev.to AI). Sandchart: an open-source chart app where an AI agent trades history without seeing the future (Dev.to AI). Google Open-Sources ABFS to Accelerate Development in Large Git Repositories (InfoQ).</p></div>
+        </div>
+
+    <div class="takeaway">Last week my timeline filled up with post-quantum encryption. The NSA published a getting started guide. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle signed a joint statement on moving to it. Anthropic released a set of papers on lattice cryptography.
+
+So I did the thing you probably should: I checked my own projects. All of them. Not one fully reached post-quantum ready. And it was never the main site, it was always some admin panel or an API I had stopped thinking about.
+
+I turned that work into a skill so you don’t have to repeat it. Here’s the 10 second versio</div>
+
+    <hr />
+
+    <div class="refs-title">Source Articles (13 crawled)</div>
+    <div class="refs">
+        <a class="ref-link" href="https://dev.to/dani_avila7/i-checked-my-projects-for-post-quantum-encryption-with-claude-code-none-passed-65c" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to AI</span>
+          <span class="ref-title">I checked my projects for post-quantum encryption with Claude Code. None passed</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/haroonch_rashid_72f1d7e31/mochi-1-make-free-ai-videos-with-genmos-open-source-10b-model-no-powerful-pc-needed-m47" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to AI</span>
+          <span class="ref-title">Mochi 1: Make Free AI Videos With Genmo&#x27;s Open-Source 10B Model — No Powerful PC Needed</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/haroonch_rashid_72f1d7e31/china-unveils-dasheng-its-first-humanoid-robot-soldier-with-robot-wolves-at-its-side-g3i" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to AI</span>
+          <span class="ref-title">China Unveils &#x27;Dasheng&#x27;, Its First Humanoid Robot Soldier — With Robot Wolves at Its Side</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/bonki/sandchart-an-open-source-chart-app-where-an-ai-agent-trades-history-without-seeing-the-future-33o8" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to AI</span>
+          <span class="ref-title">Sandchart: an open-source chart app where an AI agent trades history without seeing the future</span>
+        </a>
+        <a class="ref-link" href="https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener">
+          <span class="ref-source">InfoQ</span>
+          <span class="ref-title">Google Open-Sources ABFS to Accelerate Development in Large Git Repositories</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/conorbronsdon/staff-and-measure-an-engineering-ai-tool-rollout-2809" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to Programming</span>
+          <span class="ref-title">Staff and measure an engineering AI tool rollout</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/kayashaolu/who-refuses-the-double-booking-4pem" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to AI</span>
+          <span class="ref-title">Who refuses the double booking?</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/germey/build-an-ai-api-site-you-can-monetize-customer-onboarding-and-per-customer-keys-47i3" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to AI</span>
+          <span class="ref-title">Build an AI API Site You Can Monetize: Customer Onboarding and Per-Customer Keys</span>
+        </a>
+        <a class="ref-link" href="https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/" target="_blank" rel="noopener">
+          <span class="ref-source">Towards Data Science</span>
+          <span class="ref-title">Why Softmax Classifiers Never Say &quot;None&quot; Until You Train on No-Answer Cases</span>
+        </a>
+        <a class="ref-link" href="https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener">
+          <span class="ref-source">InfoQ</span>
+          <span class="ref-title">Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm</span>
+        </a>
+        <a class="ref-link" href="https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener">
+          <span class="ref-source">InfoQ</span>
+          <span class="ref-title">AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents</span>
+        </a>
+        <a class="ref-link" href="https://towardsdatascience.com/qlora-fine-tuning-on-one-rtx-4090-doubled-qwens-working-blender-scripts/" target="_blank" rel="noopener">
+          <span class="ref-source">Towards Data Science</span>
+          <span class="ref-title">QLoRA Fine-Tuning on One RTX 4090 Doubled Qwen&#x27;s Working Blender Scripts</span>
+        </a>
+        <a class="ref-link" href="https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener">
+          <span class="ref-source">InfoQ</span>
+          <span class="ref-title">Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ</span>
+        </a></div>
+
+  </div>
+
+  <footer>
+    TECHPULSE · Generated Saturday, December 05, 2026 · 13 articles crawled from 4 sources
+  </footer>
+
+</body>
+</html>
