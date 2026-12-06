@@ -7244,3 +7244,36 @@
 2026-12-05 15:59:59,518  INFO     ────────────────────────────────────────────────────────────
 2026-12-05 15:59:59,518  INFO     Done!  Open: output/index.html
 2026-12-05 15:59:59,518  INFO     Headline: I checked my projects for post-quantum encryption with Claude Code. None passed
+2026-12-06 16:01:11,278  INFO     ============================================================
+2026-12-06 16:01:11,278  INFO     TECHPULSE Digest — 2026-12-06 16:01 UTC
+2026-12-06 16:01:11,278  INFO     ============================================================
+2026-12-06 16:01:11,278  INFO     Step 1/3 — Crawling feeds…
+2026-12-06 16:01:11,358  INFO       Hacker News                    → 1 significant articles
+2026-12-06 16:01:11,492  INFO       VentureBeat AI                 → 0 significant articles
+2026-12-06 16:01:11,583  INFO       Ars Technica                   → 0 significant articles
+2026-12-06 16:01:12,593  INFO       The Register AI                → 0 significant articles
+2026-12-06 16:01:12,713  INFO       MIT Tech Review                → 0 significant articles
+2026-12-06 16:01:12,939  INFO       Dev.to AI                      → 2 significant articles
+2026-12-06 16:01:13,108  INFO       Dev.to Programming             → 4 significant articles
+2026-12-06 16:01:13,297  INFO       GitHub Blog                    → 0 significant articles
+2026-12-06 16:01:14,091  INFO       Google Research                → 0 significant articles
+2026-12-06 16:01:14,189  INFO       Reddit r/MachineLearning       → 0 significant articles
+2026-12-06 16:01:14,285  INFO       Reddit r/LocalLLaMA            → 0 significant articles
+2026-12-06 16:01:14,595  INFO       InfoQ                          → 3 significant articles
+2026-12-06 16:01:14,751  INFO       Towards Data Science           → 3 significant articles
+2026-12-06 16:01:15,044  INFO       Wired AI                       → 0 significant articles
+2026-12-06 16:01:15,127  INFO       TechCrunch AI                  → 1 significant articles
+2026-12-06 16:01:15,127  INFO     Fetching images for top articles…
+2026-12-06 16:01:15,260  INFO       🖼  OpenAI and Anthropic's Cryptographic Discovery: Why AI Is Ch
+2026-12-06 16:01:15,623  INFO       🖼  Microsoft Makes Foundry Local and GitHub Enterprise Local Ge
+2026-12-06 16:01:15,704  INFO       🖼  Awesome Indie Projects: A New Automated Platform for Discove
+2026-12-06 16:01:15,869  INFO       🖼  Cost-Effective Fundraising for AI Startups.
+2026-12-06 16:01:15,869  INFO     Total selected: 14 articles from 15 feeds
+2026-12-06 16:01:15,869  INFO     Selected 14 significant articles
+2026-12-06 16:01:15,869  INFO     Step 2/3 — Generating digest…
+2026-12-06 16:01:16,111  WARNING  Groq summarization failed (Client.__init__() got an unexpected keyword argument 'proxies'), using extractive fallback
+2026-12-06 16:01:16,112  WARNING  GROQ_API_KEY not set — using extractive fallback (no LLM)
+2026-12-06 16:01:16,112  INFO     Step 3/3 — Rendering HTML…
+2026-12-06 16:01:16,112  INFO     ────────────────────────────────────────────────────────────
+2026-12-06 16:01:16,113  INFO     Done!  Open: output/index.html
+2026-12-06 16:01:16,113  INFO     Headline: OpenAI and Anthropic's Cryptographic Discovery: Why AI Is Changing the Assumptions Behind Security Architecture
