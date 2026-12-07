@@ -1,0 +1,145 @@
+{
+  "digest": {
+    "headline": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+    "tldr": "Today's digest covers 13 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations (TechCrunch AI). AI Decision Models in 2026: Jev and 9 Alternatives Compared (Benchmarks, Pricing, Gotchas) (Dev.to Programming). Architecting Cyclic Multi-Agent Systems with LangGraph State Machines (Dev.to AI). Copilot Fusion: #1 among coding agents, at one-third the cost (GitHub Blog). AI’s cryptography scare exposed a communication problem that isn’t going away (MIT Tech Review)."
+      }
+    ],
+    "key_takeaway": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
+  },
+  "articles": [
+    {
+      "id": "01fef3f40621",
+      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-07T15:47:33+00:00",
+      "score": 4.45,
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800"
+    },
+    {
+      "id": "51571a51ce60",
+      "title": "AI Decision Models in 2026: Jev and 9 Alternatives Compared (Benchmarks, Pricing, Gotchas)",
+      "url": "https://dev.to/shano_ksam_c69d0b0c0bb2f/ai-decision-models-in-2026-jev-and-9-alternatives-compared-benchmarks-pricing-gotchas-4hj1",
+      "summary": "Most of the AI inside a support or routing pipeline was never about writing. It was about deciding: which queue, how urgent, is this a duplicate, does this message contain something that should not leave the building.\n\nFor years we pushed those calls through a rules engine (cheap, brittle) or a large language model (flexible, slow, and awkward to parse). Since September 2026 there is a third option: decision models. TypeSafe AI's Jev started the category, and within weeks OpenAI, Microsoft, Google, Perplexity, Alibaba, Amazon, Cloudflare and Liquid AI had shipped their own.\n\nI built a small ha",
+      "source": "Dev.to Programming",
+      "published": "2026-12-07T19:25:19+00:00",
+      "score": 4.05,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnuoz4u4gbmkxfrtt94iy.png"
+    },
+    {
+      "id": "671846cb7fcd",
+      "title": "Architecting Cyclic Multi-Agent Systems with LangGraph State Machines",
+      "url": "https://dev.to/rahuldubey391/architecting-cyclic-multi-agent-systems-with-langgraph-state-machines-1i6n",
+      "summary": "Traditional data orchestrators like Airflow, Prefect, and early sequential LLM chaining patterns operate on Directed Acyclic Graphs (DAGs). In a DAG, Node A feeds Node B, and execution terminates predictably at Node C. This model works well for deterministic batch ETLs, but it breaks down rapidly when building resilient agentic systems.\n\nAutonomous agents require dynamic loops. An LLM agent rarely generates production-ready code or precise tool arguments on its first attempt. You need reflective loops to validate output and trigger targeted retries, dynamic routing across specialized worker ag",
+      "source": "Dev.to AI",
+      "published": "2026-12-07T20:09:46+00:00",
+      "score": 3.89,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fpublic-files.gumroad.com%2Fm4tlsonb2yv09mp5jx2r2jrrwts8"
+    },
+    {
+      "id": "0d5f0719e6b2",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.\nThe post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog.",
+      "source": "GitHub Blog",
+      "published": "2026-12-07T16:54:29+00:00",
+      "score": 3.81,
+      "image": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png"
+    },
+    {
+      "id": "7c6e87c8ffeb",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-12-07T18:28:21+00:00",
+      "score": 3.8,
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/communicators3.jpg?resize=1200,600"
+    },
+    {
+      "id": "62002a6aa33e",
+      "title": "AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys",
+      "url": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "AWS has relaunched Amplify as one service bundling web hosting, managed PostgreSQL, authentication, and a PostgREST-compatible Data API on flat monthly plans. Built for developers and coding agents, it adds per-branch databases, local backends, and rollback to any of the last 50 deployments, while practitioners question its pause-at-limit model and lock-in. By Steef-Jan Wiggers",
+      "source": "InfoQ",
+      "published": "2026-12-07T07:51:00+00:00",
+      "score": 3.8,
+      "image": "https://res.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/en/headerimage/generatedHeaderImage-1796558753343.jpg"
+    },
+    {
+      "id": "fe7665176d9d",
+      "title": "Chrome 154 Introduces frame-sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes",
+      "url": "https://www.infoq.com/news/2026/12/chrome-154-iframe/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Chrome 154 and Edge 154, stable since 22 September 2026, add native responsive iframes through a frame-sizing CSS property and an opt-in meta tag in the embedded page. Reviewers raised security concerns about unscoped opt-in and XSS. Firefox and Safari have not shipped support, so postMessage-based scripts remain necessary. By Daniel Curtis",
+      "source": "InfoQ",
+      "published": "2026-12-07T16:23:00+00:00",
+      "score": 3.78,
+      "image": null
+    },
+    {
+      "id": "e0b5f0e141ad",
+      "title": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces",
+      "url": "https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Google released version 1.0 of A2UI, an open protocol that lets AI agents return interactive interfaces instead of text. It adds bidirectional function calls, mixed component catalogs, and built-in accessibility. Renderers exist for React, Angular, Lit, Flutter and SwiftUI. Critics raise security concerns, and the Python SDK lacks helpers for the new calls. By Daniel Curtis",
+      "source": "InfoQ",
+      "published": "2026-12-07T06:39:00+00:00",
+      "score": 3.74,
+      "image": null
+    },
+    {
+      "id": "713b61aeaf80",
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-07T13:00:00+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "af791d9eeb74",
+      "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
+      "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing new foundation models, previewing services to build and manage AI agents, and launching new infrastructure for AI workloads. By Renato Losio",
+      "source": "InfoQ",
+      "published": "2026-12-06T20:07:00+00:00",
+      "score": 3.45,
+      "image": null
+    },
+    {
+      "id": "d99213efcc9d",
+      "title": "Graph Memory for Coding Agents, Explained With a Claude Code Plugin",
+      "url": "https://towardsdatascience.com/graph-memory-for-coding-agents-explained-with-a-claude-code-plugin/",
+      "summary": "Hooks push file- and command-specific knowledge into context, a Haiku judge retires stale items.\nThe post Graph Memory for Coding Agents, Explained With a Claude Code Plugin appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-07T12:00:00+00:00",
+      "score": 3.44,
+      "image": null
+    },
+    {
+      "id": "3db01973841f",
+      "title": "Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS",
+      "url": "https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/",
+      "summary": "Memory caps and client priorities let Qwen3.8-27B run beside a ViT training job on four L40S GPUs: 1.8× slower first tokens, 12.9% less training throughput.\nThe post Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-06T15:00:00+00:00",
+      "score": 2.27,
+      "image": null
+    },
+    {
+      "id": "e14705c2b8e7",
+      "title": "A Practitioner's Guide to 6 Enterprise AI Architecture Patterns",
+      "url": "https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/",
+      "summary": "Built for platform teams moving past POCs: how LiteLLM failover, MCP tool catalogs, and OPA Rego rules keep agents portable and auditable.\nThe post A Practitioner's Guide to 6 Enterprise AI Architecture Patterns appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-06T13:00:00+00:00",
+      "score": 2.16,
+      "image": null
+    }
+  ]
+}
