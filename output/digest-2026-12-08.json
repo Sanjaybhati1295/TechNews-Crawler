@@ -1,0 +1,279 @@
+{
+  "digest": {
+    "headline": "Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model",
+    "tldr": "Today's digest covers 26 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model (InfoQ). What a Model May Draft About SQLite Query Plans — and What a Human Must Own (Dev.to AI). Meta Muse AI Ireland launch: Technical breakdown of the new creative engine (Dev.to Programming). Nori launches an AI agent to help families manage their everyday lives (TechCrunch AI). Canva launches Cora, a new AI assistant, after layoffs and slowing growth (TechCrunch AI)."
+      },
+      {
+        "title": "Salesforce & AWS",
+        "body": "Free Egress Got a Price Tag: Cloudflare R2 Is Up 23% (Dev.to Programming). Ditching Spark Clusters: Building Zero-Overhead Pipelines with Polars and DuckDB (Dev.to Programming)."
+      }
+    ],
+    "key_takeaway": "Amazon recently unveiled their open-weight agentic reasoning model Ergo. Ergo is a 1.1T parameter mixture-of-experts (MoE) model that outperforms other U.S. open-weight models on seven coding benchmarks and beats all open-weight models on four. By Anthony Alford"
+  },
+  "articles": [
+    {
+      "id": "1c5799ab2a60",
+      "title": "Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model",
+      "url": "https://www.infoq.com/news/2026/12/amazon-ergo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Amazon recently unveiled their open-weight agentic reasoning model Ergo. Ergo is a 1.1T parameter mixture-of-experts (MoE) model that outperforms other U.S. open-weight models on seven coding benchmarks and beats all open-weight models on four. By Anthony Alford",
+      "source": "InfoQ",
+      "published": "2026-12-08T15:00:00+00:00",
+      "score": 4.97,
+      "image": "https://res.infoq.com/news/2026/12/amazon-ergo/en/headerimage/generatedHeaderImage-1796485003466.jpg"
+    },
+    {
+      "id": "b613ae2834a9",
+      "title": "What a Model May Draft About SQLite Query Plans — and What a Human Must Own",
+      "url": "https://dev.to/github_7727/what-a-model-may-draft-about-sqlite-query-plans-and-what-a-human-must-own-g9h",
+      "summary": "SQLite's documentation says that the diagnostic output format can change between SQLite releases (https://www.sqlite.org/eqp.html). That one sentence is enough to separate two jobs in an AI-assisted documentation workflow: restating what the query-plan diagnostic means, and recording what one schema, query, and version produced. The first is a documentation claim; the second is dated evidence. The decision rule below is a hypothetical editorial policy, not a SQLite rule.\n\n\n  \n  \n  Scope and prerequisites\n\n\nA team that generates reference docs from a database repository can create pages that re",
+      "source": "Dev.to AI",
+      "published": "2026-12-08T19:08:54+00:00",
+      "score": 4.4,
+      "image": "https://dev-to-uploads.s3.amazonaws.com/uploads/articles/3otvb2z646ytpt1hl2rv.jpg"
+    },
+    {
+      "id": "2e187e4b5648",
+      "title": "Meta Muse AI Ireland launch: Technical breakdown of the new creative engine",
+      "url": "https://dev.to/claudecraftai/meta-muse-ai-ireland-launch-technical-breakdown-of-the-new-creative-engine-mj8",
+      "summary": "1.2 Milliseconds\n\n\n1.2 milliseconds. That is the latency drop Meta just achieved with the Muse rollout in Ireland, effectively erasing the lag between prompt and high-fidelity generation. This isn't just another model update; it is a fundamental re-architecture of how localized AI handles creative workloads at scale.\n\n\n  \n  \n  Creative Pipeline Shift\n\n\nPreviously, creative pipelines relied on generic weights that struggled with regional nuances and high-bandwidth asset generation. Muse changes the game by utilizing a localized inference layer that prioritizes edge-node data processing. While o",
+      "source": "Dev.to Programming",
+      "published": "2026-12-08T18:45:34+00:00",
+      "score": 4.28,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvg32v66rh939jzv6yxqk.png"
+    },
+    {
+      "id": "330596fd3a77",
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-08T16:00:00+00:00",
+      "score": 4.22,
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/dinner-family-cooking-together-desktop-CqjF9EZ0.webp?resize=1200,593"
+    },
+    {
+      "id": "fe45116b5387",
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "source": "TechCrunch AI",
+      "published": "2026-12-08T18:00:00+00:00",
+      "score": 4.13,
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675"
+    },
+    {
+      "id": "120a4d8e5815",
+      "title": "Free Egress Got a Price Tag: Cloudflare R2 Is Up 23%",
+      "url": "https://dev.to/dishant0406/free-egress-got-a-price-tag-cloudflare-r2-is-up-23-2bma",
+      "summary": "Free egress got a price tag.\n\nCloudflare announced on December 8 that R2 Standard storage goes from $0.015 to $0.0185 per GB-month. That is a 23% increase, effective January 1, 2027 for new subscriptions and March 15, 2027 for existing ones.\n\nEgress stays free. That part did not change, and it is still the reason most people chose R2 in the first place.\n\nBut the reason given for the increase is the interesting part.\n\n\n  \n  \n  What actually changed\n\n\nThe changelog is short and specific. R2 Standard storage moves from $0.015 to $0.0185 per GB-month. Everything else holds: Infrequent Access stays",
+      "source": "Dev.to Programming",
+      "published": "2026-12-08T19:08:57+00:00",
+      "score": 4.1,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fdishant0406%2Fblog-assets%2Fmain%2Fcloudflare-r2-price-increase-cover.png"
+    },
+    {
+      "id": "ae9b7895d0a7",
+      "title": "Ditching Spark Clusters: Building Zero-Overhead Pipelines with Polars and DuckDB",
+      "url": "https://dev.to/techjunky94/ditching-spark-clusters-building-zero-overhead-pipelines-with-polars-and-duckdb-2apj",
+      "summary": "For over a decade, engineering teams defaulted to distributed computing runtimes—chiefly Apache Spark—whenever operational datasets crossed single-node RAM limits. But this architectural default introduces compounding friction: JVM garbage collection stalls, Py4J serialization latency, shuffle partition skew, multi-minute cluster cold-starts, and complex cluster lifecycle orchestration.\n\nModern cloud hardware economics have fundamentally inverted this tradeoff. A single cloud instance (such as an AWS r7i.16xlarge with 64 vCPUs and 512 GiB of RAM) delivers memory and compute bandwidth that dras",
+      "source": "Dev.to Programming",
+      "published": "2026-12-08T19:02:16+00:00",
+      "score": 4.09,
+      "image": null
+    },
+    {
+      "id": "aba798d2b850",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-12-08T17:00:00+00:00",
+      "score": 4.08,
+      "image": null
+    },
+    {
+      "id": "735d35294e09",
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-08T15:01:22+00:00",
+      "score": 4.07,
+      "image": null
+    },
+    {
+      "id": "a93dede7158a",
+      "title": "Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints",
+      "url": "https://www.infoq.com/news/2026/12/aws-api-gateway-api-portal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "AWS has launched the API Portal in Amazon API Gateway, which builds an organization-wide inventory of APIs behind API Gateway, Application Load Balancer, and CloudFront and flags MCP, A2A, and LLM endpoints among them. New AWS WAF API Security and AI Security rule groups add protection for the endpoints it finds. By Steef-Jan Wiggers",
+      "source": "InfoQ",
+      "published": "2026-12-08T09:14:00+00:00",
+      "score": 4.05,
+      "image": null
+    },
+    {
+      "id": "52cf5eee31d4",
+      "title": "OpenAI turned MCP tools into shell scripts. The real trick is where the token lives.",
+      "url": "https://dev.to/ianwieds/openai-turned-mcp-tools-into-shell-scripts-the-real-trick-is-where-the-token-lives-4nm9",
+      "summary": "OpenAI's newest open-source repo has one commit, 40 open issues and pull requests, zero maintainer replies, and nearly 3,000 stars in its first week.\n\nIt turns an MCP server into a folder. Every tool on the server becomes a file you can cat, and running that file calls the tool.\n\nMost of the Hacker News thread argued about whether agents even want that. I think the thread skipped the part that matters: where the credentials end up once your tools are files.\n\n\n  \n  \n  What it is\n\n\nmcpfs is about 8,000 lines of Rust under Apache-2.0, published on Dec 1 as a single commit called \"Initial public r",
+      "source": "Dev.to Programming",
+      "published": "2026-12-08T19:00:00+00:00",
+      "score": 3.89,
+      "image": null
+    },
+    {
+      "id": "40fed6cb80fa",
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-08T14:00:00+00:00",
+      "score": 3.81,
+      "image": null
+    },
+    {
+      "id": "e20e8bbc172e",
+      "title": "C# 15 Unpacked: Popping the Hood on Extension Indexers and Finding a Static Method",
+      "url": "https://dev.to/georgekobaidze/c-15-unpacked-popping-the-hood-on-extension-indexers-and-finding-a-static-method-4i74",
+      "summary": "All the code in this series is available on GitHub. Clone it, run it, and try breaking it yourself. \n\n\n\n\n  \n    \n      \n      \n        georgekobaidze\n       / \n        dotnet11-playground\n      \n    \n    \n      A lightweight playground repository for experimenting with and testing new features introduced in .NET 11 and C# 15.\n    \n  \n  \n    \n\n.NET 11 &amp; C# 15 Playground\n\n\nA lightweight playground repository for experimenting with and testing new features introduced in .NET 11 and C# 15.\nUse it to explore language changes, try out APIs, and validate ideas in isolation without production cons",
+      "source": "Dev.to Programming",
+      "published": "2026-12-08T18:44:19+00:00",
+      "score": 3.77,
+      "image": null
+    },
+    {
+      "id": "e4b89381288c",
+      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "source": "TechCrunch AI",
+      "published": "2026-12-08T16:00:00+00:00",
+      "score": 3.72,
+      "image": null
+    },
+    {
+      "id": "2a180d9a18c9",
+      "title": "Federated Learning for Generative AI, Explained",
+      "url": "https://towardsdatascience.com/federated-learning-for-generative-ai-explained/",
+      "summary": "How LoRA adapters, secure aggregation, and differential privacy let hospitals and banks fine-tune GenAI on data that never leaves their servers.\nThe post Federated Learning for Generative AI, Explained appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-08T14:00:00+00:00",
+      "score": 3.71,
+      "image": null
+    },
+    {
+      "id": "fdeace86b777",
+      "title": "Why nostalgia and retro tech went mainstream this year",
+      "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "summary": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s speech synthesizers.&#160; As befits a streamer whose&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-12-08T09:40:15+00:00",
+      "score": 3.67,
+      "image": null
+    },
+    {
+      "id": "d96c261218c3",
+      "title": "Anthropic makes first payment in record £1.1B settlement",
+      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+      "summary": "Comments",
+      "source": "Hacker News",
+      "published": "2026-12-08T15:34:23+00:00",
+      "score": 3.5,
+      "image": null
+    },
+    {
+      "id": "255d7c6e24ce",
+      "title": "Microsoft's help forum now answers every question with AI in 60 seconds. I keep answering anyway.",
+      "url": "https://dev.to/mattmoore_tech/microsofts-help-forum-now-answers-every-question-with-ai-in-60-seconds-i-keep-answering-anyway-1l5f",
+      "summary": "I've been answering Windows questions on Microsoft Q&amp;A lately. Nothing fancy: printers that won't scan, Phone Link disappearing, activation errors, a laptop with no sound. The kind of stuff people post at 8 PM when something breaks and they just want it working again.\n\nThe first thing you notice there now is the AI answer. Somebody posts a question, and about a minute later there's a reply labelled \"AI answer\" sitting under it. Not roughly, either. I checked the timestamps today: question at 7:45, AI answer at 7:46. Question at 7:52, AI answer at 7:53. Every single one I looked at.\n\nSo the",
+      "source": "Dev.to AI",
+      "published": "2026-12-08T19:08:31+00:00",
+      "score": 3.5,
+      "image": null
+    },
+    {
+      "id": "dd8ba5e6a0d9",
+      "title": "Article Series: Engineering on Shifting Ground: Building Dependable AI Systems",
+      "url": "https://www.infoq.com/articles/engineering-shifting-ground-article-series/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "This series presents QCon AI Engineering capstone projects on building dependable AI systems despite variable outputs and changing models. Three articles cover adverse drug event extraction, suspicious activity report drafting, and Form I-9 reviews. They address reliability checks, evidence grounding, release gates, human review, and tamper-evident decision records. By Hien Luu",
+      "source": "InfoQ",
+      "published": "2026-12-08T10:00:00+00:00",
+      "score": 3.19,
+      "image": null
+    },
+    {
+      "id": "01fef3f40621",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-07T15:47:33+00:00",
+      "score": 3.18,
+      "image": null
+    },
+    {
+      "id": "b9c85b8a1882",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-07T23:21:34+00:00",
+      "score": 3.0,
+      "image": null
+    },
+    {
+      "id": "62002a6aa33e",
+      "title": "AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys",
+      "url": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "AWS has relaunched Amplify as one service bundling web hosting, managed PostgreSQL, authentication, and a PostgREST-compatible Data API on flat monthly plans. Built for developers and coding agents, it adds per-branch databases, local backends, and rollback to any of the last 50 deployments, while practitioners question its pause-at-limit model and lock-in. By Steef-Jan Wiggers",
+      "source": "InfoQ",
+      "published": "2026-12-07T07:51:00+00:00",
+      "score": 2.54,
+      "image": null
+    },
+    {
+      "id": "7c6e87c8ffeb",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-12-07T18:28:21+00:00",
+      "score": 2.53,
+      "image": null
+    },
+    {
+      "id": "fe7665176d9d",
+      "title": "Chrome 154 Introduces frame-sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes",
+      "url": "https://www.infoq.com/news/2026/12/chrome-154-iframe/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Chrome 154 and Edge 154, stable since 22 September 2026, add native responsive iframes through a frame-sizing CSS property and an opt-in meta tag in the embedded page. Reviewers raised security concerns about unscoped opt-in and XSS. Firefox and Safari have not shipped support, so postMessage-based scripts remain necessary. By Daniel Curtis",
+      "source": "InfoQ",
+      "published": "2026-12-07T16:23:00+00:00",
+      "score": 2.51,
+      "image": null
+    },
+    {
+      "id": "713b61aeaf80",
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-07T13:00:00+00:00",
+      "score": 2.22,
+      "image": null
+    },
+    {
+      "id": "d99213efcc9d",
+      "title": "Graph Memory for Coding Agents, Explained With a Claude Code Plugin",
+      "url": "https://towardsdatascience.com/graph-memory-for-coding-agents-explained-with-a-claude-code-plugin/",
+      "summary": "Hooks push file- and command-specific knowledge into context, a Haiku judge retires stale items.\nThe post Graph Memory for Coding Agents, Explained With a Claude Code Plugin appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-07T12:00:00+00:00",
+      "score": 2.17,
+      "image": null
+    }
+  ]
+}
