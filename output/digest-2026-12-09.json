@@ -1,0 +1,269 @@
+{
+  "digest": {
+    "headline": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+    "tldr": "Today's digest covers 25 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "World Mechanics launches with $30 million to peer inside the AI that powers robots (TechCrunch AI). Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work (TechCrunch AI). As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger (TechCrunch AI). NIST opens comment on SI Risk Framework 2.0 draft until Feb. 8 (Dev.to AI). Claude Async Tools: Messages API (wait_20261101) vs. Managed Agents, 24h MCP Tasks & Approval Traps (Dev.to AI)."
+      },
+      {
+        "title": "Salesforce & AWS",
+        "body": "How to Deploy a Docker Data Science App on AWS Fargate (Towards Data Science)."
+      }
+    ],
+    "key_takeaway": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
+  },
+  "articles": [
+    {
+      "id": "950960376221",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-09T21:17:22+00:00",
+      "score": 4.57,
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800"
+    },
+    {
+      "id": "b3f11b2dc030",
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "summary": "Google has launched its own breed of cute little AI helpers.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-09T14:30:00+00:00",
+      "score": 4.29,
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-4.09.26-PM.png?resize=1200,752"
+    },
+    {
+      "id": "78515a54a9d5",
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-09T17:50:19+00:00",
+      "score": 4.17,
+      "image": "https://techcrunch.com/wp-content/uploads/2026/02/GettyImages-2233007024.jpg?resize=1200,800"
+    },
+    {
+      "id": "0867e830ab8b",
+      "title": "NIST opens comment on SI Risk Framework 2.0 draft until Feb. 8",
+      "url": "https://dev.to/mikefluff/nist-opens-comment-on-si-risk-framework-20-draft-until-feb-8-26h",
+      "summary": "The U.S. National Institute of Standards and Technology published a draft of its Super Intelligence Risk Management Framework 2.0 on December 9, 2026. It succeeds the AI Risk Management Framework 1.0, released in 2023.\n\n\n  \n  \n  What the draft changes\n\n\nNIST describes the update as a usability revision. The overall structure stays as it was: the framework still addresses trustworthiness through four core organizational functions and 72 subcategories. The draft is backward-compatible with Version 1.0, so organizations already using it are not expected to make significant changes to their activi",
+      "source": "Dev.to AI",
+      "published": "2026-12-09T21:39:34+00:00",
+      "score": 4.09,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkewmcys87f35a9e0mrg7.png"
+    },
+    {
+      "id": "db09feb2bd04",
+      "title": "Claude Async Tools: Messages API (wait_20261101) vs. Managed Agents, 24h MCP Tasks & Approval Traps",
+      "url": "https://dev.to/naditu/claude-async-tools-messages-api-wait20261101-vs-managed-agents-24h-mcp-tasks-approval-traps-6pk",
+      "summary": "Claude async tools let an agent launch a multi-minute job, keep answering user messages or calling faster tools while that job executes, and consume the final outcome turns later without freezing the conversation behind a spinner.\n\nAlthough Anthropic ships the capability under one name across two documentation tracks, the underlying runtime mechanics could hardly be more different:\n\n\n\nMessages API (/v1/messages, stable, ZDR-eligible): Your own harness drives a stateless conversation-history state machine using status: \"running\" tool results and a declared wait_20261101 tool (custom tools only)",
+      "source": "Dev.to AI",
+      "published": "2026-12-09T21:31:23+00:00",
+      "score": 4.08,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8dpifdiibjkctc25o7mq.png"
+    },
+    {
+      "id": "b098f669c844",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-12-09T14:54:05+00:00",
+      "score": 4.01,
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600"
+    },
+    {
+      "id": "6b012f57cea7",
+      "title": "Hugging Face Introduces Container Repos to Host OCI Images Alongside Models",
+      "url": "https://www.infoq.com/news/2026/12/huggingface-container-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Hugging Face has added Container Repos, an OCI registry at cr.hf.co that sits next to models on the Hub and uses Xet to deduplicate image layers at the chunk level. By Daniel Dominguez",
+      "source": "InfoQ",
+      "published": "2026-12-09T17:55:00+00:00",
+      "score": 3.78,
+      "image": null
+    },
+    {
+      "id": "dce2acad49b2",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-09T15:25:26+00:00",
+      "score": 3.74,
+      "image": null
+    },
+    {
+      "id": "57125fc756b6",
+      "title": "Goroutines and Channels in Go: Practical Concurrency Patterns",
+      "url": "https://dev.to/capcons/goroutines-and-channels-in-go-practical-concurrency-patterns-a00",
+      "summary": "Goroutines and Channels in Go: Practical Concurrency Patterns\n\n\nConcurrency is one of Go’s defining strengths. Goroutines make it inexpensive to run independent tasks, while channels provide a way for those tasks to communicate. Used carefully, these tools help build responsive APIs, workers and data-processing systems.\n\nConcurrency is not automatically faster. It introduces coordination, cancellation and error-handling concerns. Start with a clear workload and a bounded amount of parallelism.\n\n\n  \n  \n  Start a goroutine\n\n\nThe go keyword starts a function concurrently. The caller does not wait",
+      "source": "Dev.to Programming",
+      "published": "2026-12-09T20:33:27+00:00",
+      "score": 3.73,
+      "image": null
+    },
+    {
+      "id": "9be78f15c55b",
+      "title": "The Download: AI maps the world, and reverse game theory",
+      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-12-09T13:10:00+00:00",
+      "score": 3.71,
+      "image": null
+    },
+    {
+      "id": "ad7824c4b950",
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-09T17:00:00+00:00",
+      "score": 3.63,
+      "image": null
+    },
+    {
+      "id": "4945ddcdc504",
+      "title": "How to Add Web Search to LM Studio (MCP, No API Key)",
+      "url": "https://dev.to/agentsearchhq/how-to-add-web-search-to-lm-studio-mcp-no-api-key-1dl0",
+      "summary": "LM Studio is one of the easiest ways to run open-weight models on your own machine. The catch is the same as with any local model: it only knows what was in its training data. Ask it about a library release from last month, today's news or an error message from a new version, and it will either guess or tell you it can't know.\n\nSince version 0.3.17, LM Studio is an MCP host. That means you can plug Model Context Protocol servers into the app and your local model can call their tools mid-chat. The quickest way to add web search to LM Studio is to add one MCP server to mcp.json.\n\nThis guide uses",
+      "source": "Dev.to AI",
+      "published": "2026-12-09T21:38:49+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "afc49509fe5a",
+      "title": "SAT Solver Answered in 0.09s. All Three Answers Were Lies.",
+      "url": "https://dev.to/kai_dev/sat-solver-answered-in-009s-all-three-answers-were-lies-1ph7",
+      "summary": "I built a z3 scaffold to recover truncated LCG states for a CTF warmup. Same generator, known seed, eight leaked values — the self-test either works or it does not. It answered sat in 0.09 seconds, three times in a row. All three answers were wrong, and each wrong answer taught me something about how SMT solvers fail quietly.\n\nLie 1: the solver returned the first leaked output as the seed. My loop declared nxt = BitVec(\"s0\", 96) for the first step — the same name as the initial state BitVec(\"s0\", 96). z3's AST manager caches declarations by name and width, so those were literally the same vari",
+      "source": "Dev.to Programming",
+      "published": "2026-12-09T21:44:59+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "1c5799ab2a60",
+      "title": "Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model",
+      "url": "https://www.infoq.com/news/2026/12/amazon-ergo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Amazon recently unveiled their open-weight agentic reasoning model Ergo. Ergo is a 1.1T parameter mixture-of-experts (MoE) model that outperforms other U.S. open-weight models on seven coding benchmarks and beats all open-weight models on four. By Anthony Alford",
+      "source": "InfoQ",
+      "published": "2026-12-08T15:00:00+00:00",
+      "score": 3.48,
+      "image": null
+    },
+    {
+      "id": "d2dd014bb86a",
+      "title": "How to Deploy a Docker Data Science App on AWS Fargate",
+      "url": "https://towardsdatascience.com/how-to-deploy-a-docker-data-science-app-on-aws-fargate/",
+      "summary": "Deploying Data Science Tools, Part 2: A stock-cutting optimizer goes from local Docker image to public web app.\nThe post How to Deploy a Docker Data Science App on AWS Fargate appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-09T14:00:00+00:00",
+      "score": 3.26,
+      "image": null
+    },
+    {
+      "id": "9e8e1bcefaf8",
+      "title": "Laravel for Rust in Public Beta with Async Runtime and Compile-Time Safety",
+      "url": "https://www.infoq.com/news/2026/12/laravel-rust-beta/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Laravel released Laravel for Rust in public beta. Built on Axum and Tokio, it offers compile-time checked routing, typed validation, durable workflows and a Rust-based WebSockets server. Laravel's benchmark claims 18 times the throughput of Laravel PHP, but a developer's test showed Symfony with JIT matching it. No migration path from PHP applications is described. By Daniel Curtis",
+      "source": "InfoQ",
+      "published": "2026-12-09T06:44:00+00:00",
+      "score": 3.16,
+      "image": null
+    },
+    {
+      "id": "0c74f7b722d8",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-08T19:45:07+00:00",
+      "score": 3.15,
+      "image": null
+    },
+    {
+      "id": "20245a4e49f5",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-08T23:06:51+00:00",
+      "score": 3.03,
+      "image": null
+    },
+    {
+      "id": "4993deac0c59",
+      "title": "Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text",
+      "url": "https://www.infoq.com/news/2026/12/gemini-decisions-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Google DeepMind released the Gemini Decisions API, which answers up to 1,000 yes/no, choice, and score questions per request about a shared multimodal input, returning calibrated probabilities. Google reports 150–250 ms median latency and $0.10 per million input tokens. Early tests show choice questions can confidently misroute off-topic inputs unless a scope check or \"other\" option is added. By Hien Luu",
+      "source": "InfoQ",
+      "published": "2026-12-08T20:49:00+00:00",
+      "score": 2.81,
+      "image": null
+    },
+    {
+      "id": "ca039f23cbf9",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+      "source": "TechCrunch AI",
+      "published": "2026-12-08T20:32:13+00:00",
+      "score": 2.69,
+      "image": null
+    },
+    {
+      "id": "fe45116b5387",
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "source": "TechCrunch AI",
+      "published": "2026-12-08T18:00:00+00:00",
+      "score": 2.65,
+      "image": null
+    },
+    {
+      "id": "aba798d2b850",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-12-08T17:00:00+00:00",
+      "score": 2.59,
+      "image": null
+    },
+    {
+      "id": "a128a6e40500",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "source": "Ars Technica",
+      "published": "2026-12-08T19:44:47+00:00",
+      "score": 2.35,
+      "image": null
+    },
+    {
+      "id": "2a180d9a18c9",
+      "title": "Federated Learning for Generative AI, Explained",
+      "url": "https://towardsdatascience.com/federated-learning-for-generative-ai-explained/",
+      "summary": "How LoRA adapters, secure aggregation, and differential privacy let hospitals and banks fine-tune GenAI on data that never leaves their servers.\nThe post Federated Learning for Generative AI, Explained appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-08T14:00:00+00:00",
+      "score": 2.23,
+      "image": null
+    },
+    {
+      "id": "dd8ba5e6a0d9",
+      "title": "Article Series: Engineering on Shifting Ground: Building Dependable AI Systems",
+      "url": "https://www.infoq.com/articles/engineering-shifting-ground-article-series/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "This series presents QCon AI Engineering capstone projects on building dependable AI systems despite variable outputs and changing models. Three articles cover adverse drug event extraction, suspicious activity report drafting, and Form I-9 reviews. They address reliability checks, evidence grounding, release gates, human review, and tamper-evident decision records. By Hien Luu",
+      "source": "InfoQ",
+      "published": "2026-12-08T10:00:00+00:00",
+      "score": 1.71,
+      "image": null
+    }
+  ]
+}
