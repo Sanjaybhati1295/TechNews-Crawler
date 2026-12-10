@@ -7382,3 +7382,38 @@
 2026-12-09 21:53:57,948  INFO     ────────────────────────────────────────────────────────────
 2026-12-09 21:53:57,948  INFO     Done!  Open: output/index.html
 2026-12-09 21:53:57,948  INFO     Headline: World Mechanics launches with $30 million to peer inside the AI that powers robots
+2026-12-10 23:39:44,163  INFO     ============================================================
+2026-12-10 23:39:44,163  INFO     TECHPULSE Digest — 2026-12-10 23:39 UTC
+2026-12-10 23:39:44,163  INFO     ============================================================
+2026-12-10 23:39:44,163  INFO     Step 1/3 — Crawling feeds…
+2026-12-10 23:39:44,407  INFO       Hacker News                    → 0 significant articles
+2026-12-10 23:39:44,592  INFO       VentureBeat AI                 → 0 significant articles
+2026-12-10 23:39:44,747  INFO       Ars Technica                   → 0 significant articles
+2026-12-10 23:39:45,694  INFO       The Register AI                → 0 significant articles
+2026-12-10 23:39:45,836  INFO       MIT Tech Review                → 3 significant articles
+2026-12-10 23:39:45,943  INFO       Dev.to AI                      → 3 significant articles
+2026-12-10 23:39:46,174  INFO       Dev.to Programming             → 1 significant articles
+2026-12-10 23:39:46,379  INFO       GitHub Blog                    → 1 significant articles
+2026-12-10 23:39:47,058  INFO       Google Research                → 0 significant articles
+2026-12-10 23:39:47,277  INFO       Reddit r/MachineLearning       → 0 significant articles
+2026-12-10 23:39:47,382  INFO       Reddit r/LocalLLaMA            → 0 significant articles
+2026-12-10 23:39:47,805  INFO       InfoQ                          → 3 significant articles
+2026-12-10 23:39:47,970  INFO       Towards Data Science           → 3 significant articles
+2026-12-10 23:39:48,241  INFO       Wired AI                       → 0 significant articles
+2026-12-10 23:39:48,324  INFO       TechCrunch AI                  → 7 significant articles
+2026-12-10 23:39:48,324  INFO     Fetching images for top articles…
+2026-12-10 23:39:48,479  INFO       🖼  Exa Raises $500M at $7B Valuation to Build Search Infrastruc
+2026-12-10 23:39:48,871  INFO       🖼  Anthropic Urges Developers to Strip Outdated Structure from 
+2026-12-10 23:39:48,922  INFO       🖼  Ask Maps Found an Appointment. Now Who Owns It?
+2026-12-10 23:39:49,012  INFO       🖼  Instinct brings its AI agent to Google Messages with RCS sup
+2026-12-10 23:39:49,128  INFO       🖼  The Download: An AI doomsday forecast and the end of gas sta
+2026-12-10 23:39:49,250  INFO       🖼  Python Modules and Packages: Organizing Maintainable Softwar
+2026-12-10 23:39:49,251  INFO     Total selected: 21 articles from 15 feeds
+2026-12-10 23:39:49,251  INFO     Selected 21 significant articles
+2026-12-10 23:39:49,251  INFO     Step 2/3 — Generating digest…
+2026-12-10 23:39:49,658  WARNING  Groq summarization failed (Client.__init__() got an unexpected keyword argument 'proxies'), using extractive fallback
+2026-12-10 23:39:49,658  WARNING  GROQ_API_KEY not set — using extractive fallback (no LLM)
+2026-12-10 23:39:49,658  INFO     Step 3/3 — Rendering HTML…
+2026-12-10 23:39:49,662  INFO     ────────────────────────────────────────────────────────────
+2026-12-10 23:39:49,662  INFO     Done!  Open: output/index.html
+2026-12-10 23:39:49,662  INFO     Headline: Exa Raises $500M at $7B Valuation to Build Search Infrastructure for AI Agents

@@ -1,0 +1,233 @@
+{
+  "digest": {
+    "headline": "Exa Raises $500M at $7B Valuation to Build Search Infrastructure for AI Agents",
+    "tldr": "Today's digest covers 21 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "Exa Raises $500M at $7B Valuation to Build Search Infrastructure for AI Agents (Dev.to AI). Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses (InfoQ). Ask Maps Found an Appointment. Now Who Owns It? (Dev.to AI). Instinct brings its AI agent to Google Messages with RCS support (TechCrunch AI). The Download: An AI doomsday forecast and the end of gas stations (MIT Tech Review)."
+      },
+      {
+        "title": "Salesforce & AWS",
+        "body": "How to Deploy a Docker Data Science App on AWS Fargate (Towards Data Science)."
+      },
+      {
+        "title": "Other Tech",
+        "body": "Former product chief at X launches trust infrastructure startup called Foil (TechCrunch AI)."
+      }
+    ],
+    "key_takeaway": "Exa Labs, the search company that built much of its early reputation by giving AI models a way to query the web, has raised a new round that values it at several times its worth from earlier this year. The company announced on December 9, 2026, that it closed a $500 million Series D led by Menlo Ventures at a $7 billion valuation. The new money arrives just seven months after Exa raised a $250 million Series C at a $2.2 billion valuation led by Andreessen Horowitz, a rapid repricing that makes the company one of the most closely watched infrastructure suppliers in the AI boom.\n\nExa began as a "
+  },
+  "articles": [
+    {
+      "id": "8a0ec9d8f8e8",
+      "title": "Exa Raises $500M at $7B Valuation to Build Search Infrastructure for AI Agents",
+      "url": "https://dev.to/yanming_liu_e0e17dd6bf1be/exa-raises-500m-at-7b-valuation-to-build-search-infrastructure-for-ai-agents-1p8l",
+      "summary": "Exa Labs, the search company that built much of its early reputation by giving AI models a way to query the web, has raised a new round that values it at several times its worth from earlier this year. The company announced on December 9, 2026, that it closed a $500 million Series D led by Menlo Ventures at a $7 billion valuation. The new money arrives just seven months after Exa raised a $250 million Series C at a $2.2 billion valuation led by Andreessen Horowitz, a rapid repricing that makes the company one of the most closely watched infrastructure suppliers in the AI boom.\n\nExa began as a ",
+      "source": "Dev.to AI",
+      "published": "2026-12-10T23:22:30+00:00",
+      "score": 4.58,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Ftech-quire.com%2Fmedia%2Farticles%2F2026%2F12%2Fexa-500m-series-d-7b-valuation-ai-search.jpg"
+    },
+    {
+      "id": "403eade90eac",
+      "title": "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses",
+      "url": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Anthropic has released \"Unhobbling Agent Harnesses,\". It argues that agent harnesses should eliminate the structure needed by older Claude models, as frontier models can now check their work and handle longer tasks. The post highlights anti-patterns that increase costs without improving accuracy and includes matching prompt-audit and harness-audit commands for Claude Code. By Robert Krzaczyński",
+      "source": "InfoQ",
+      "published": "2026-12-10T17:59:00+00:00",
+      "score": 4.08,
+      "image": "https://res.infoq.com/news/2026/12/anthropic-agent-harnesses/en/headerimage/generatedHeaderImage-1796924865388.jpg"
+    },
+    {
+      "id": "3e4f551c7e15",
+      "title": "Ask Maps Found an Appointment. Now Who Owns It?",
+      "url": "https://dev.to/buildwithlily/ask-maps-found-an-appointment-now-who-owns-it-3n4j",
+      "summary": "Google Maps can now find an appointment and call the business for you.\n\nExcellent. We have automated the easy part of calling a salon: not making the call.\n\nLast month, Google announced new Ask Maps features for Android and iOS. The product can build road-trip itineraries, add real-time route information, search saved lists, and, in the United States, find appointments for services such as beauty, pet care, auto repair, and home repair.\n\nThe demo question is simple: \"Find me a 4 p.m. nail appointment near me.\" Ask Maps checks nearby businesses and presents available slots.\n\nThe customer-servic",
+      "source": "Dev.to AI",
+      "published": "2026-12-10T23:30:47+00:00",
+      "score": 3.79,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2b72pb2q07pw4y0mczaa.png"
+    },
+    {
+      "id": "b8e631073d92",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-10T16:39:55+00:00",
+      "score": 3.71,
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-phone-hand-GettyImages-2260903444.jpeg?resize=1200,767"
+    },
+    {
+      "id": "3452a9fe6f70",
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
+      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attempted to predict,&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-12-10T13:10:00+00:00",
+      "score": 3.62,
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600"
+    },
+    {
+      "id": "86948bb3c9d9",
+      "title": "Python Modules and Packages: Organizing Maintainable Software",
+      "url": "https://dev.to/jerrodmchenry/python-modules-and-packages-organizing-maintainable-software-21aj",
+      "summary": "When we started building our commission application, the requirements were simple: receive a sales amount, calculate the commission, and return the result.\n\nOver the course of this series, we've introduced data validation, exception handling, JSON processing, reporting, and type hints.\n\nEach addition solved a legitimate business problem.\n\nBut as software grows, another challenge emerges. How do we organize all this functionality without making the application increasingly difficult to understand?\n\nWriting working code is one skill. Organizing that code so other developers can understand, maint",
+      "source": "Dev.to Programming",
+      "published": "2026-12-10T23:30:55+00:00",
+      "score": 3.49,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftlowbgao0qn6d5fxwo7u.png"
+    },
+    {
+      "id": "03a1a3e17eb1",
+      "title": "Muse Invite Code OCPG6G: Get 1 Billion Free Tokens (and How to Redeem It Within 48 Hours)",
+      "url": "https://dev.to/muse-tokens-guide/muse-invite-code-ocpg6g-get-1-billion-free-tokens-and-how-to-redeem-it-within-48-hours-5en3",
+      "summary": "Invite code: OCPG6G\n\nJoin at https://muse.ai/join, then redeem the code in Settings within 48 hours of joining. We both get 1 billion Muse tokens.\n\n\nDisclosure: this article includes my invite code. If you use it, we both get 1 billion tokens. It costs you nothing. Use any valid code you like — the steps below work for all of them.\n\n\n\n  \n  \n  TL;DR\n\n\n\n\nCode: OCPG6G\n\n\nSign up: https://muse.ai/join\n\n\nRedeem within: 48 hours of creating your account\n\nReward: 1 billion Muse tokens for you, 1 billion for me\n\nUses left: 30 as of 11 Dec 2026 — I will update this if that changes\n\n\nSave the code first,",
+      "source": "Dev.to AI",
+      "published": "2026-12-10T23:20:51+00:00",
+      "score": 3.48,
+      "image": null
+    },
+    {
+      "id": "631b2c99e876",
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-10T15:20:13+00:00",
+      "score": 3.44,
+      "image": null
+    },
+    {
+      "id": "8e2bdc6b2936",
+      "title": "AI Agent Harness Failures: 8 Silent Bugs and the Code That Fixed Them",
+      "url": "https://towardsdatascience.com/ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-them/",
+      "summary": "Running qikly on gemini-3.5-flash-lite exposed an 18-of-20 repeat loop, a hung call, and leaked YAML criteria, each caught by a check in code.\nThe post AI Agent Harness Failures: 8 Silent Bugs and the Code That Fixed Them appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-10T12:00:00+00:00",
+      "score": 3.25,
+      "image": null
+    },
+    {
+      "id": "950960376221",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-09T21:17:22+00:00",
+      "score": 3.13,
+      "image": null
+    },
+    {
+      "id": "0a521836f987",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-09T22:19:32+00:00",
+      "score": 3.09,
+      "image": null
+    },
+    {
+      "id": "f051aeed4435",
+      "title": "Cloudflare Lets Websites Expose a Search Endpoint for AI Agents",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Cloudflare has introduced Search for Agents, a toggle that indexes a website with AI Search and serves a /.well-known/search endpoint on the site's own domain, so AI agents can query its content instead of crawling page by page. The endpoint returns Markdown passages and supports the new HTTP QUERY method. By Steef-Jan Wiggers",
+      "source": "InfoQ",
+      "published": "2026-12-10T08:29:00+00:00",
+      "score": 3.06,
+      "image": null
+    },
+    {
+      "id": "a0d5e8bba767",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-09T22:26:39+00:00",
+      "score": 3.0,
+      "image": null
+    },
+    {
+      "id": "12452ff30cf2",
+      "title": "I Measured Mumbai's Reclaimed Land From Space. Mangroves Grew 5.5× More",
+      "url": "https://towardsdatascience.com/i-measured-mumbais-reclaimed-land-from-space-mangroves-grew-55-more/",
+      "summary": "Using Sentinel-2, four Landsat satellites, and MNDWI, a 36-year count finds about 150 hectares built on water, more than half of it the Coastal Road.\nThe post I Measured Mumbai's Reclaimed Land From Space. Mangroves Grew 5.5× More appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-10T14:00:00+00:00",
+      "score": 2.96,
+      "image": null
+    },
+    {
+      "id": "78515a54a9d5",
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-09T17:50:19+00:00",
+      "score": 2.74,
+      "image": null
+    },
+    {
+      "id": "b098f669c844",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-12-09T14:54:05+00:00",
+      "score": 2.58,
+      "image": null
+    },
+    {
+      "id": "b25cf17518b7",
+      "title": "GitHub availability report: November 2026",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services.\nThe post GitHub availability report: November 2026 appeared first on The GitHub Blog.",
+      "source": "GitHub Blog",
+      "published": "2026-12-10T01:36:41+00:00",
+      "score": 2.57,
+      "image": null
+    },
+    {
+      "id": "6b012f57cea7",
+      "title": "Hugging Face Introduces Container Repos to Host OCI Images alongside Models",
+      "url": "https://www.infoq.com/news/2026/12/huggingface-container-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Hugging Face has added Container Repos, an OCI registry at cr.hf.co that sits next to models on the Hub and uses Xet to deduplicate image layers at the chunk level. By Daniel Dominguez",
+      "source": "InfoQ",
+      "published": "2026-12-09T17:55:00+00:00",
+      "score": 2.35,
+      "image": null
+    },
+    {
+      "id": "9be78f15c55b",
+      "title": "The Download: AI maps the world, and reverse game theory",
+      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-12-09T13:10:00+00:00",
+      "score": 2.28,
+      "image": null
+    },
+    {
+      "id": "ad7824c4b950",
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-09T17:00:00+00:00",
+      "score": 2.2,
+      "image": null
+    },
+    {
+      "id": "d2dd014bb86a",
+      "title": "How to Deploy a Docker Data Science App on AWS Fargate",
+      "url": "https://towardsdatascience.com/how-to-deploy-a-docker-data-science-app-on-aws-fargate/",
+      "summary": "Deploying Data Science Tools, Part 2: A stock-cutting optimizer goes from local Docker image to public web app.\nThe post How to Deploy a Docker Data Science App on AWS Fargate appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-09T14:00:00+00:00",
+      "score": 1.83,
+      "image": null
+    }
+  ]
+}
