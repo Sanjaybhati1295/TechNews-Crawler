@@ -1,0 +1,195 @@
+{
+  "digest": {
+    "headline": "Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More",
+    "tldr": "Today's digest covers 18 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More (InfoQ). GPT-6.3 Astra Explained: Benchmarks, Audio-Video AI, and Cost (Dev.to AI). SpaceX is building a 64-foot wall around its data center. Will it stop complaints? (TechCrunch AI). Gemini 4 Cache Writes Will Cost 1.25x From January 12: Opt Out or Pay 25% More (Dev.to Programming). Meta PSIVal: Top Personal Agents Pass Only 27.6% of Months-Long Tasks (Dev.to Programming)."
+      }
+    ],
+    "key_takeaway": "The Quarkus team has released Quarkus 4.0, the first major version since 2023. It raises the minimum Java version to 21, moves to Vert.x 5, Netty 4.2, Jackson 3, and Hibernate ORM 8, and introduces Quarkus Data, experimental HTTP/3 support, and an Observability dashboard in the Dev UI. By Diogo Carleto"
+  },
+  "articles": [
+    {
+      "id": "6935eb2cd051",
+      "title": "Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More",
+      "url": "https://www.infoq.com/news/2026/12/quarkus-4-0/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "The Quarkus team has released Quarkus 4.0, the first major version since 2023. It raises the minimum Java version to 21, moves to Vert.x 5, Netty 4.2, Jackson 3, and Hibernate ORM 8, and introduces Quarkus Data, experimental HTTP/3 support, and an Observability dashboard in the Dev UI. By Diogo Carleto",
+      "source": "InfoQ",
+      "published": "2026-12-11T16:09:00+00:00",
+      "score": 5.06,
+      "image": "https://cdn.infoq.com/statics_s1_20261208075132/styles/static/images/logo/logo-big.jpg"
+    },
+    {
+      "id": "45e540948399",
+      "title": "GPT-6.3 Astra Explained: Benchmarks, Audio-Video AI, and Cost",
+      "url": "https://dev.to/deiaynguyen/gpt-63-astra-explained-benchmarks-audio-video-ai-and-cost-2aip",
+      "summary": "GPT-6.3 Astra is OpenAI's newest flagship AI model, designed to handle complex coding, visual design, and multi-step professional workflows at a fraction of previous costs. It matters today because it introduces native motion and sound perception alongside a 25% API speed boost, outperforming rival frontier models like Claude Fable 5.2 and Gemini 4 Neon on key agentic coding benchmarks while costing up to ten times less per task.\n\nFollowing a lukewarm reception to its predecessor, OpenAI is positioning GPT-6.3 Astra not just as a smarter chatbot, but as a faster, more approachable collaborator",
+      "source": "Dev.to AI",
+      "published": "2026-12-11T23:31:13+00:00",
+      "score": 4.77,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fres.cloudinary.com%2Fdlpcihpds%2Fimage%2Fupload%2Ff_auto%2Cq_auto%2Cc_fill%2Car_16%3A9%2Cw_1200%2Fv1797031857%2FTechTree_Blog%2Fauto_ai%2Fphoto-1737644467636-6b0053476bb2_bwi7fn.jpg"
+    },
+    {
+      "id": "258b5fbced17",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "source": "TechCrunch AI",
+      "published": "2026-12-11T20:57:05+00:00",
+      "score": 3.93,
+      "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800"
+    },
+    {
+      "id": "8e6d329f1cac",
+      "title": "Gemini 4 Cache Writes Will Cost 1.25x From January 12: Opt Out or Pay 25% More",
+      "url": "https://dev.to/paullovelace/gemini-4-cache-writes-will-cost-125x-from-january-12-opt-out-or-pay-25-more-2ac2",
+      "summary": "Google announced on December 11, 2026 that Gemini 4 prompt caching is about to get a price tag on the write side, and the trap is that caching stays on by default. From January 12, 2027, cache writes on every Gemini 4 model, Carbon, Neon, Hydrogen and Argon, bill at 1.25x the service tier base input rate on the Gemini API. Cached reads stay at 0.05x, a 95% discount. If your pipeline sends unique, single-turn prompts and you change nothing, you pay 25% more on cacheable input for a cache you never reuse.\n\nThis is the opposite of the Anthropic model, where caching is opt-in through cache_control",
+      "source": "Dev.to Programming",
+      "published": "2026-12-11T22:36:07+00:00",
+      "score": 3.92,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fgemini-4-cache-write-pricing-january-2027-opt-out-cover.webp"
+    },
+    {
+      "id": "b177a33fb14b",
+      "title": "Meta PSIVal: Top Personal Agents Pass Only 27.6% of Months-Long Tasks",
+      "url": "https://dev.to/paullovelace/meta-psival-top-personal-agents-pass-only-276-of-months-long-tasks-2i3j",
+      "summary": "Meta Superintelligence Labs introduced PSIVal on December 11, 2026, and it is the most uncomfortable agent benchmark I have seen this year. Not because the scores are low, although they are. Because of what it measures: whether a personal AI agent can follow through on responsibilities that unfold over simulated weeks and months, not whether it can ace a single task and log off.\n\nThe headline number: Meta's strongest tested model, Muse Wonder Full, passed only 27.6% of rollouts. It passed at least one of five attempts on 51.4% of scenarios, and all five attempts on just 5.4%. If you are buildi",
+      "source": "Dev.to Programming",
+      "published": "2026-12-11T22:34:17+00:00",
+      "score": 3.82,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fmeta-psival-personal-agent-benchmark-27-percent-cover.webp"
+    },
+    {
+      "id": "be00009d79df",
+      "title": "Building a fine-tuning dataset from the conversations you actually get",
+      "url": "https://dev.to/conorbronsdon/building-a-fine-tuning-dataset-from-the-conversations-you-actually-get-24gl",
+      "summary": "Prepare fine-tuning data by building reviewed examples that match the inputs, conversations, and outputs your model will face in use. Cover the routine cases and the difficult boundaries, keep evaluation examples in a separate set, and improve the dataset by reading the errors the trained model makes. Labonne said post-training means spending most of your time on the data, including reading model responses and training samples.\n\nMaxime Labonne, Head of Post-Training at Liquid AI, put data at the center of post-training on Chain of Thought in November 2025. His rule for the first and most usefu",
+      "source": "Dev.to AI",
+      "published": "2026-12-11T23:30:07+00:00",
+      "score": 3.67,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpeazby8wksu7rzx7nrfh.png"
+    },
+    {
+      "id": "158e67171421",
+      "title": "C++26 Draft Reopened Over Contracts Objections, Now Finalized Again",
+      "url": "https://www.infoq.com/news/2026/12/cpp-26-contracts-objections/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "For the first time in C++ history, the C++ 26 draft, finalized last March, lost the national-body ballot and was sent back to theISO committee for further review. Most objections were centered on Contracts, which former C++ ISO committee chair Herb Sutter describes as \"the most controversial feature in C++26\". By Sergio De Simone",
+      "source": "InfoQ",
+      "published": "2026-12-11T22:00:00+00:00",
+      "score": 3.59,
+      "image": null
+    },
+    {
+      "id": "6c8c8716d832",
+      "title": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security",
+      "url": "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "GitLab has released version 19.6, introducing new capabilities across AI-assisted development, agent governance, security automation and developer productivity By Craig Risi",
+      "source": "InfoQ",
+      "published": "2026-12-11T12:00:00+00:00",
+      "score": 3.53,
+      "image": null
+    },
+    {
+      "id": "cae27a30d7f7",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-11T16:10:27+00:00",
+      "score": 3.47,
+      "image": null
+    },
+    {
+      "id": "0f54f3991b6d",
+      "title": "The Quant Kept Its Parent",
+      "url": "https://dev.to/puneet_nanda_dc25d8b489ad/the-quant-kept-its-parent-2dd4",
+      "summary": "You quantized the weights and gave the file a new name. The TRACE Act draft still follows that file back to the parent.\n\n\"Derived from\" means fine-tuning, distilling, merging, quantizing, or otherwise modifying the weights. The rename does not start a new model.\n\nThis is a House draft dated December 7, 2026, introduced December 9. It is not law, and no House number is filled in.\n\nThe draft would make a covered platform register the user before an upload or a download of a covered model. For a quant, the definition does the work, and the form fields are just the receipt.\n\nA foundation model is ",
+      "source": "Dev.to Programming",
+      "published": "2026-12-11T22:49:25+00:00",
+      "score": 3.43,
+      "image": null
+    },
+    {
+      "id": "644078cce0e1",
+      "title": "Canva Adds Adaptive Backpressure to Queue Workers to Limit Dependency Overload",
+      "url": "https://www.infoq.com/news/2026/12/canva-worker-backpressure/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Canva introduced Worker Backpressure, which adjusts queue worker concurrency based on processing failures. Integrated into its shared queue library, it reduces pressure on unhealthy dependencies without an external coordinator. During a 32.5-hour sustained overload, workers completed 63.3 million messages while 1.8 million processing attempts failed, with just 22 reaching the Dead Letter Queue. By Leela Kumili",
+      "source": "InfoQ",
+      "published": "2026-12-11T16:19:00+00:00",
+      "score": 3.27,
+      "image": null
+    },
+    {
+      "id": "d8446ceb28c6",
+      "title": "I Tested 40 Translation Systems. Local LLMs Kept Up Until the Hard Cases",
+      "url": "https://towardsdatascience.com/i-tested-40-translation-systems-local-llms-kept-up-until-the-hard-cases/",
+      "summary": "Which local model to run depends on memory: Gemma 4 31B IT for quality, MoE models for speed, and PLaMo 3 Translate or Hy-MT2 under 8 GiB.\nThe post I Tested 40 Translation Systems. Local LLMs Kept Up Until the Hard Cases appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-11T12:00:00+00:00",
+      "score": 2.83,
+      "image": null
+    },
+    {
+      "id": "403eade90eac",
+      "title": "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses",
+      "url": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Anthropic has released \"Unhobbling Agent Harnesses,\". It argues that agent harnesses should eliminate the structure needed by older Claude models, as frontier models can now check their work and handle longer tasks. The post highlights anti-patterns that increase costs without improving accuracy and includes matching prompt-audit and harness-audit commands for Claude Code. By Robert Krzaczyński",
+      "source": "InfoQ",
+      "published": "2026-12-10T17:59:00+00:00",
+      "score": 2.73,
+      "image": null
+    },
+    {
+      "id": "b8e631073d92",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-10T16:39:55+00:00",
+      "score": 2.36,
+      "image": null
+    },
+    {
+      "id": "3452a9fe6f70",
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
+      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attempted to predict,&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-12-10T13:10:00+00:00",
+      "score": 2.26,
+      "image": null
+    },
+    {
+      "id": "631b2c99e876",
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-10T15:20:13+00:00",
+      "score": 2.09,
+      "image": null
+    },
+    {
+      "id": "8e2bdc6b2936",
+      "title": "AI Agent Harness Failures: 8 Silent Bugs and the Code That Fixed Them",
+      "url": "https://towardsdatascience.com/ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-them/",
+      "summary": "Running qikly on gemini-3.5-flash-lite exposed an 18-of-20 repeat loop, a hung call, and leaked YAML criteria, each caught by a check in code.\nThe post AI Agent Harness Failures: 8 Silent Bugs and the Code That Fixed Them appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-10T12:00:00+00:00",
+      "score": 1.9,
+      "image": null
+    },
+    {
+      "id": "12452ff30cf2",
+      "title": "I Measured Mumbai's Reclaimed Land From Space. Mangroves Grew 5.5× More",
+      "url": "https://towardsdatascience.com/i-measured-mumbais-reclaimed-land-from-space-mangroves-grew-55-more/",
+      "summary": "Using Sentinel-2, four Landsat satellites, and MNDWI, a 36-year count finds about 150 hectares built on water, more than half of it the Coastal Road.\nThe post I Measured Mumbai's Reclaimed Land From Space. Mangroves Grew 5.5× More appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-10T14:00:00+00:00",
+      "score": 1.61,
+      "image": null
+    }
+  ]
+}
