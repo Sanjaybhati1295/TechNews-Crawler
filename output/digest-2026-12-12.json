@@ -1,0 +1,159 @@
+{
+  "digest": {
+    "headline": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance",
+    "tldr": "Today's digest covers 14 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance (InfoQ). Did We Abandon RNNs and MLPs Too Soon? How Layer-Wise Grafting Changes AI Architecture Design (Dev.to AI). Naver Bud AI Agent Launch: Technical Breakdown of the HyperCLOVA X Personal Assistant (Dev.to Programming). Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More (InfoQ). AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation (InfoQ)."
+      },
+      {
+        "title": "Other Tech",
+        "body": "Audio Generation Acceleration, Terminal Coding Agents, and Multimodal Embeddings (Dev.to AI)."
+      }
+    ],
+    "key_takeaway": "At November KubeCon, Cloudsmith announced an AI Skills registry that hosts, caches, and governs agent skills and Claude plugins as versioned package types. The feature lets platform teams proxy trusted GitHub repositories. By Claudio Masolo"
+  },
+  "articles": [
+    {
+      "id": "061facd29a62",
+      "title": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance",
+      "url": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "At November KubeCon, Cloudsmith announced an AI Skills registry that hosts, caches, and governs agent skills and Claude plugins as versioned package types. The feature lets platform teams proxy trusted GitHub repositories. By Claudio Masolo",
+      "source": "InfoQ",
+      "published": "2026-12-12T09:30:00+00:00",
+      "score": 4.26,
+      "image": "https://res.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/en/headerimage/generatedHeaderImage-1796980949011.jpg"
+    },
+    {
+      "id": "aa274c93578f",
+      "title": "Audio Generation Acceleration, Terminal Coding Agents, and Multimodal Embeddings",
+      "url": "https://dev.to/githubopensource/audio-generation-acceleration-terminal-coding-agents-and-multimodal-embeddings-3mbe",
+      "summary": "TL;DR Meituan released LongCat-AudioDiT2 to accelerate speech generation via reinforcement learning and distillation. Charm shipped Crush 1.0 with integrated terminal context compaction, and Tencent published WeMM-Embedding-Omni for unified cross-format retrieval.\n\n\n\n  \n  \n  What actually moved today\n\n\nAudio generation speeds, developer CLI tools, and cross-modal embedding architectures all received concrete updates. Meituan pushed out the LongCat-AudioDiT2 weights on Hugging Face, bringing significant speedups to speech synthesis. At the same time, Charm published version 1.0 of their termina",
+      "source": "Dev.to AI",
+      "published": "2026-12-12T22:23:49+00:00",
+      "score": 4.08,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fi.ibb.co%2FDPQH7cHV%2Fproject-news-cover-8ccb885c6bc4.png"
+    },
+    {
+      "id": "0a4513647b9b",
+      "title": "Did We Abandon RNNs and MLPs Too Soon? How Layer-Wise Grafting Changes AI Architecture Design",
+      "url": "https://dev.to/saranyo/did-we-abandon-rnns-and-mlps-too-soon-how-layer-wise-grafting-changes-ai-architecture-design-kep",
+      "summary": "Over the past decade, deep learning went through a massive architectural monoculture. Convolutional Neural Networks (CNNs), Recurrent Neural Networks (RNNs), and classic Multi-Layer Perceptrons (MLPs) were steadily pushed aside in favor of one dominant blueprint: the Transformer.\n\nThe standard narrative was simple: Transformers won because older architectures lacked the representational power to handle complex, multimodal reasoning.\n\nA December 2026 study from MIT and UCSF—Network of Theseus (NoT)—challenges that assumption head-on. As lead author Vighnesh Subramaniam put it:\n\n\n\"There are AI n",
+      "source": "Dev.to AI",
+      "published": "2026-12-12T22:17:11+00:00",
+      "score": 4.07,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5ltk43bs8oh3ggfu6cnt.png"
+    },
+    {
+      "id": "bff765509a3d",
+      "title": "Naver Bud AI Agent Launch: Technical Breakdown of the HyperCLOVA X Personal Assistant",
+      "url": "https://dev.to/claudecraftai/naver-bud-ai-agent-launch-technical-breakdown-of-the-hyperclova-x-personal-assistant-a8i",
+      "summary": "Seven hundred million daily data points are about to be funneled into a single, unified personal context. While the global AI race focuses on raw parameters, South Korea’s Naver is launching Bud this month—a personal AI agent that shifts the paradigm from reactive chat to proactive execution. By leveraging the HyperCLOVA X backbone, Bud isn't just another wrapper; it’s a deep integration into a massive ecosystem of search, shopping, and local logistics. Today, we are breaking down the technical architecture and the workflow takeaways you can apply to your own agentic builds using Claude Sonnet",
+      "source": "Dev.to Programming",
+      "published": "2026-12-12T22:12:46+00:00",
+      "score": 4.07,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyzwmqyui0xbkh4o9h4mc.png"
+    },
+    {
+      "id": "6935eb2cd051",
+      "title": "Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More",
+      "url": "https://www.infoq.com/news/2026/12/quarkus-4-0/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "The Quarkus team has released Quarkus 4.0, the first major version since 2023. It raises the minimum Java version to 21, moves to Vert.x 5, Netty 4.2, Jackson 3, and Hibernate ORM 8, and introduces Quarkus Data, experimental HTTP/3 support, and an Observability dashboard in the Dev UI. By Diogo Carleto",
+      "source": "InfoQ",
+      "published": "2026-12-11T16:09:00+00:00",
+      "score": 3.8,
+      "image": "https://cdn.infoq.com/statics_s2_20261208080000/styles/static/images/logo/logo-big.jpg"
+    },
+    {
+      "id": "0283c9a7be24",
+      "title": "AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation",
+      "url": "https://www.infoq.com/news/2026/12/elb-envoy-generally-available/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "AWS has made Elastic Load Balancing for Envoy generally available, a load balancer type that runs open-source Envoy on dedicated Nitro-isolated instances in the customer's VPC. Teams keep their Envoy configuration, extensions, and xDS control planes, while AWS handles scaling, patching, and release qualification. By Steef-Jan Wiggers",
+      "source": "InfoQ",
+      "published": "2026-12-12T07:54:00+00:00",
+      "score": 3.67,
+      "image": "https://res.infoq.com/news/2026/12/elb-envoy-generally-available/en/headerimage/generatedHeaderImage-1796126631654.jpg"
+    },
+    {
+      "id": "870b32c1442e",
+      "title": "53AIHub's three title matches point to a tenant data boundary",
+      "url": "https://dev.to/sloanewinterbourne/53aihubs-three-title-matches-point-to-a-tenant-data-boundary-31pm",
+      "summary": "53AIHub's three title matches point to a tenant data boundary\n\n\nZoomEye returned three matches for 53AIHub title or body evidence on 2026-12-13. The count is small, but the application concentrates AI conversations and tenant identity records behind one management plane.\n\n\n  \n  \n  Query record\n\n\n\n\n\n(title=\"53AI Hub\" || http.body=\"53AIHub\")\n\n\n\n\n\n\nZoomEye used sub_type all, page 1, and page size 1 at 05:53:26 Asia/Shanghai. The exact count is three indexed product clues. It does not show release 0.5.5, tenant role assignment, authentication method, or whether the user-management API is reachable",
+      "source": "Dev.to AI",
+      "published": "2026-12-12T22:39:46+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "c78c6f8e16da",
+      "title": "A One-Day Calendar Shift Flipped the Best Forecast Rule for 3 of 5 Products",
+      "url": "https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/",
+      "summary": "Three ways to forecast a two-day order's 90th percentile, scored with pinball loss on UCI Online Retail data, with Python to rerun the test.\nThe post A One-Day Calendar Shift Flipped the Best Forecast Rule for 3 of 5 Products appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-12T13:00:00+00:00",
+      "score": 2.95,
+      "image": null
+    },
+    {
+      "id": "258b5fbced17",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "source": "TechCrunch AI",
+      "published": "2026-12-11T20:57:05+00:00",
+      "score": 2.66,
+      "image": null
+    },
+    {
+      "id": "158e67171421",
+      "title": "C++26 Draft Reopened Over Contracts Objections, Now Finalized Again",
+      "url": "https://www.infoq.com/news/2026/12/cpp-26-contracts-objections/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "For the first time in C++ history, the C++ 26 draft, finalized last March, lost the national-body ballot and was sent back to theISO committee for further review. Most objections were centered on Contracts, which former C++ ISO committee chair Herb Sutter describes as \"the most controversial feature in C++26\". By Sergio De Simone",
+      "source": "InfoQ",
+      "published": "2026-12-11T22:00:00+00:00",
+      "score": 2.32,
+      "image": null
+    },
+    {
+      "id": "6c8c8716d832",
+      "title": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security",
+      "url": "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "GitLab has released version 19.6, introducing new capabilities across AI-assisted development, agent governance, security automation and developer productivity By Craig Risi",
+      "source": "InfoQ",
+      "published": "2026-12-11T12:00:00+00:00",
+      "score": 2.26,
+      "image": null
+    },
+    {
+      "id": "cae27a30d7f7",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-11T16:10:27+00:00",
+      "score": 2.2,
+      "image": null
+    },
+    {
+      "id": "644078cce0e1",
+      "title": "Canva Adds Adaptive Backpressure to Queue Workers to Limit Dependency Overload",
+      "url": "https://www.infoq.com/news/2026/12/canva-worker-backpressure/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Canva introduced Worker Backpressure, which adjusts queue worker concurrency based on processing failures. Integrated into its shared queue library, it reduces pressure on unhealthy dependencies without an external coordinator. During a 32.5-hour sustained overload, workers completed 63.3 million messages while 1.8 million processing attempts failed, with just 22 reaching the Dead Letter Queue. By Leela Kumili",
+      "source": "InfoQ",
+      "published": "2026-12-11T16:19:00+00:00",
+      "score": 2.0,
+      "image": null
+    },
+    {
+      "id": "d8446ceb28c6",
+      "title": "I Tested 40 Translation Systems. Local LLMs Kept Up Until the Hard Cases",
+      "url": "https://towardsdatascience.com/i-tested-40-translation-systems-local-llms-kept-up-until-the-hard-cases/",
+      "summary": "Which local model to run depends on memory: Gemma 4 31B IT for quality, MoE models for speed, and PLaMo 3 Translate or Hy-MT2 under 8 GiB.\nThe post I Tested 40 Translation Systems. Local LLMs Kept Up Until the Hard Cases appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-11T12:00:00+00:00",
+      "score": 1.56,
+      "image": null
+    }
+  ]
+}
