@@ -1,0 +1,119 @@
+{
+  "digest": {
+    "headline": "Qwen3.5-9B and DeepSeek-V4.1-Flash Lead the Local and Inference Performance Charge",
+    "tldr": "Today's digest covers 10 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "Qwen3.5-9B and DeepSeek-V4.1-Flash Lead the Local and Inference Performance Charge (Dev.to AI). Claude vs GitHub Copilot 2026: Pricing, Agents, and the Best AI for Coding (Dev.to AI). AI Daily Digest December 14, 2026: OpenAI Drops 12 Math Proofs, Anthropic Joins the Nasdaq 100, and a Worm Hunts Coding Agents (Dev.to AI). DuckLabs Extends DuckDB Across Many Nodes with DuckDB Scales (InfoQ). AI Coding Assistant: Per-Seat Subscription vs Bring-Your-Own API Key, and How to Find Your Break-Even (Dev.to AI)."
+      },
+      {
+        "title": "Other Tech",
+        "body": "In 2027, Apple could launch smart glasses and so many iPhones (TechCrunch AI)."
+      }
+    ],
+    "key_takeaway": "TL;DR MLX-LM prefix caching slashes time-to-first-token on Apple Silicon using Qwen3.5-9B, while WeaveLayer pushes DeepSeek-V4.1-Flash throughput past traditional engines. Meanwhile, OpenAI updates its pure mathematics repository and Kling AI introduces CausalViT for video token reduction.\n\n\n\n  \n  \n  What actually moved today\n\n\nPerformance metrics for local and server-side execution are shifting rapidly. We are seeing major optimization work in local caching strategies and transformer architectures that directly affect how we handle large context windows. Engineering teams are finding novel wa"
+  },
+  "articles": [
+    {
+      "id": "cece73bfc18c",
+      "title": "Qwen3.5-9B and DeepSeek-V4.1-Flash Lead the Local and Inference Performance Charge",
+      "url": "https://dev.to/githubopensource/qwen35-9b-and-deepseek-v41-flash-lead-the-local-and-inference-performance-charge-jnh",
+      "summary": "TL;DR MLX-LM prefix caching slashes time-to-first-token on Apple Silicon using Qwen3.5-9B, while WeaveLayer pushes DeepSeek-V4.1-Flash throughput past traditional engines. Meanwhile, OpenAI updates its pure mathematics repository and Kling AI introduces CausalViT for video token reduction.\n\n\n\n  \n  \n  What actually moved today\n\n\nPerformance metrics for local and server-side execution are shifting rapidly. We are seeing major optimization work in local caching strategies and transformer architectures that directly affect how we handle large context windows. Engineering teams are finding novel wa",
+      "source": "Dev.to AI",
+      "published": "2026-12-13T22:23:48+00:00",
+      "score": 4.7,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fi.ibb.co%2FnM7XbZkh%2Fproject-news-cover-36d53805addf.png"
+    },
+    {
+      "id": "e20461b58276",
+      "title": "Claude vs GitHub Copilot 2026: Pricing, Agents, and the Best AI for Coding",
+      "url": "https://dev.to/claudecraftai/claude-vs-github-copilot-2026-pricing-agents-and-the-best-ai-for-coding-2mf9",
+      "summary": "A senior dev last week pushed a complex legacy refactor using a standard autocomplete tool, only to realize it hallucinated a circular dependency that crashed the staging environment. Ten minutes later, a junior dev using a full agentic workflow caught the same error before the first commit was even staged. Today, we're breaking down why the choice between Claude and GitHub Copilot isn't just about price—it's about whether you want a passive assistant or an autonomous agent in your terminal.\n\n\n  \n  \n  Architectural Review Prompt\n\n\nClaude 5.5 Sonnet has moved beyond simple code generation. Its ",
+      "source": "Dev.to AI",
+      "published": "2026-12-13T22:17:09+00:00",
+      "score": 4.39,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkeslmzcw9hp00fbkqzkx.png"
+    },
+    {
+      "id": "fe0930f31cbd",
+      "title": "AI Daily Digest December 14, 2026: OpenAI Drops 12 Math Proofs, Anthropic Joins the Nasdaq 100, and a Worm Hunts Coding Agents",
+      "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-14-2026-openai-drops-12-math-proofs-anthropic-joins-the-nasdaq-100-and-4j0p",
+      "summary": "Seven stories from official sources: OpenAI publishes twelve math manuscripts claiming proofs of the extended Riemann Hypothesis, the abc conjecture, and Schanuel's conjecture, Anthropic joins the Nasdaq 100 before the open on December 21, Charmbracelet ships Crush 1.0 with a terminal the agent and the developer share, a fully open 32B model reaches IMO medal level with nothing hidden, the AI Hulud worm plants malicious agent configs in hundreds of repositories, Anomaly open-sources Baku, a headless Blender built for agents, and the UK AI Security Institute publishes its first technical guidel",
+      "source": "Dev.to AI",
+      "published": "2026-12-13T22:09:15+00:00",
+      "score": 4.09,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9fismd2pdm40olm5xwmv.png"
+    },
+    {
+      "id": "c115b97eab89",
+      "title": "DuckLabs Extends DuckDB Across Many Nodes with DuckDB Scales",
+      "url": "https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "DuckLabs has introduced DuckDB Scales, an extension that lets DuckDB run a single analytical query across many nodes while keeping DuckDB’s SQL dialect. It is available as a preview in Amazon Athena, with an open-source release planned for the first half of 2027. By Robert Krzaczyński",
+      "source": "InfoQ",
+      "published": "2026-12-13T15:59:00+00:00",
+      "score": 3.94,
+      "image": "https://res.infoq.com/news/2026/12/ducklabs-db-scales/en/headerimage/generatedHeaderImage-1797176400447.jpg"
+    },
+    {
+      "id": "3753c0c163e5",
+      "title": "AI Coding Assistant: Per-Seat Subscription vs Bring-Your-Own API Key, and How to Find Your Break-Even",
+      "url": "https://dev.to/libme/ai-coding-assistant-per-seat-subscription-vs-bring-your-own-api-key-and-how-to-find-your-1lfb",
+      "summary": "A flat per-seat plan wins when your usage is steady and moderate, because the vendor absorbs the variance. Bring-your-own-key (BYOK) tools win when usage is spiky or light, and lose badly when an agent loop runs unattended on a large codebase. The only way to know which side you are on is to measure your own token usage for two weeks and run the arithmetic below. Don't trust anyone's \"it costs about $X a month\" claim, including mine.\n\nPricing and plan structures change often. Everything below is framed as of December 2026 and describes pricing models, not specific numbers. Plug in current figu",
+      "source": "Dev.to AI",
+      "published": "2026-12-13T22:12:15+00:00",
+      "score": 3.89,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm2v623f7ezkbrcgx1w6k.png"
+    },
+    {
+      "id": "8f5741f38e62",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-13T21:51:05+00:00",
+      "score": 3.87,
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024"
+    },
+    {
+      "id": "28b978734517",
+      "title": "Verifiable Execution Receipts: What a Local Prototype Can—and Cannot—Prove",
+      "url": "https://dev.to/reinaldo_freitas_2f1d4b5e/verifiable-execution-receipts-what-a-local-prototype-can-and-cannot-prove-56gp",
+      "summary": "As organizations introduce AI agents and automated workflows, a recurring governance question becomes practical: how can a team distinguish what an action was allowed to do from what actually happened?\n\nA useful evidence model separates five things:\n\n\n\nIntent — the action that was proposed.\n\nAuthorization — the permission and limits that applied before execution.\n\nExecution — the operation that actually ran.\n\nObservation — evidence collected about the result.\n\nVerdict — a conclusion that follows from the available evidence, including an inconclusive result when evidence is missing.\n\n\nSpiral Tr",
+      "source": "Dev.to AI",
+      "published": "2026-12-13T22:21:26+00:00",
+      "score": 3.7,
+      "image": null
+    },
+    {
+      "id": "2507df407970",
+      "title": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
+      "url": "https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "AWS recently reported that CloudFront delivered significant portions of the 200+ GB Grand Theft Auto VI download, peaking at 122 Tbps of game downloads plus video traffic on Twitch and Amazon IVS. CloudFront download traffic peaked at 4.1 times its normal daily maximum, with cache hit ratios of 98.4% at edge locations and 99.5% within ISP networks. By Renato Losio",
+      "source": "InfoQ",
+      "published": "2026-12-13T06:31:00+00:00",
+      "score": 3.22,
+      "image": null
+    },
+    {
+      "id": "e9b0a805e678",
+      "title": "I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers",
+      "url": "https://towardsdatascience.com/i-simulated-a-1-ai-detector-978-of-repeat-false-flags-hit-12-of-writers/",
+      "summary": "Using Turnitin's claimed 1% rate as a given, the simulation gave predictable writers a 69.5% chance of a false flag across 20 essays, versus 3.4% for others.\nThe post I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-13T15:00:00+00:00",
+      "score": 3.09,
+      "image": null
+    },
+    {
+      "id": "c78c6f8e16da",
+      "title": "A One-Day Calendar Shift Flipped the Best Forecast Rule for 3 of 5 Products",
+      "url": "https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/",
+      "summary": "Three ways to forecast a two-day order's 90th percentile, scored with pinball loss on UCI Online Retail data, with Python to rerun the test.\nThe post A One-Day Calendar Shift Flipped the Best Forecast Rule for 3 of 5 Products appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-12T13:00:00+00:00",
+      "score": 1.64,
+      "image": null
+    }
+  ]
+}

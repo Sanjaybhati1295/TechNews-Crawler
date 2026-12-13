@@ -7487,3 +7487,38 @@
 2026-12-12 22:49:56,082  INFO     ────────────────────────────────────────────────────────────
 2026-12-12 22:49:56,082  INFO     Done!  Open: output/index.html
 2026-12-12 22:49:56,082  INFO     Headline: Cloudsmith Launches AI Skills Registry for Agent Skills Governance
+2026-12-13 22:25:18,484  INFO     ============================================================
+2026-12-13 22:25:18,484  INFO     TECHPULSE Digest — 2026-12-13 22:25 UTC
+2026-12-13 22:25:18,484  INFO     ============================================================
+2026-12-13 22:25:18,484  INFO     Step 1/3 — Crawling feeds…
+2026-12-13 22:25:18,616  INFO       Hacker News                    → 0 significant articles
+2026-12-13 22:25:18,767  INFO       VentureBeat AI                 → 0 significant articles
+2026-12-13 22:25:18,870  INFO       Ars Technica                   → 0 significant articles
+2026-12-13 22:25:20,047  INFO       The Register AI                → 0 significant articles
+2026-12-13 22:25:20,143  INFO       MIT Tech Review                → 0 significant articles
+2026-12-13 22:25:20,325  INFO       Dev.to AI                      → 5 significant articles
+2026-12-13 22:25:20,514  INFO       Dev.to Programming             → 0 significant articles
+2026-12-13 22:25:20,801  INFO       GitHub Blog                    → 0 significant articles
+2026-12-13 22:25:21,550  INFO       Google Research                → 0 significant articles
+2026-12-13 22:25:21,694  INFO       Reddit r/MachineLearning       → 0 significant articles
+2026-12-13 22:25:21,813  INFO       Reddit r/LocalLLaMA            → 0 significant articles
+2026-12-13 22:25:22,037  INFO       InfoQ                          → 2 significant articles
+2026-12-13 22:25:22,210  INFO       Towards Data Science           → 2 significant articles
+2026-12-13 22:25:22,869  INFO       Wired AI                       → 0 significant articles
+2026-12-13 22:25:22,952  INFO       TechCrunch AI                  → 1 significant articles
+2026-12-13 22:25:22,952  INFO     Fetching images for top articles…
+2026-12-13 22:25:23,232  INFO       🖼  Qwen3.5-9B and DeepSeek-V4.1-Flash Lead the Local and Infere
+2026-12-13 22:25:23,347  INFO       🖼  Claude vs GitHub Copilot 2026: Pricing, Agents, and the Best
+2026-12-13 22:25:23,449  INFO       🖼  AI Daily Digest December 14, 2026: OpenAI Drops 12 Math Proo
+2026-12-13 22:25:23,781  INFO       🖼  DuckLabs Extends DuckDB Across Many Nodes with DuckDB Scales
+2026-12-13 22:25:23,913  INFO       🖼  AI Coding Assistant: Per-Seat Subscription vs Bring-Your-Own
+2026-12-13 22:25:23,987  INFO       🖼  In 2027, Apple could launch smart glasses and so many iPhone
+2026-12-13 22:25:23,987  INFO     Total selected: 10 articles from 15 feeds
+2026-12-13 22:25:23,987  INFO     Selected 10 significant articles
+2026-12-13 22:25:23,987  INFO     Step 2/3 — Generating digest…
+2026-12-13 22:25:24,646  WARNING  Groq summarization failed (Client.__init__() got an unexpected keyword argument 'proxies'), using extractive fallback
+2026-12-13 22:25:24,646  WARNING  GROQ_API_KEY not set — using extractive fallback (no LLM)
+2026-12-13 22:25:24,647  INFO     Step 3/3 — Rendering HTML…
+2026-12-13 22:25:24,647  INFO     ────────────────────────────────────────────────────────────
+2026-12-13 22:25:24,647  INFO     Done!  Open: output/index.html
+2026-12-13 22:25:24,647  INFO     Headline: Qwen3.5-9B and DeepSeek-V4.1-Flash Lead the Local and Inference Performance Charge
