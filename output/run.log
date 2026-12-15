@@ -7522,3 +7522,38 @@
 2026-12-13 22:25:24,647  INFO     ────────────────────────────────────────────────────────────
 2026-12-13 22:25:24,647  INFO     Done!  Open: output/index.html
 2026-12-13 22:25:24,647  INFO     Headline: Qwen3.5-9B and DeepSeek-V4.1-Flash Lead the Local and Inference Performance Charge
+2026-12-15 02:59:10,700  INFO     ============================================================
+2026-12-15 02:59:10,700  INFO     TECHPULSE Digest — 2026-12-15 02:59 UTC
+2026-12-15 02:59:10,700  INFO     ============================================================
+2026-12-15 02:59:10,700  INFO     Step 1/3 — Crawling feeds…
+2026-12-15 02:59:11,063  INFO       Hacker News                    → 1 significant articles
+2026-12-15 02:59:11,150  INFO       VentureBeat AI                 → 0 significant articles
+2026-12-15 02:59:11,265  INFO       Ars Technica                   → 0 significant articles
+2026-12-15 02:59:11,764  INFO       The Register AI                → 0 significant articles
+2026-12-15 02:59:11,859  INFO       MIT Tech Review                → 1 significant articles
+2026-12-15 02:59:11,984  INFO       Dev.to AI                      → 5 significant articles
+2026-12-15 02:59:12,113  INFO       Dev.to Programming             → 4 significant articles
+2026-12-15 02:59:12,548  INFO       GitHub Blog                    → 0 significant articles
+2026-12-15 02:59:13,117  INFO       Google Research                → 0 significant articles
+2026-12-15 02:59:13,173  INFO       Reddit r/MachineLearning       → 0 significant articles
+2026-12-15 02:59:13,227  INFO       Reddit r/LocalLLaMA            → 0 significant articles
+2026-12-15 02:59:13,704  INFO       InfoQ                          → 5 significant articles
+2026-12-15 02:59:13,866  INFO       Towards Data Science           → 3 significant articles
+2026-12-15 02:59:14,161  INFO       Wired AI                       → 0 significant articles
+2026-12-15 02:59:14,219  INFO       TechCrunch AI                  → 4 significant articles
+2026-12-15 02:59:14,219  INFO     Fetching images for top articles…
+2026-12-15 02:59:14,292  INFO       🖼  Sakana Open-Sourced Its Coding Agent — and the Harness Beat 
+2026-12-15 02:59:14,858  INFO       🖼  Java News Roundup: Yupiik BundleBee, ADK for Kotlin, Spring 
+2026-12-15 02:59:15,367  INFO       🖼  Kinference Adds Policy-Driven Inference Control to Kubernete
+2026-12-15 02:59:15,419  INFO       🖼  Farm Equipment Cybersecurity: Can Machine Makers See What an
+2026-12-15 02:59:15,463  INFO       🖼  Padnook: a beautiful Markdown notepad where your team and ag
+2026-12-15 02:59:15,533  INFO       🖼  Perplexity raises at $35B valuation with participation from 
+2026-12-15 02:59:15,533  INFO     Total selected: 23 articles from 15 feeds
+2026-12-15 02:59:15,534  INFO     Selected 23 significant articles
+2026-12-15 02:59:15,534  INFO     Step 2/3 — Generating digest…
+2026-12-15 02:59:15,764  WARNING  Groq summarization failed (Client.__init__() got an unexpected keyword argument 'proxies'), using extractive fallback
+2026-12-15 02:59:15,764  WARNING  GROQ_API_KEY not set — using extractive fallback (no LLM)
+2026-12-15 02:59:15,765  INFO     Step 3/3 — Rendering HTML…
+2026-12-15 02:59:15,765  INFO     ────────────────────────────────────────────────────────────
+2026-12-15 02:59:15,766  INFO     Done!  Open: output/index.html
+2026-12-15 02:59:15,766  INFO     Headline: Sakana Open-Sourced Its Coding Agent — and the Harness Beat Codex at $0.33 a Task

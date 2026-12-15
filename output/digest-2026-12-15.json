@@ -1,0 +1,249 @@
+{
+  "digest": {
+    "headline": "Sakana Open-Sourced Its Coding Agent — and the Harness Beat Codex at $0.33 a Task",
+    "tldr": "Today's digest covers 23 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "Sakana Open-Sourced Its Coding Agent — and the Harness Beat Codex at $0.33 a Task (Dev.to Programming). Java News Roundup: Yupiik BundleBee, ADK for Kotlin, Spring Tools, Azul Payara, JBang, Hibernate (InfoQ). Kinference Adds Policy-Driven Inference Control to Kubernetes (InfoQ). Farm Equipment Cybersecurity: Can Machine Makers See What an Intruder Touched? (Dev.to AI). Padnook: a beautiful Markdown notepad where your team and agents share the same page (Dev.to AI)."
+      },
+      {
+        "title": "Other Tech",
+        "body": "ElevenLabs Agent Sounds Robotic? 7 Fixes That Work (Dev.to AI). Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web (Hacker News). In 2027, Apple could launch smart glasses and so many iPhones (TechCrunch AI)."
+      }
+    ],
+    "key_takeaway": "Most coding-agent launches ask you to judge a model. Sakana AI's December 15 release asks you to judge something else: the loop around the model.\n\nSakana Code is the agent Sakana says it uses internally for coding, document drafting, and research, now released to the public. Its core engine and CLI are on GitHub under Apache 2.0. There is a macOS desktop app and a CLI for macOS and Linux; Windows support is not ready yet. The default model is the new Fugu Max v2, also available through Sakana's API at $1.00 per million input tokens, $4.50 per million output tokens, and $0.10 per million cached"
+  },
+  "articles": [
+    {
+      "id": "e60d7362cbb5",
+      "title": "Sakana Open-Sourced Its Coding Agent — and the Harness Beat Codex at $0.33 a Task",
+      "url": "https://dev.to/peng_zhou_502d2d972ff7418/sakana-open-sourced-its-coding-agent-and-the-harness-beat-codex-at-033-a-task-1a3m",
+      "summary": "Most coding-agent launches ask you to judge a model. Sakana AI's December 15 release asks you to judge something else: the loop around the model.\n\nSakana Code is the agent Sakana says it uses internally for coding, document drafting, and research, now released to the public. Its core engine and CLI are on GitHub under Apache 2.0. There is a macOS desktop app and a CLI for macOS and Linux; Windows support is not ready yet. The default model is the new Fugu Max v2, also available through Sakana's API at $1.00 per million input tokens, $4.50 per million output tokens, and $0.10 per million cached",
+      "source": "Dev.to Programming",
+      "published": "2026-12-15T02:18:40+00:00",
+      "score": 4.56,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fagisvctgzorqcafg80f2.png"
+    },
+    {
+      "id": "6bccbd6e7fe3",
+      "title": "Java News Roundup: Yupiik BundleBee, ADK for Kotlin, Spring Tools, Azul Payara, JBang, Hibernate",
+      "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "This week's Java roundup for December 7th, 2026, features news highlighting: new TornadoVM AI Connector and Spring AI Agent utilities; GA releases of Yupiik BundleBee 2.0 and ADK for Kotlin 2.0; point releases of TornadoVM, Spring Tools, JBang and Yupiik Fusion; the third release candidate of Hibernate 8.0; and the December 2026 edition of Azul Payara; and the latest update on Jakarta EE 12. By Michael Redlich",
+      "source": "InfoQ",
+      "published": "2026-12-14T16:00:00+00:00",
+      "score": 4.19,
+      "image": "https://res.infoq.com/news/2026/12/java-news-roundup-dec07-2026/en/headerimage/java-news-roundup-1797263819884.jpeg"
+    },
+    {
+      "id": "bc498681cdb6",
+      "title": "Kinference Adds Policy-Driven Inference Control to Kubernetes",
+      "url": "https://www.infoq.com/news/2026/12/kinference-kubernetes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Buoyant, the company behind the Linkerd service mesh, has announced the general availability of Kinference, an open source inference control plane for Kubernetes. The project, pronounced \"kay-inference\", sits on top of the vLLM inference engine and adds routing, load balancing and policy-driven control to self-hosted inference. By Matt Saunders",
+      "source": "InfoQ",
+      "published": "2026-12-14T09:00:00+00:00",
+      "score": 4.0,
+      "image": "https://res.infoq.com/news/2026/12/kinference-kubernetes/en/headerimage/generatedHeaderImage-1797018285624.jpg"
+    },
+    {
+      "id": "40bd228cac9f",
+      "title": "Farm Equipment Cybersecurity: Can Machine Makers See What an Intruder Touched?",
+      "url": "https://dev.to/umar_bilal_fd6e1f54398cec/farm-equipment-cybersecurity-can-machine-makers-see-what-an-intruder-touched-3nh7",
+      "summary": "By Muhammad Umar. First published at https://codeatoms.ai/blog/farm-equipment-cybersecurity-what-an-intruder-touched/. Watch the 90 second video: https://www.youtube.com/shorts/Ak1lB9HjlD0. Part of the CodeNinja Atoms work on physical AI and critical infrastructure cybersecurity.\n\nWatch the 90 second video: Farm Equipment Cybersecurity\n\nAre America's farm machine makers safe from cyber attacks?\n\nOn Nov 15, AGCO detected unauthorized access to the business and manufacturing systems of PTx, its precision farming unit.\nSome facilities went offline and customer orders are delayed.\n\nThree weeks lat",
+      "source": "Dev.to AI",
+      "published": "2026-12-15T02:49:59+00:00",
+      "score": 3.69,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp5nnw94vefpc1jmsw9m8.png"
+    },
+    {
+      "id": "3e630776252c",
+      "title": "Padnook: a beautiful Markdown notepad where your team and agents share the same page",
+      "url": "https://dev.to/fabiocore/padnook-a-beautiful-markdown-notepad-where-your-team-and-agents-share-the-same-page-42a3",
+      "summary": "I built Padnook because I wanted a simple, cloud-based place to keep my Markdown notes and have them synced wherever I was.\n\nThen I started working with a friend on a side project and realized we needed real collaboration, and a place where our AIs could work alongside us too.\n\n\n\n\n  \n  \n  Main features\n\n\nI wanted an editor that looks as good as it works, so I put real care into making Padnook beautiful: a clean, distraction-free page where your notes feel good to read and write. You can make it yours with themes, fonts and sizes. And I'm working hard to evolve it fast, with new features landin",
+      "source": "Dev.to AI",
+      "published": "2026-12-15T02:49:31+00:00",
+      "score": 3.69,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F59vox5hrxaav9bflmjsc.png"
+    },
+    {
+      "id": "84ba1eb00f30",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-14T20:41:52+00:00",
+      "score": 3.55,
+      "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024"
+    },
+    {
+      "id": "bcbd723808af",
+      "title": "ElevenLabs Agent Sounds Robotic? 7 Fixes That Work",
+      "url": "https://dev.to/omkarghate0777/elevenlabs-agent-sounds-robotic-7-fixes-that-work-463h",
+      "summary": "You build a voice agent on ElevenLabs, pick a nice voice, and on the first test call it sounds... flat. Every sentence has the same rhythm, prices come out strangely, and your product name is mispronounced every single time.\n\nI make tutorials on ElevenLabs Agents for my YouTube channel, so I spend a lot of time listening to test calls and tuning settings. This post is the checklist I go through when an agent sounds robotic. Every setting and number below comes from the official ElevenLabs documentation (links at the end), not from guesswork.\n\n\n  \n  \n  Quick fix (if you only have 5 minutes)\n\n\n\n",
+      "source": "Dev.to AI",
+      "published": "2026-12-15T02:51:54+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "07f86d705213",
+      "title": "How do you serve many LoRA adapters on one GPU?",
+      "url": "https://dev.to/viswaretas_kotra/how-do-you-serve-many-lora-adapters-on-one-gpu-4ap1",
+      "summary": "Load the base model once, keep every fine-tune as a small LoRA adapter beside it, and let the server pick the adapter per request: vLLM does this with --enable-lora, --max-loras and --max-lora-rank, and SGLang and LoRAX work the same way. On Nodus that server runs as one Job, so ten Qwen3-8B fine-tunes can share a single L40S listed at $0.793/hr on the Nodus pricing page instead of ten separate GPUs. The catch is that the shared GPU has to carry all ten adapters' traffic, so sharing pays off when each fine-tune is lightly used.\n\nEvery engine fact below comes from the projects' own docs and the",
+      "source": "Dev.to AI",
+      "published": "2026-12-15T02:51:18+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "52970a533388",
+      "title": "Dario Amodei (Anthropic): \"No sabemos cómo funcionan nuestros modelos de IA; es como cultivar una planta, no diseñar un puente\"",
+      "url": "https://dev.to/rriostrujillo/dario-amodei-anthropic-no-sabemos-como-funcionan-nuestros-modelos-de-ia-es-como-cultivar-una-4p88",
+      "summary": "CEO de Anthropic admite en 60 Minutes / BBC que las big tech no entienden el funcionamiento interno de sus modelos; riesgo de extinción \"mucho menor al 10 %\"; se reunió con Albanese en G20.\n\nDario Amodei, CEO de Anthropic, ha reconocido abiertamente en una entrevista con 60 Minutes (CBS) y la BBC que las grandes empresas de IA no comprenden el funcionamiento interno de sus propios modelos. \"Muchos datos se lanzan a estos modelos, y aprenden de forma autoorganizada, no sabemos cómo funcionan, ¿verdad?\", declaró a CBS 60 Minutes. \"Es un poco más como cultivar una planta que diseñar un puente\", i",
+      "source": "Dev.to AI",
+      "published": "2026-12-15T02:47:05+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "c336509cb70e",
+      "title": "The bright side of open source: how a simple URL change in Nightcap unlocked non-English users",
+      "url": "https://dev.to/wescley_jr/the-bright-side-of-open-source-how-a-simple-url-change-in-nightcap-unlocked-non-english-users-1m08",
+      "summary": "A lot of people talk about open source as if it were just a philosophical or ideological stance held by folks who run Arch Linux and compile their own kernel on the weekend. In practice, the difference between open and closed software becomes crystal clear the exact minute something breaks on your machine—and you find out whether you can fix the problem yourself or have to sit back and wait for someone else's goodwill.\n\nI experienced this firsthand recently in the Linux gaming ecosystem. For quite a while, the most popular solution for running Roblox on Linux has been Sober, maintained by Vine",
+      "source": "Dev.to Programming",
+      "published": "2026-12-15T02:45:29+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "91f91bd975c7",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-14T19:32:28+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "b4950f519f35",
+      "title": "The hidden markup problem in API reselling, and the 1.3000 reconciliation test",
+      "url": "https://dev.to/yyyyymmmmm/the-hidden-markup-problem-in-api-reselling-and-the-13000-reconciliation-test-596k",
+      "summary": "Disclosure first: I run x-dun, an API gateway at key.x-dun.com. So I am not a neutral observer here — but the test at the end of this post is one you can run on any reseller, including mine, and that is sort of the point.\n\n\n  \n  \n  The listed price is often not the price\n\n\nIf you have bought LLM API access through a reseller or relay, you may have noticed something odd: the per-token price on the pricing page and the amount that actually leaves your balance are not always the same number. Sometimes they are not even close.\n\nThere are a few usual ways this happens:\n\n\nA hidden group multiplier. ",
+      "source": "Dev.to Programming",
+      "published": "2026-12-15T02:38:02+00:00",
+      "score": 3.48,
+      "image": null
+    },
+    {
+      "id": "0de340bcf20b",
+      "title": "When two CSV keys point to different people: a Python preflight for Verkada imports",
+      "url": "https://dev.to/__44751d0f2e758599c94e/when-two-csv-keys-point-to-different-people-a-python-preflight-for-verkada-imports-57m8",
+      "summary": "A Singapore office is consolidating two staff directories. In a proposed access-user update, one row has the employee identifier from one person and the email address from another. Both values are real. Both are unique in the current export. A validator that only checks for duplicates inside each column will let that row through.\n\nVerkada documents a matching order for its Overwrite existing users option: userId, then externalId, then email. That order answers a software question. The administrator has a different question: do all the keys in this row describe the same person?\n\nHere is a local",
+      "source": "Dev.to Programming",
+      "published": "2026-12-15T02:22:38+00:00",
+      "score": 3.47,
+      "image": null
+    },
+    {
+      "id": "5194aaaa867e",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-14T17:00:00+00:00",
+      "score": 3.35,
+      "image": null
+    },
+    {
+      "id": "1c7bfc9bb07b",
+      "title": "Microsoft Previews Windows Remote Recovery to Repair Unbootable Azure VMs in Place",
+      "url": "https://www.infoq.com/news/2026/12/azure-vm-remote-recovery/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Microsoft has released a public preview of Windows Remote Recovery for Azure VMs, which repairs Windows VMs that fail to boot from the Windows Recovery Environment instead of a separate repair VM. Fixes come from Quick Machine Recovery through Windows Update or from custom scripts in Azure Compute Gallery. By Steef-Jan Wiggers",
+      "source": "InfoQ",
+      "published": "2026-12-14T08:38:00+00:00",
+      "score": 3.28,
+      "image": null
+    },
+    {
+      "id": "f3044d45cd4b",
+      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-12-14T13:10:00+00:00",
+      "score": 3.13,
+      "image": null
+    },
+    {
+      "id": "2e3ba022543b",
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "url": "https://agentjam.com",
+      "summary": "Comments",
+      "source": "Hacker News",
+      "published": "2026-12-14T15:50:47+00:00",
+      "score": 3.08,
+      "image": null
+    },
+    {
+      "id": "b72d1ae6a7ad",
+      "title": "Identical Correlation Matrices Hid a 32.6-Point MLP Accuracy Gap",
+      "url": "https://towardsdatascience.com/identical-correlation-matrices-hid-a-326-point-mlp-accuracy-gap/",
+      "summary": "Gaussian, XOR-like, Rings, Clusters, and Heavy-tailed data shared one Pearson matrix, yet an MLP hit 66.33% on Gaussian and 98.96% on XOR-like.\nThe post Identical Correlation Matrices Hid a 32.6-Point MLP Accuracy Gap appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-14T19:00:13+00:00",
+      "score": 3.06,
+      "image": null
+    },
+    {
+      "id": "73b1199f466a",
+      "title": "Differences between Ethics and Regulation in AI Development",
+      "url": "https://www.infoq.com/news/2026/12/ethics-regulation-AI-software/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "AI failures affect real people. In her QCon London talk Ethical AI is an Engineering Problem, Clara Higuera recommended treating ethics as a tool that should be engineered across the AI lifecycle. She suggested asking questions about fairness, explainability and transparency, privacy, security, sustainability, monitoring, and accountability, to help embed principles into your AI systems. By Ben Linders",
+      "source": "InfoQ",
+      "published": "2026-12-14T10:40:00+00:00",
+      "score": 2.79,
+      "image": null
+    },
+    {
+      "id": "69dafa045f29",
+      "title": "Turn Company Knowledge Into an AI Advantage With a 5-Level Expertise Layer",
+      "url": "https://towardsdatascience.com/turn-company-knowledge-into-an-ai-advantage-with-a-5-level-expertise-layer/",
+      "summary": "From documents to recorded judgment calls, five levels of company expertise built in three phases (encode, align, and compound), with a metric for each.\nThe post Turn Company Knowledge Into an AI Advantage With a 5-Level Expertise Layer appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-14T12:00:00+00:00",
+      "score": 2.67,
+      "image": null
+    },
+    {
+      "id": "c115b97eab89",
+      "title": "DuckLabs Extends DuckDB across Many Nodes with DuckDB Scales",
+      "url": "https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "DuckLabs has introduced DuckDB Scales, an extension that lets DuckDB run a single analytical query across many nodes while keeping DuckDB’s SQL dialect. It is available as a preview in Amazon Athena, with an open-source release planned for the first half of 2027. By Robert Krzaczyński",
+      "source": "InfoQ",
+      "published": "2026-12-13T15:59:00+00:00",
+      "score": 2.36,
+      "image": null
+    },
+    {
+      "id": "8f5741f38e62",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-13T21:51:05+00:00",
+      "score": 2.28,
+      "image": null
+    },
+    {
+      "id": "e9b0a805e678",
+      "title": "I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers",
+      "url": "https://towardsdatascience.com/i-simulated-a-1-ai-detector-978-of-repeat-false-flags-hit-12-of-writers/",
+      "summary": "Using Turnitin's claimed 1% rate as a given, the simulation gave predictable writers a 69.5% chance of a false flag across 20 essays, versus 3.4% for others.\nThe post I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-13T15:00:00+00:00",
+      "score": 1.5,
+      "image": null
+    }
+  ]
+}
