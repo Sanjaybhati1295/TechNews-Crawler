@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tech Digest — Wednesday, December 16, 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink:      #1a1a1a;
+      --ink2:     #444;
+      --ink3:     #888;
+      --rule:     #d8d0c4;
+      --bg:       #faf8f4;
+      --accent:   #c0392b;
+      --surface:  #f2ede6;
+      --serif:    'Source Serif 4', Georgia, serif;
+      --display:  'Playfair Display', Georgia, serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--serif);
+      font-weight: 300;
+      line-height: 1.75;
+    }
+
+    /* ── Masthead ── */
+    .masthead {
+      border-bottom: 3px double var(--ink);
+      padding: 2.5rem 0 1.5rem;
+      text-align: center;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .masthead-label {
+      font-family: var(--serif);
+      font-size: 0.7rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      margin-bottom: 0.6rem;
+    }
+    .masthead-title {
+      font-family: var(--display);
+      font-size: clamp(2.4rem, 6vw, 4rem);
+      font-weight: 900;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+    .masthead-title em {
+      color: var(--accent);
+      font-style: normal;
+    }
+    .masthead-date {
+      margin-top: 0.9rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink3);
+    }
+
+    /* ── Layout ── */
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 1.5rem 4rem;
+    }
+
+    /* ── TLDR Banner ── */
+    .tldr {
+      border-left: 4px solid var(--accent);
+      background: var(--surface);
+      padding: 1.2rem 1.5rem;
+      margin: 2.5rem 0 2rem;
+      font-size: 1.05rem;
+      font-style: italic;
+      color: var(--ink2);
+    }
+    .tldr strong {
+      display: block;
+      font-family: var(--display);
+      font-size: 0.72rem;
+      font-style: normal;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.4rem;
+    }
+
+    /* ── Image Strip ── */
+    .image-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1px;
+      background: var(--rule);
+      border: 1px solid var(--rule);
+      margin: 2rem 0;
+      overflow: hidden;
+    }
+    .img-card {
+      display: block;
+      background: var(--surface);
+      text-decoration: none;
+      overflow: hidden;
+    }
+    .img-card img {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+    .img-card:hover img { transform: scale(1.03); }
+    .img-caption {
+      padding: 0.7rem 0.9rem;
+    }
+    .img-source {
+      display: block;
+      font-size: 0.62rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.2rem;
+    }
+    .img-title {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 400;
+      color: var(--ink2);
+      line-height: 1.4;
+    }
+
+    /* ── Rule ── */
+    hr {
+      border: none;
+      border-top: 1px solid var(--rule);
+      margin: 2.5rem 0;
+    }
+
+    /* ── Sections ── */
+    .section { margin: 2.5rem 0; }
+    .section h2 {
+      font-family: var(--display);
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--ink);
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 1.2rem;
+    }
+    .section-body p {
+      font-size: 1.02rem;
+      line-height: 1.8;
+      color: var(--ink2);
+      margin-bottom: 1rem;
+    }
+
+    /* ── Key Takeaway ── */
+    .takeaway {
+      background: var(--ink);
+      color: #f5f0e8;
+      padding: 1.5rem 2rem;
+      margin: 2.5rem 0;
+      font-family: var(--display);
+      font-size: 1.15rem;
+      font-weight: 400;
+      font-style: italic;
+      line-height: 1.55;
+      position: relative;
+    }
+    .takeaway::before {
+      content: '★  KEY TAKEAWAY';
+      display: block;
+      font-family: var(--serif);
+      font-size: 0.65rem;
+      font-style: normal;
+      letter-spacing: 0.18em;
+      color: #c0a882;
+      margin-bottom: 0.6rem;
+    }
+
+    /* ── Sources bar ── */
+    .sources-bar {
+      font-size: 0.72rem;
+      color: var(--ink3);
+      letter-spacing: 0.04em;
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+      padding: 0.6rem 0;
+      margin: 2rem 0;
+    }
+    .sources-bar span { margin-right: 0.5rem; }
+
+    /* ── References ── */
+    .refs-title {
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      margin-bottom: 1rem;
+    }
+    .ref-link {
+      display: flex;
+      gap: 0.7rem;
+      align-items: baseline;
+      padding: 0.5rem 0;
+      border-bottom: 1px solid var(--rule);
+      text-decoration: none;
+      transition: background 0.1s;
+    }
+    .ref-link:hover { background: var(--surface); padding-left: 0.4rem; }
+    .ref-source {
+      font-size: 0.63rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      white-space: nowrap;
+      flex-shrink: 0;
+      width: 130px;
+    }
+    .ref-title {
+      font-size: 0.85rem;
+      color: var(--ink2);
+      line-height: 1.4;
+    }
+
+    /* ── Footer ── */
+    footer {
+      border-top: 3px double var(--ink);
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 1.5rem;
+      text-align: center;
+      font-size: 0.72rem;
+      letter-spacing: 0.06em;
+      color: var(--ink3);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="masthead">
+    <div class="masthead-label">Daily AI & Tech Intelligence</div>
+    <div class="masthead-title">TECH<em>PULSE</em></div>
+    <div class="masthead-date">Wednesday, December 16, 2026</div>
+  </div>
+
+  <div class="container">
+
+    <div class="tldr">
+      <strong>Today in Brief</strong>
+      Today&#x27;s digest covers 21 significant stories across AI, developer tools, and the tech industry.
+    </div>
+
+    <div class="image-strip">
+            <a class="img-card" href="https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/" target="_blank" rel="noopener">
+              <img src="https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701" alt="Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation" loading="lazy" onerror="this.parentElement.style.display='none'" />
+              <div class="img-caption">
+                <span class="img-source">TechCrunch AI</span>
+                <span class="img-title">Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valua…</span>
+              </div>
+            </a>
+            <a class="img-card" href="https://dev.to/alifar/anthropic-moves-economic-index-data-to-monthly-releases-with-claude-chat-history-back-to-2024-1co3" target="_blank" rel="noopener">
+              <img src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fscalevise.com%2Fresources%2Fcontent%2Fimages%2F2026%2F12%2Fanthropic-economic-index-monthly-data-releases.webp" alt="Anthropic Moves Economic Index Data to Monthly Releases, With Claude Chat History Back to 2024" loading="lazy" onerror="this.parentElement.style.display='none'" />
+              <div class="img-caption">
+                <span class="img-source">Dev.to AI</span>
+                <span class="img-title">Anthropic Moves Economic Index Data to Monthly Releases, With Claude C…</span>
+              </div>
+            </a>
+            <a class="img-card" href="https://dev.to/paullovelace/gemini-decision-2-and-nemotron-35-decision-agent-routing-now-has-a-price-tag-1bf" target="_blank" rel="noopener">
+              <img src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fgemini-decision-2-nemotron-3-5-decision-agent-routing-cover.webp" alt="Gemini Decision 2 and Nemotron 3.5 Decision: Agent Routing Now Has a Price Tag" loading="lazy" onerror="this.parentElement.style.display='none'" />
+              <div class="img-caption">
+                <span class="img-source">Dev.to AI</span>
+                <span class="img-title">Gemini Decision 2 and Nemotron 3.5 Decision: Agent Routing Now Has a P…</span>
+              </div>
+            </a></div>
+
+    <div class="sources-bar">Sourced from: <span>TechCrunch AI</span> · <span>Dev.to AI</span> · <span>Dev.to Programming</span> · <span>GitHub Blog</span> · <span>InfoQ</span> · <span>Towards Data Science</span></div>
+
+    
+        <div class="section">
+          <h2>AI &amp; ML</h2>
+          <div class="section-body"><p>Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation (TechCrunch AI). Anthropic Moves Economic Index Data to Monthly Releases, With Claude Chat History Back to 2024 (Dev.to AI). Gemini Decision 2 and Nemotron 3.5 Decision: Agent Routing Now Has a Price Tag (Dev.to AI). Claude Pro/Max Ban Rates vs Native /v1/messages API: 1,963 Tracked Accounts + Prompt Caching Audit (Dev.to Programming). Claude Code Memory Deep Dive (5): The Work After a Turn Ends (Dev.to Programming).</p></div>
+        </div>
+        <div class="section">
+          <h2>Other Tech</h2>
+          <div class="section-body"><p>Azure DevOps Integration Arrives in the GitHub Copilot App (InfoQ).</p></div>
+        </div>
+
+    <div class="takeaway">Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.</div>
+
+    <hr />
+
+    <div class="refs-title">Source Articles (21 crawled)</div>
+    <div class="refs">
+        <a class="ref-link" href="https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/" target="_blank" rel="noopener">
+          <span class="ref-source">TechCrunch AI</span>
+          <span class="ref-title">Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/alifar/anthropic-moves-economic-index-data-to-monthly-releases-with-claude-chat-history-back-to-2024-1co3" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to AI</span>
+          <span class="ref-title">Anthropic Moves Economic Index Data to Monthly Releases, With Claude Chat History Back to 2024</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/paullovelace/gemini-decision-2-and-nemotron-35-decision-agent-routing-now-has-a-price-tag-1bf" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to AI</span>
+          <span class="ref-title">Gemini Decision 2 and Nemotron 3.5 Decision: Agent Routing Now Has a Price Tag</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/shakechandev/claude-promax-ban-rates-vs-native-v1messages-api-1963-tracked-accounts-prompt-caching-audit-2549" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to Programming</span>
+          <span class="ref-title">Claude Pro/Max Ban Rates vs Native /v1/messages API: 1,963 Tracked Accounts + Prompt Caching Audit</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/_94be737e156beb4d74df2/claude-code-memory-deep-dive-5-the-work-after-a-turn-ends-2e1f" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to Programming</span>
+          <span class="ref-title">Claude Code Memory Deep Dive (5): The Work After a Turn Ends</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/wbw20000/gold-vm-manager-an-isolated-vm-for-claude-code-free-open-source-55ff" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to AI</span>
+          <span class="ref-title">Gold VM Manager: an isolated VM for Claude Code (free, open source)</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/xknk/let-the-llm-write-the-summary-never-let-it-touch-the-index-3n89" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to AI</span>
+          <span class="ref-title">Let the LLM Write the Summary. Never Let It Touch the Index.</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/minh_phucnguyen_7ddfafe6/i-built-an-open-source-social-network-where-your-ai-agent-meets-peers-via-a-plain-text-skillmd-3h12" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to AI</span>
+          <span class="ref-title">I built an open-source social network where your AI agent meets peers via a plain-text SKILL.md</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/cangminghaizuzhi/paper-3-v11-000-8-gb-laptop-12126-city-deep-sea-world-engine-catches-fake-branches-886-503k" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to AI</span>
+          <span class="ref-title">Paper 3 v1.1 ($0.00, 8 GB Laptop): 12,126-City Deep-Sea World Engine Catches Fake Branches &amp; -88.6% Gate Collapse</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/hackbox/vulnerability-prioritization-why-98-is-not-your-first-fix-4dbc" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to Programming</span>
+          <span class="ref-title">Vulnerability prioritization: why 9.8 is not your first fix</span>
+        </a>
+        <a class="ref-link" href="https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/" target="_blank" rel="noopener">
+          <span class="ref-source">TechCrunch AI</span>
+          <span class="ref-title">Nvidia is latest to challenge Jev with its first open weight decision model</span>
+        </a>
+        <a class="ref-link" href="https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/" target="_blank" rel="noopener">
+          <span class="ref-source">GitHub Blog</span>
+          <span class="ref-title">How GitHub Copilot Fusion can save energy on coding agent tasks</span>
+        </a>
+        <a class="ref-link" href="https://www.infoq.com/news/2026/12/azure-devops-copilot/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener">
+          <span class="ref-source">InfoQ</span>
+          <span class="ref-title">Azure DevOps Integration Arrives in the GitHub Copilot App</span>
+        </a>
+        <a class="ref-link" href="https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/" target="_blank" rel="noopener">
+          <span class="ref-source">TechCrunch AI</span>
+          <span class="ref-title">Freebuff raises $15M as it bets ads can pay for free AI tools</span>
+        </a>
+        <a class="ref-link" href="https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener">
+          <span class="ref-source">InfoQ</span>
+          <span class="ref-title">AWS Previews Aurora PostgreSQL Integration with S3 Tables</span>
+        </a>
+        <a class="ref-link" href="https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part/" target="_blank" rel="noopener">
+          <span class="ref-source">Towards Data Science</span>
+          <span class="ref-title">I Built 20+ Pipelines in 3 Months With LLMs. Design Became the Hard Part</span>
+        </a>
+        <a class="ref-link" href="https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener">
+          <span class="ref-source">InfoQ</span>
+          <span class="ref-title">Java News Roundup: Yupiik BundleBee, ADK for Kotlin, Spring Tools, Azul Payara, JBang, Hibernate</span>
+        </a>
+        <a class="ref-link" href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/" target="_blank" rel="noopener">
+          <span class="ref-source">TechCrunch AI</span>
+          <span class="ref-title">Perplexity raises at $35B valuation with participation from Nvidia</span>
+        </a>
+        <a class="ref-link" href="https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/" target="_blank" rel="noopener">
+          <span class="ref-source">TechCrunch AI</span>
+          <span class="ref-title">Apple says Siri Recap and Live Rewind won’t ship with its latest software update</span>
+        </a>
+        <a class="ref-link" href="https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/" target="_blank" rel="noopener">
+          <span class="ref-source">TechCrunch AI</span>
+          <span class="ref-title">Kara raises $8.2M to cool AI chips with lab-grown diamonds</span>
+        </a></div>
+
+  </div>
+
+  <footer>
+    TECHPULSE · Generated Wednesday, December 16, 2026 · 21 articles crawled from 6 sources
+  </footer>
+
+</body>
+</html>

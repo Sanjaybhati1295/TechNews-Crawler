@@ -7557,3 +7557,38 @@
 2026-12-15 02:59:15,765  INFO     ────────────────────────────────────────────────────────────
 2026-12-15 02:59:15,766  INFO     Done!  Open: output/index.html
 2026-12-15 02:59:15,766  INFO     Headline: Sakana Open-Sourced Its Coding Agent — and the Harness Beat Codex at $0.33 a Task
+2026-12-16 02:42:58,272  INFO     ============================================================
+2026-12-16 02:42:58,272  INFO     TECHPULSE Digest — 2026-12-16 02:42 UTC
+2026-12-16 02:42:58,272  INFO     ============================================================
+2026-12-16 02:42:58,272  INFO     Step 1/3 — Crawling feeds…
+2026-12-16 02:42:58,398  INFO       Hacker News                    → 0 significant articles
+2026-12-16 02:42:58,457  INFO       VentureBeat AI                 → 0 significant articles
+2026-12-16 02:42:58,554  INFO       Ars Technica                   → 0 significant articles
+2026-12-16 02:42:59,056  INFO       The Register AI                → 0 significant articles
+2026-12-16 02:42:59,140  INFO       MIT Tech Review                → 0 significant articles
+2026-12-16 02:42:59,289  INFO       Dev.to AI                      → 6 significant articles
+2026-12-16 02:42:59,460  INFO       Dev.to Programming             → 3 significant articles
+2026-12-16 02:42:59,639  INFO       GitHub Blog                    → 1 significant articles
+2026-12-16 02:43:00,533  INFO       Google Research                → 0 significant articles
+2026-12-16 02:43:00,638  INFO       Reddit r/MachineLearning       → 0 significant articles
+2026-12-16 02:43:00,749  INFO       Reddit r/LocalLLaMA            → 0 significant articles
+2026-12-16 02:43:00,778  INFO       InfoQ                          → 3 significant articles
+2026-12-16 02:43:00,903  INFO       Towards Data Science           → 2 significant articles
+2026-12-16 02:43:01,059  INFO       Wired AI                       → 0 significant articles
+2026-12-16 02:43:01,106  INFO       TechCrunch AI                  → 6 significant articles
+2026-12-16 02:43:01,106  INFO     Fetching images for top articles…
+2026-12-16 02:43:01,237  INFO       🖼  Goodfire, one of OpenAI’s safety auditors, raises $200M at $
+2026-12-16 02:43:01,276  INFO       🖼  Anthropic Moves Economic Index Data to Monthly Releases, Wit
+2026-12-16 02:43:01,381  INFO       🖼  Gemini Decision 2 and Nemotron 3.5 Decision: Agent Routing N
+2026-12-16 02:43:01,485  INFO       🖼  Claude Pro/Max Ban Rates vs Native /v1/messages API: 1,963 T
+2026-12-16 02:43:01,533  INFO       🖼  Claude Code Memory Deep Dive (5): The Work After a Turn Ends
+2026-12-16 02:43:01,649  INFO       🖼  Gold VM Manager: an isolated VM for Claude Code (free, open 
+2026-12-16 02:43:01,650  INFO     Total selected: 21 articles from 15 feeds
+2026-12-16 02:43:01,650  INFO     Selected 21 significant articles
+2026-12-16 02:43:01,650  INFO     Step 2/3 — Generating digest…
+2026-12-16 02:43:02,350  WARNING  Groq summarization failed (Client.__init__() got an unexpected keyword argument 'proxies'), using extractive fallback
+2026-12-16 02:43:02,351  WARNING  GROQ_API_KEY not set — using extractive fallback (no LLM)
+2026-12-16 02:43:02,351  INFO     Step 3/3 — Rendering HTML…
+2026-12-16 02:43:02,352  INFO     ────────────────────────────────────────────────────────────
+2026-12-16 02:43:02,352  INFO     Done!  Open: output/index.html
+2026-12-16 02:43:02,352  INFO     Headline: Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation

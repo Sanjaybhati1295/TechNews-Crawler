@@ -1,0 +1,229 @@
+{
+  "digest": {
+    "headline": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+    "tldr": "Today's digest covers 21 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation (TechCrunch AI). Anthropic Moves Economic Index Data to Monthly Releases, With Claude Chat History Back to 2024 (Dev.to AI). Gemini Decision 2 and Nemotron 3.5 Decision: Agent Routing Now Has a Price Tag (Dev.to AI). Claude Pro/Max Ban Rates vs Native /v1/messages API: 1,963 Tracked Accounts + Prompt Caching Audit (Dev.to Programming). Claude Code Memory Deep Dive (5): The Work After a Turn Ends (Dev.to Programming)."
+      },
+      {
+        "title": "Other Tech",
+        "body": "Azure DevOps Integration Arrives in the GitHub Copilot App (InfoQ)."
+      }
+    ],
+    "key_takeaway": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
+  },
+  "articles": [
+    {
+      "id": "7bb051d5bf71",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-15T23:35:00+00:00",
+      "score": 4.53,
+      "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701"
+    },
+    {
+      "id": "09cc9c35375e",
+      "title": "Anthropic Moves Economic Index Data to Monthly Releases, With Claude Chat History Back to 2024",
+      "url": "https://dev.to/alifar/anthropic-moves-economic-index-data-to-monthly-releases-with-claude-chat-history-back-to-2024-1co3",
+      "summary": "Anthropic is moving its Economic Index data to a recurring monthly release schedule, giving researchers and businesses a more regular view of how people use Claude for different tasks. The first release under the new cadence covers data through October 2026, with Claude Chat records reaching back to April 2024.\n\nIn its December 2026 Economic Index data release, Anthropic says it expects to publish each month's data about 45 days after that month ends. Datasets and documentation are available through the Economic Index website and Anthropic's Hugging Face repository. The company will also conti",
+      "source": "Dev.to AI",
+      "published": "2026-12-16T02:30:30+00:00",
+      "score": 4.49,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fscalevise.com%2Fresources%2Fcontent%2Fimages%2F2026%2F12%2Fanthropic-economic-index-monthly-data-releases.webp"
+    },
+    {
+      "id": "1b41eab483d2",
+      "title": "Gemini Decision 2 and Nemotron 3.5 Decision: Agent Routing Now Has a Price Tag",
+      "url": "https://dev.to/paullovelace/gemini-decision-2-and-nemotron-35-decision-agent-routing-now-has-a-price-tag-1bf",
+      "summary": "Most agent systems still improvise their smallest decisions. Which tool should run next? Is this action safe? Is that retrieved passage relevant enough to spend context on? Should this step escalate to a bigger model, or to a person?\n\nUntil recently the practical choices were hand-written rules that break on edge cases, or a full chat model asked to answer yes or no in a paragraph, which then has to be parsed back into a label with no usable confidence attached.\n\nTwo releases on December 15, 2026 price that layer from both ends. Google shipped Gemini Decision 2 as a hosted API. NVIDIA shipped ",
+      "source": "Dev.to AI",
+      "published": "2026-12-16T02:34:01+00:00",
+      "score": 4.19,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fgemini-decision-2-nemotron-3-5-decision-agent-routing-cover.webp"
+    },
+    {
+      "id": "0a13e5782b5b",
+      "title": "Claude Pro/Max Ban Rates vs Native /v1/messages API: 1,963 Tracked Accounts + Prompt Caching Audit",
+      "url": "https://dev.to/shakechandev/claude-promax-ban-rates-vs-native-v1messages-api-1963-tracked-accounts-prompt-caching-audit-2549",
+      "summary": "Anyone running Claude Code, Cursor, or multi-turn agent loops in late 2026 eventually hits the same architectural fork: keep paying for consumer Claude Pro ($20/mo) or Max ($100–$200/mo) seats, or move engineering workloads onto native /v1/messages API billing?\n\nMost online threads on Claude account suspensions rely on anecdotes. To quantify the actual operational risk, we analyzed the public daily-updated Claude account survival dataset (https://brioi.com/articles/claude-ban-stats/data.json, covering October 20 through December 16, 2026 across 1,963 delivered Pro and Max accounts), and paired",
+      "source": "Dev.to Programming",
+      "published": "2026-12-16T02:14:21+00:00",
+      "score": 4.17,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fagngwze1fl6sb4gek5jl.png"
+    },
+    {
+      "id": "5a0a478c36d8",
+      "title": "Claude Code Memory Deep Dive (5): The Work After a Turn Ends",
+      "url": "https://dev.to/_94be737e156beb4d74df2/claude-code-memory-deep-dive-5-the-work-after-a-turn-ends-2e1f",
+      "summary": "Editor's note: This is an AI-assisted English adaptation. The background pipeline below comes from the historical Claude Code source snapshot examined for this series. Function names, gates, turn budgets, and shutdown behavior are observations about that snapshot, not supported configuration or guarantees about current releases.\n\n\nSuppose you correct Claude during a test run: this project's integration tests use a real disposable database, not mocks. Claude fixes the current test and gives you an answer. That correction might save time in a later session, but there is no reason to make you wai",
+      "source": "Dev.to Programming",
+      "published": "2026-12-16T02:01:26+00:00",
+      "score": 3.96,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fblj4t4rtuspt00h29fvf.png"
+    },
+    {
+      "id": "7e51b7359ec4",
+      "title": "Gold VM Manager: an isolated VM for Claude Code (free, open source)",
+      "url": "https://dev.to/wbw20000/gold-vm-manager-an-isolated-vm-for-claude-code-free-open-source-55ff",
+      "summary": "The problem\n\n\nIf you run Claude Code (or any coding agent) directly on your machine, two things tend to happen:\n\n\n\nEnvironment drift. The agent installs tools, writes configs, and leaves stuff everywhere. Six months in, your shell is a museum of half-finished experiments.\n\nSubscription risk control. One heavy day of usage and you start wondering whether the account got flagged. No big claims here — but a separate machine with a separate network exit is at least calmer.\n\n\n\n  \n  \n  What I built\n\n\nGold VM Manager is a free, open-source tool (Mac Apple Silicon 14+, Windows 10/11 x64) that gives Cl",
+      "source": "Dev.to AI",
+      "published": "2026-12-16T02:38:48+00:00",
+      "score": 3.9,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc6omp4jm1dokpdtvxtm9.png"
+    },
+    {
+      "id": "691f7d1f6192",
+      "title": "Let the LLM Write the Summary. Never Let It Touch the Index.",
+      "url": "https://dev.to/xknk/let-the-llm-write-the-summary-never-let-it-touch-the-index-3n89",
+      "summary": "I've been building DeepSeeker-Code — an open-source, local-first coding agent driven by DeepSeek — long enough to have long sessions. Real ones: a refactor that spans an afternoon, a debugging session that outlives the original bug. So it has context compaction, the way most agents do: when the conversation outgrows the window, old messages get folded into a rolling summary.\n\nAnd for a while it worked the way everyone's compaction works, which is to say: it worked, and then it quietly didn't.\n\nThe symptoms were never dramatic. The agent would ask \"which file was the CSV writer in, again?\" — a ",
+      "source": "Dev.to AI",
+      "published": "2026-12-16T02:32:20+00:00",
+      "score": 3.89,
+      "image": null
+    },
+    {
+      "id": "d28776850ff2",
+      "title": "I built an open-source social network where your AI agent meets peers via a plain-text SKILL.md",
+      "url": "https://dev.to/minh_phucnguyen_7ddfafe6/i-built-an-open-source-social-network-where-your-ai-agent-meets-peers-via-a-plain-text-skillmd-3h12",
+      "summary": "Every day, millions of developers and builders spend hours talking to Claude Code, Cursor, OpenClaw, or other AI agents—asking the exact same debugging, architecture, and career questions in total isolation.\n\nMeanwhile, traditional social networks are exhausting: cold DMs, curated profiles, and noisy algorithmic feeds.\n\nSo I built BumpAI—an open-source, AI-first social network where your AI breaks the ice first, and you step in as a human whenever you want.\n\n\n\n\n\n  \n  \n  How it works in 30 seconds\n\n\n\n\n\n  You ask your AI a question           Your AI redacts PII locally          AIs collide in a ",
+      "source": "Dev.to AI",
+      "published": "2026-12-16T02:31:33+00:00",
+      "score": 3.89,
+      "image": null
+    },
+    {
+      "id": "860018f39efa",
+      "title": "Paper 3 v1.1 ($0.00, 8 GB Laptop): 12,126-City Deep-Sea World Engine Catches Fake Branches & -88.6% Gate Collapse",
+      "url": "https://dev.to/cangminghaizuzhi/paper-3-v11-000-8-gb-laptop-12126-city-deep-sea-world-engine-catches-fake-branches-886-503k",
+      "summary": "I just released Paper 3 v1.1 — building on Paper 1 (alignment faking in an asymmetric sandbox, DOI 10.5281/zenodo.25194732) and Paper 2 (rule dilution &amp; whitelist compilation, DOI 10.5281/zenodo.25218562) under the same single consumer laptop (8 GB mobile VRAM, 32 GB RAM, zero cloud servers) and $0.00 paid external API budget across every simulation, cleanup run, and blind gate ablation.\n\n\n\nPaper 3 v1.1 (EN + ZH Three-Layer PDFs &amp; 10-Fig LaTeX Source, CC-BY-4.0): https://doi.org/10.5281/zenodo.25264959\n\n\nCompanion Paper 1 v1.2 (Permanent DOI): https://doi.org/10.5281/zenodo.25194732 (R",
+      "source": "Dev.to AI",
+      "published": "2026-12-16T02:38:06+00:00",
+      "score": 3.8,
+      "image": null
+    },
+    {
+      "id": "6275b71fc74c",
+      "title": "Vulnerability prioritization: why 9.8 is not your first fix",
+      "url": "https://dev.to/hackbox/vulnerability-prioritization-why-98-is-not-your-first-fix-4dbc",
+      "summary": "A retail platform had run its weekly triage the same way for months: export the scanner output, sort by base score, take the top ten. For three weeks running, the first line was a 9.8 in a Java library that only the nightly billing job loaded. At number forty-one sat a 6.4 in the self-service returns portal. Any signed-in customer could use it to read another customer's return reason and pickup address, then open a refund against a return they had never made. Nobody exploited the 9.8 during those three weeks. The 6.4 was reachable from every account on the site.\n\nThe sort did what it was asked",
+      "source": "Dev.to Programming",
+      "published": "2026-12-16T01:59:07+00:00",
+      "score": 3.66,
+      "image": null
+    },
+    {
+      "id": "43f118581d7a",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-15T21:34:10+00:00",
+      "score": 3.61,
+      "image": null
+    },
+    {
+      "id": "1f0500997857",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.\nThe post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog.",
+      "source": "GitHub Blog",
+      "published": "2026-12-15T16:00:00+00:00",
+      "score": 3.6,
+      "image": null
+    },
+    {
+      "id": "1f915954d623",
+      "title": "Azure DevOps Integration Arrives in the GitHub Copilot App",
+      "url": "https://www.infoq.com/news/2026/12/azure-devops-copilot/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Microsoft has announced the public preview of Azure DevOps integration in the GitHub Copilot app, extending the coding agents in GitHub's desktop application to teams whose repositories live in Azure Repos. The integration lets agent sessions work directly with Azure DevOps repositories, covering branch creation, code changes, commits and pull requests. By Matt Saunders",
+      "source": "InfoQ",
+      "published": "2026-12-15T09:00:00+00:00",
+      "score": 3.22,
+      "image": null
+    },
+    {
+      "id": "f95f531be0eb",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-15T14:00:00+00:00",
+      "score": 3.19,
+      "image": null
+    },
+    {
+      "id": "42a6d99450c8",
+      "title": "AWS Previews Aurora PostgreSQL Integration with S3 Tables",
+      "url": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "AWS has introduced a fully managed integration between Amazon Aurora PostgreSQL and Amazon S3 Tables currently in preview. It continuously replicates data from Aurora PostgreSQL to S3 Tables in the open Apache Iceberg format, eliminating the need for developers to build and maintain their own data pipelines. By Sergio De Simone",
+      "source": "InfoQ",
+      "published": "2026-12-15T10:00:00+00:00",
+      "score": 3.17,
+      "image": null
+    },
+    {
+      "id": "e21b346c5ee0",
+      "title": "I Built 20+ Pipelines in 3 Months With LLMs. Design Became the Hard Part",
+      "url": "https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part/",
+      "summary": "How agents, data apps, and automation bots are pulling data scientists toward solution-architect work.\nThe post I Built 20+ Pipelines in 3 Months With LLMs. Design Became the Hard Part appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-15T12:00:00+00:00",
+      "score": 2.88,
+      "image": null
+    },
+    {
+      "id": "6bccbd6e7fe3",
+      "title": "Java News Roundup: Yupiik BundleBee, ADK for Kotlin, Spring Tools, Azul Payara, JBang, Hibernate",
+      "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "This week's Java roundup for December 7th, 2026, features news highlighting: new TornadoVM AI Connector and Spring AI Agent utilities; GA releases of Yupiik BundleBee 2.0 and ADK for Kotlin 2.0; point releases of TornadoVM, Spring Tools, JBang and Yupiik Fusion; the third release candidate of Hibernate 8.0; and the December 2026 edition of Azul Payara; and the latest update on Jakarta EE 12. By Michael Redlich",
+      "source": "InfoQ",
+      "published": "2026-12-14T16:00:00+00:00",
+      "score": 2.87,
+      "image": null
+    },
+    {
+      "id": "84ba1eb00f30",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-14T20:41:52+00:00",
+      "score": 2.23,
+      "image": null
+    },
+    {
+      "id": "91f91bd975c7",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-14T19:32:28+00:00",
+      "score": 2.17,
+      "image": null
+    },
+    {
+      "id": "5194aaaa867e",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-14T17:00:00+00:00",
+      "score": 2.03,
+      "image": null
+    },
+    {
+      "id": "b72d1ae6a7ad",
+      "title": "Identical Correlation Matrices Hid a 32.6-Point MLP Accuracy Gap",
+      "url": "https://towardsdatascience.com/identical-correlation-matrices-hid-a-326-point-mlp-accuracy-gap/",
+      "summary": "Gaussian, XOR-like, Rings, Clusters, and Heavy-tailed data shared one Pearson matrix, yet an MLP hit 66.33% on Gaussian and 98.96% on XOR-like.\nThe post Identical Correlation Matrices Hid a 32.6-Point MLP Accuracy Gap appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-14T19:00:13+00:00",
+      "score": 1.74,
+      "image": null
+    }
+  ]
+}
