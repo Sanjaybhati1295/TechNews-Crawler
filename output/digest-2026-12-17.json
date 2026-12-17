@@ -1,0 +1,229 @@
+{
+  "digest": {
+    "headline": "Agentic Ads Are Putting Unreviewed Dependencies in Your Repo",
+    "tldr": "Today's digest covers 21 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "Agentic Ads Are Putting Unreviewed Dependencies in Your Repo (Dev.to Programming). Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection (InfoQ). What do you redact from voice agent traces, and what does it cost you when debugging? (Dev.to AI). A weird strict-JSON bug silently scrambled our LLM citations in Chinese, Japanese, and Korean (Dev.to Programming). The Download: AI’s year in 10 charts and China’s grip on rare earths (MIT Tech Review)."
+      },
+      {
+        "title": "Other Tech",
+        "body": "How to use evals to make GitHub Copilot more effective (GitHub Blog)."
+      }
+    ],
+    "key_takeaway": "Most engineering teams already have a mental model for shadow AI: someone pastes production logs or customer data into a free chat box. That is a data-leakage problem.\n\nThis week, ad-funded coding tools made a second risk explicit: shadow dependency injection.\n\nOn December 15, Y Combinator-backed startup Freebuff announced $15 million in total funding (including a $13.3 million Series A) to run open-weight models like DeepSeek V4 for free, subsidized by advertising. In their launch post, Freebuff reported crossing 1 million total users, 53,000 daily active users, and $591,000 in November reven"
+  },
+  "articles": [
+    {
+      "id": "255e7c529f96",
+      "title": "Agentic Ads Are Putting Unreviewed Dependencies in Your Repo",
+      "url": "https://dev.to/justinpennington/agentic-ads-are-putting-unreviewed-dependencies-in-your-repo-24j3",
+      "summary": "Most engineering teams already have a mental model for shadow AI: someone pastes production logs or customer data into a free chat box. That is a data-leakage problem.\n\nThis week, ad-funded coding tools made a second risk explicit: shadow dependency injection.\n\nOn December 15, Y Combinator-backed startup Freebuff announced $15 million in total funding (including a $13.3 million Series A) to run open-weight models like DeepSeek V4 for free, subsidized by advertising. In their launch post, Freebuff reported crossing 1 million total users, 53,000 daily active users, and $591,000 in November reven",
+      "source": "Dev.to Programming",
+      "published": "2026-12-17T13:23:54+00:00",
+      "score": 4.57,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8mm3cjcbzoxa4y4suevw.png"
+    },
+    {
+      "id": "af3f0ab34633",
+      "title": "Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection",
+      "url": "https://www.infoq.com/news/2026/12/cisco-openai-shirudo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Cisco and OpenAI have launched Shirudo, an open source security platform that provides runtime protections for Linux systems. The project targets the gap between the speed of AI driven attacks and the time it takes to roll out patches in production. By Matt Saunders",
+      "source": "InfoQ",
+      "published": "2026-12-17T09:00:00+00:00",
+      "score": 4.23,
+      "image": "https://res.infoq.com/news/2026/12/cisco-openai-shirudo/en/headerimage/generatedHeaderImage-1797121755845.jpg"
+    },
+    {
+      "id": "58254b5e73c0",
+      "title": "What do you redact from voice agent traces, and what does it cost you when debugging?",
+      "url": "https://dev.to/vivekdaily_1122/what-do-you-redact-from-voice-agent-traces-and-what-does-it-cost-you-when-debugging-16m7",
+      "summary": "Building voice or chat agents? BotGauge is a platform for red teaming, tracing and monitoring AI agents. \n\n\nMost LLM observability advice starts the same way: log every request with its full context, and redact personal data before you store it. This beginner-friendly breakdown of LLM observability makes it the very first step, and it's a sensible default.\n\nWith voice agents in particular, though, that default runs into a real tension, and I'd like to hear how others handle it.\n\n\n  \n  \n  The setup\n\n\nHypothetical example.\n\nPicture a voice agent that books technician visits for an internet provi",
+      "source": "Dev.to AI",
+      "published": "2026-12-17T13:44:59+00:00",
+      "score": 3.89,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft4nhehxxjmg0lhkk2hex.png"
+    },
+    {
+      "id": "bae26f39f243",
+      "title": "A weird strict-JSON bug silently scrambled our LLM citations in Chinese, Japanese, and Korean",
+      "url": "https://dev.to/sin6626/a-weird-strict-json-bug-silently-scrambled-our-llm-citations-in-chinese-japanese-and-korean-20dc",
+      "summary": "If you have ever shipped a structured-output LLM app in English and then bolted on localization afterwards, here is a bug that bit us hard this week and took a real tester to catch.\n\nWe are building RepoCrew (MIT open source on GitHub), a 4-agent pipeline (Scout, Architect, Auditor, Coordinator) on Fetch.ai uAgents + ASI:One that reads a public GitHub repository at a pinned commit SHA and renders an interactive architecture map plus cited audit findings.\n\nEverything looked clean in English. Then a tester opened the pallets/flask blueprint in Chinese and left a note that made my stomach drop: r",
+      "source": "Dev.to Programming",
+      "published": "2026-12-17T13:32:01+00:00",
+      "score": 3.88,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fflx675k8k67i5pu2vs8j.png"
+    },
+    {
+      "id": "70c82f599921",
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-12-17T13:10:00+00:00",
+      "score": 3.86,
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600"
+    },
+    {
+      "id": "b0d1840c0403",
+      "title": "Who's to blame if your digital assistant makes a mistake with your money?",
+      "url": "https://dev.to/hacksgr/whos-to-blame-if-your-digital-assistant-makes-a-mistake-with-your-money-1k8",
+      "summary": "Financial institutions including Citibank, Bank of America, and JPMorgan Chase are updating terms to assign users full liability for actions taken by AI agents within their accounts.\n\nAs institutions clarify that automated transactions will be treated as user-authorized—even in the event of data leaks—the industry faces significant scrutiny from regulators in New York and California.\n\nThe shift highlights a growing legal gap regarding autonomous agent execution and liability frameworks.\n\n\n\n\n\n  \n  \n  The attitude of banks and businesses\n\n\nMajor banks, including Citibank, Bank of America and JPM",
+      "source": "Dev.to AI",
+      "published": "2026-12-17T13:49:29+00:00",
+      "score": 3.7,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fhacks.gr%2Fwp-content%2Fuploads%2F2026%2F12%2Fstks539_ai_agents_shopping_b.webp"
+    },
+    {
+      "id": "5eaf4bc07cfe",
+      "title": "Modeling 12-Month Virtual Card Maintenance and Fee Curves for AI Tooling, Cloud Infra, and Ad Spend",
+      "url": "https://dev.to/imbawallet/modeling-12-month-virtual-card-maintenance-and-fee-curves-for-ai-tooling-cloud-infra-and-ad-spend-oh6",
+      "summary": "Engineers and indie teams paying for LLM APIs, cloud instances, domain renewals, and performance marketing frequently treat payment rails as a flat percentage overhead. In practice, virtual card pricing behaves as a piecewise linear function where fixed minimums, recurring annual maintenance, and upfront net issuance dominate low-to-medium budgets.\n\n\n  \n  \n  Formalizing the 12-Month Cost Function\n\n\nGiven an opening deposit P_deposit, an immediate spendable balance B_0, a monthly maintenance fee M, a per-reload fixed surcharge F, a percentage rate r, and a minimum reload fee F_min, the full 12-",
+      "source": "Dev.to AI",
+      "published": "2026-12-17T13:48:01+00:00",
+      "score": 3.69,
+      "image": null
+    },
+    {
+      "id": "ae85e8ca46ca",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-12-17T09:40:09+00:00",
+      "score": 3.67,
+      "image": null
+    },
+    {
+      "id": "fc85148a7997",
+      "title": "TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains",
+      "url": "https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "TanStack Start, a full-stack framework for React and Solid, reached a stable 1.0 release on 13 October 2026. It requires Vite 8 and includes breaking changes from the RC, such as the removal of useSession. React Server Components remain experimental. Team and third-party benchmarks report throughput gains over earlier builds and React Router. By Daniel Curtis",
+      "source": "InfoQ",
+      "published": "2026-12-17T13:21:00+00:00",
+      "score": 3.67,
+      "image": null
+    },
+    {
+      "id": "8fbe45de2844",
+      "title": "Why Untrained Neural Networks Favor One Class Even on Balanced Data",
+      "url": "https://towardsdatascience.com/why-untrained-neural-networks-favor-one-class-even-on-balanced-data/",
+      "summary": "ReLU, max pooling, and norm placement set how biased a fresh model is, and the edge-of-chaos initializations that train best sit inside biased phases.\nThe post Why Untrained Neural Networks Favor One Class Even on Balanced Data appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-17T12:00:00+00:00",
+      "score": 3.59,
+      "image": null
+    },
+    {
+      "id": "1334e81e3fdc",
+      "title": "I Gave My Customer Support AI a Memory with Hindsight",
+      "url": "https://dev.to/mohammed_burhanuddin_d15d/i-gave-my-customer-support-ai-a-memory-with-hindsight-4104",
+      "summary": "A. Introduction — The Problem with Forgetful AI\n\nA customer support conversation rarely begins and ends with one message. A customer may report an order delay today, explain a preferred way to receive updates, and return later to ask for progress. If the assistant cannot carry useful information between conversations, the customer has to explain the same situation again. That repetition makes support feel disconnected, even when each individual answer sounds polite.\n\nA model can use the messages in its current prompt, but information outside that context needs to be stored and retrieved separa",
+      "source": "Dev.to AI",
+      "published": "2026-12-17T13:48:44+00:00",
+      "score": 3.5,
+      "image": null
+    },
+    {
+      "id": "8616165ed072",
+      "title": "Are We Becoming Developers Who Can Build Anything but Understand Nothing?",
+      "url": "https://dev.to/ravi_6253a580175b8f3f5950/are-we-becoming-developers-who-can-build-anything-but-understand-nothing-20dd",
+      "summary": "We have more tools than ever to build software. But are we getting better at understanding the software we create?\n\nSomething interesting is happening in software development.\n\nA few years ago, building a full-stack application required learning multiple technologies, understanding how they connected, debugging unexpected errors, and spending hours figuring out why something wasn't working.\n\nToday, a developer can describe an application to an AI tool and get a working interface, backend routes, database models, and even authentication logic.\n\nThat's genuinely impressive.\n\nBut it also raises a",
+      "source": "Dev.to AI",
+      "published": "2026-12-17T13:47:12+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "14a15c302f35",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-16T18:00:00+00:00",
+      "score": 3.29,
+      "image": null
+    },
+    {
+      "id": "c819d0ec6775",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-16T19:13:34+00:00",
+      "score": 3.06,
+      "image": null
+    },
+    {
+      "id": "8a822caa460f",
+      "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
+      "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "GitHub introduced the open Agent Host Protocol (AHP), enabling AI agent sessions to continue across editors, mobile apps, and cloud environments. It uses URI-identified channels and reducer-based state to synchronize clients, reconcile interrupted actions, and support TypeScript and Rust implementations. By Leela Kumili",
+      "source": "InfoQ",
+      "published": "2026-12-16T14:56:00+00:00",
+      "score": 2.92,
+      "image": null
+    },
+    {
+      "id": "f3c823453d69",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day.\nThe post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog.",
+      "source": "GitHub Blog",
+      "published": "2026-12-16T17:31:44+00:00",
+      "score": 2.67,
+      "image": null
+    },
+    {
+      "id": "08414c8555c7",
+      "title": "Presentation: Reliable Retrieval for Production AI Systems",
+      "url": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Lan Chu explains how to build production-grade enterprise RAG systems beyond simple prototypes. Drawing from real-world deployments at Rabobank, she discusses replacing naive OCR with agentic multimodal parsing, encoding non-textual temporal signals to prevent outdated retrieval, utilizing bootstrap statistical evals, and establishing continuous observability to survive strict banking governance. By Lan Chu",
+      "source": "InfoQ",
+      "published": "2026-12-16T11:00:00+00:00",
+      "score": 2.61,
+      "image": null
+    },
+    {
+      "id": "e5d3209b7348",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-12-16T13:30:00+00:00",
+      "score": 2.54,
+      "image": null
+    },
+    {
+      "id": "00a11bdf3ae8",
+      "title": "Jaeger Previews AI-Assisted Troubleshooting for OpenTelemetry Traces",
+      "url": "https://www.infoq.com/news/2026/12/jaeger-ai-troubleshooting-otel/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Jaeger, the CNCF-graduated distributed tracing project, has previewed its first integrated AI-assisted troubleshooting and GenAI observability experience. The experimental capabilities, available in Jaeger v2.22, combine an in-product natural-language assistant, native Model Context Protocol (MCP) tools, reusable diagnostic skills and specialised trace views for generative AI workloads. By Matt Saunders",
+      "source": "InfoQ",
+      "published": "2026-12-16T09:00:00+00:00",
+      "score": 2.29,
+      "image": null
+    },
+    {
+      "id": "36d58cca9cfa",
+      "title": "5 Practices to Build an AI-Native Team, From RACE Prompts to Governance",
+      "url": "https://towardsdatascience.com/5-practices-to-build-an-ai-native-team-from-race-prompts-to-governance/",
+      "summary": "For analytics leads whose teams have AI tools but uneven use: office hours, reusable prompts, and one rule, experiment quickly but scale deliberately.\nThe post 5 Practices to Build an AI-Native Team, From RACE Prompts to Governance appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-16T14:00:00+00:00",
+      "score": 2.17,
+      "image": null
+    },
+    {
+      "id": "bdbf3bef2122",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "summary": "The Muse app will be available only on iOS in India at launch.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-16T03:42:00+00:00",
+      "score": 2.0,
+      "image": null
+    }
+  ]
+}
