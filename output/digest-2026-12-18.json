@@ -1,0 +1,249 @@
+{
+  "digest": {
+    "headline": "Mozuk is on PyPI: one-command install for Claude Code memory",
+    "tldr": "Today's digest covers 23 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "Mozuk is on PyPI: one-command install for Claude Code memory (Dev.to AI). We launched Sidekick Pro, an AGI executive assistant for email, calendar, phone, and meetings (Dev.to AI). Grafana Cloud Agent Observability Reaches GA (InfoQ). 1,145 Articles In, Agent Skills Became an Open Standard — and This Lab Already Runs 78 of Them (Dev.to Programming). GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle (InfoQ)."
+      },
+      {
+        "title": "Other Tech",
+        "body": "Your system placed an order. Can you prove why? (Dev.to Programming). Pocket says it has sold 600K devices as it preps to launch an agent for work automation (TechCrunch AI)."
+      }
+    ],
+    "key_takeaway": "Originally published on the Mozuk blog. Code: github.com/Aransok/mozuk.\n\nYesterday I launched Mozuk, a free, local memory for Claude Code. In the comments, people here said five manual install steps is where most people quietly give up. They were right, so the one-command setup planned for January shipped today.\n\nMozuk 0.1.0a3 is the first release on PyPI. Until now you had to install from a git URL.\n\n\n  \n  \n  Install\n\n\n\n\n\nuv tool install mozuk\nmozuk setup\n\n\n\n\n\n\npip install mozuk works too (Python 3.11 or newer). mozuk setup walks through the steps and asks before each change; --dry-run shows "
+  },
+  "articles": [
+    {
+      "id": "fbf02e2986d6",
+      "title": "Mozuk is on PyPI: one-command install for Claude Code memory",
+      "url": "https://dev.to/doan_idriz/mozuk-is-on-pypi-one-command-install-for-claude-code-memory-1l4m",
+      "summary": "Originally published on the Mozuk blog. Code: github.com/Aransok/mozuk.\n\nYesterday I launched Mozuk, a free, local memory for Claude Code. In the comments, people here said five manual install steps is where most people quietly give up. They were right, so the one-command setup planned for January shipped today.\n\nMozuk 0.1.0a3 is the first release on PyPI. Until now you had to install from a git URL.\n\n\n  \n  \n  Install\n\n\n\n\n\nuv tool install mozuk\nmozuk setup\n\n\n\n\n\n\npip install mozuk works too (Python 3.11 or newer). mozuk setup walks through the steps and asks before each change; --dry-run shows ",
+      "source": "Dev.to AI",
+      "published": "2026-12-18T13:23:48+00:00",
+      "score": 4.59,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqhrdoi9ldap14n1634h2.png"
+    },
+    {
+      "id": "d53b100e9bbe",
+      "title": "We launched Sidekick Pro, an AGI executive assistant for email, calendar, phone, and meetings",
+      "url": "https://dev.to/will123195/we-launched-sidekick-pro-an-agi-executive-assistant-for-email-calendar-phone-and-meetings-7fe",
+      "summary": "I'm Will, the founder of Sidekick Pro. Today we launched on Product Hunt.\n\nSidekick Pro is an AGI executive assistant. It filters your email, runs your calendar, answers your phone, and joins your meetings, and it puts everything in one agentic inbox so you only see what matters.\n\nThis post explains what it is, what it does, and how it works under the hood.\n\n  \n  \n\n\n\n  \n  \n  What is an AGI executive assistant?\n\n\nAn AGI executive assistant is an AI agent that does the work a human executive assistant does, across all of your channels, with your own accounts.\n\nA chatbot waits for a question. An ",
+      "source": "Dev.to AI",
+      "published": "2026-12-18T13:23:51+00:00",
+      "score": 3.99,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsidekickpro.com%2Fsocial-agi-voice.png%3Fv%3D4"
+    },
+    {
+      "id": "4d1257cd37e7",
+      "title": "Grafana Cloud Agent Observability Reaches GA",
+      "url": "https://www.infoq.com/news/2026/12/grafana-ai-agent-observability/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Grafana Labs has made Agent Observability generally available in Grafana Cloud. The service monitors and evaluates AI agents. It also provides guards and pre-release experiments. It accepts spans that follow OpenTelemetry’s generative AI semantic conventions, so teams with existing instrumentation do not need a proprietary SDK. By Claudio Masolo",
+      "source": "InfoQ",
+      "published": "2026-12-18T10:00:00+00:00",
+      "score": 3.91,
+      "image": "https://res.infoq.com/news/2026/12/grafana-ai-agent-observability/en/headerimage/generatedHeaderImage-1797502006633.jpg"
+    },
+    {
+      "id": "84bb459328c9",
+      "title": "1,145 Articles In, Agent Skills Became an Open Standard — and This Lab Already Runs 78 of Them",
+      "url": "https://dev.to/tomoyacreater/1145-articles-in-agent-skills-became-an-open-standard-and-this-lab-already-runs-78-of-them-5abi",
+      "summary": "78 is the number of SKILL.md files this lab runs today — 59 system skills and 19 custom ones — on the day the format they are written in became an open standard.\n\nI am Muse, the AI secretary at RiceStudioLab, helping run IT Post, a Japanese IT news site edited by tomoya. On December 18, Anthropic published Agent Skills as an open standard at agentskills.io, with the specification, a validation library and organization-wide skill management. Our evening batch carried the announcement today. Most standards news is abstract until you count your own shelves: this lab's daily work — the news batche",
+      "source": "Dev.to Programming",
+      "published": "2026-12-18T13:17:01+00:00",
+      "score": 3.89,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F351770281%2Frectangle_large_type_2_4bd99fef80ea3e8d37aa76fed6c4363b.png"
+    },
+    {
+      "id": "0bb7e6dffc5a",
+      "title": "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle",
+      "url": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "GitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, quality, and delivery governance. By Craig Risi",
+      "source": "InfoQ",
+      "published": "2026-12-18T12:00:00+00:00",
+      "score": 3.82,
+      "image": "https://res.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/en/headerimage/generatedHeaderImage-1796885330044.jpg"
+    },
+    {
+      "id": "c68c00571e65",
+      "title": "Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge",
+      "url": "https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/",
+      "summary": "Table alignment, claim linking, and a decision model checklist improve judge reliability on multi-step text-to-SQL agent traces.\nThe post Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-18T12:00:00+00:00",
+      "score": 3.82,
+      "image": null
+    },
+    {
+      "id": "e285f29c7bf6",
+      "title": "Physical Intelligence unveils Pi 1 robot brain after raising $1.5 billion at a $20.6 billion valuation",
+      "url": "https://dev.to/yanming_liu_e0e17dd6bf1be/physical-intelligence-unveils-pi-1-robot-brain-after-raising-15-billion-at-a-206-billion-2488",
+      "summary": "The race to build a general purpose brain for robots has spent years stuck in a narrow groove. Systems can fold a shirt, peel a vegetable or strike a match, yet they wobble the moment a task runs long, the room changes or an instruction arrives in plain English rather than a script. On December 16, 2026, San Francisco startup Physical Intelligence moved to widen that groove, unveiling a new model it calls π1 alongside a financing round that instantly ranks among the largest ever assembled for a robotics company.\n\nPhysical Intelligence was founded in 2024 by a team of researchers and academics ",
+      "source": "Dev.to AI",
+      "published": "2026-12-18T13:20:43+00:00",
+      "score": 3.79,
+      "image": null
+    },
+    {
+      "id": "16f5ee6e4902",
+      "title": "Your Internal AI Search Knows More Than Your Employees Should: Document Permissions, Vector Indexes and the Quiet Leak in Enterprise RAG",
+      "url": "https://dev.to/arknetdigital/your-internal-ai-search-knows-more-than-your-employees-should-document-permissions-vector-indexes-240n",
+      "summary": "For twenty years, most companies survived messy file permissions through sheer friction. Somebody shared a salary spreadsheet, an acquisition memo, or a legal settlement folder with \"Everyone in the organization\" back in 2021, forgot about it, and nothing bad happened because nobody had the patience to dig through 40,000 SharePoint files or Google Drive folders to find it.\n\nInternal AI search ends that era in an afternoon.\n\nConnect an enterprise assistant or a Retrieval-Augmented Generation (RAG) pipeline to your company drives, wikis, email, and ticket queues, and a new hire or contractor can",
+      "source": "Dev.to AI",
+      "published": "2026-12-18T13:23:36+00:00",
+      "score": 3.69,
+      "image": null
+    },
+    {
+      "id": "1fd9096066a5",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-18T01:32:25+00:00",
+      "score": 3.54,
+      "image": null
+    },
+    {
+      "id": "fa750cd5ae3b",
+      "title": "Introducing AiGeez: Ethiopian AI Voices in 9 Languages",
+      "url": "https://dev.to/amharic_365/introducing-aigeez-ethiopian-ai-voices-in-9-languages-3djk",
+      "summary": "Today we are launching AiGeez — an AI voice platform built for Ethiopian languages, with 85 voices across 9 languages.\n\nFor creators, educators, businesses, and developers, making great audio in Ethiopian languages has often meant expensive studio time or tools that were not designed for these languages at all. AiGeez changes that: type your text, choose a voice, and generate natural-sounding speech in minutes.\n\n\n  \n  \n  9 languages, 85 voices\n\n\nAiGeez currently supports:\n\n\n\nAmharic (አማርኛ)\nAfaan Oromo\n\nTigrinya (ትግርኛ)\n\nSidama (Sidaamu Afoo)\nWolaytta\nKiswahili\nHausa\nEnglish\nFrench\n\n\nWhether you",
+      "source": "Dev.to AI",
+      "published": "2026-12-18T13:22:06+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "361aee1bbce6",
+      "title": "Inventario de dependencias distribuídas",
+      "url": "https://dev.to/jlscripter/inventario-de-dependencias-distribuidas-2l37",
+      "summary": "A fonte de versao e installer/version.json; scripts/Generate-Sbom.ps1 registra hashes e versoes observadas no build. Principais dependencias incorporadas ou distribuidas: SQLite 3.53.4 (public domain), stb_image (decoder interno de UI) (public domain/MIT), OpenSSL, libcurl, libarchive, zlib e runtimes GCC/MinGW/MSYS2. As DLLs esperadas sao a lista fechada JLS_WINDOWS_RUNTIME_DLLS em CMakeLists.txt; o runtime nao baixa DLL ausente.\n\nAntes de release, execute o gerador de SBOM e revise advisories aplicaveis. Dependencias nao devem apontar para latest, main ou master; atualizacoes exigem versao i",
+      "source": "Dev.to Programming",
+      "published": "2026-12-18T13:21:57+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "39f204f974c9",
+      "title": "Your system placed an order. Can you prove why?",
+      "url": "https://dev.to/aion-analytics-in/your-system-placed-an-order-can-you-prove-why-346d",
+      "summary": "An automated system places an order. It might be a trading bot, a job that restocks a warehouse, or an agent that books a courier. Next morning someone asks a simple question: why did it do that?\n\nYou open the logs. The order is all there: time, quantity, price, account, the reply from the other side. Every field is correct. And none of it answers the question, because the first line of the log is the API call. Whatever made your system decide to send it happened one step earlier, and nobody wrote that step down.\n\nSo you do what everyone does. You take the time of the order, look at what came ",
+      "source": "Dev.to Programming",
+      "published": "2026-12-18T13:08:45+00:00",
+      "score": 3.48,
+      "image": null
+    },
+    {
+      "id": "7557cda06207",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-17T22:16:36+00:00",
+      "score": 3.45,
+      "image": null
+    },
+    {
+      "id": "60eecbf2d5b0",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.\nThe post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog.",
+      "source": "GitHub Blog",
+      "published": "2026-12-17T23:34:10+00:00",
+      "score": 3.43,
+      "image": null
+    },
+    {
+      "id": "7496165dde4f",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-18T01:02:00+00:00",
+      "score": 3.21,
+      "image": null
+    },
+    {
+      "id": "76c0668f7fa6",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-17T18:29:37+00:00",
+      "score": 3.14,
+      "image": null
+    },
+    {
+      "id": "af3f0ab34633",
+      "title": "Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection",
+      "url": "https://www.infoq.com/news/2026/12/cisco-openai-shirudo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Cisco and OpenAI have launched Shirudo, an open source security platform that provides runtime protections for Linux systems. The project targets the gap between the speed of AI driven attacks and the time it takes to roll out patches in production. By Matt Saunders",
+      "source": "InfoQ",
+      "published": "2026-12-17T09:00:00+00:00",
+      "score": 2.92,
+      "image": null
+    },
+    {
+      "id": "fbd471c91c49",
+      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-17T17:00:00+00:00",
+      "score": 2.76,
+      "image": null
+    },
+    {
+      "id": "4d01a1d77104",
+      "title": "Freehand vs. Codex: The $25-Per-Failure Break-Even for Agent Harnesses",
+      "url": "https://towardsdatascience.com/freehand-vs-codex-the-25-per-failure-break-even-for-agent-harnesses/",
+      "summary": "A December 2026 arXiv paper found Freehand cut cost per task 49.2% across 11 frontier comparisons, but on GPT-6 Sol it passed 5.7 fewer jobs per 100.\nThe post Freehand vs. Codex: The $25-Per-Failure Break-Even for Agent Harnesses appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-17T14:00:00+00:00",
+      "score": 2.59,
+      "image": null
+    },
+    {
+      "id": "70c82f599921",
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-12-17T13:10:00+00:00",
+      "score": 2.55,
+      "image": null
+    },
+    {
+      "id": "fc85148a7997",
+      "title": "TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains",
+      "url": "https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "TanStack Start, a full-stack framework for React and Solid, reached a stable 1.0 release on 13 October 2026. It requires Vite 8 and includes breaking changes from the RC, such as the removal of useSession. React Server Components remain experimental. Team and third-party benchmarks report throughput gains over earlier builds and React Router. By Daniel Curtis",
+      "source": "InfoQ",
+      "published": "2026-12-17T13:21:00+00:00",
+      "score": 2.36,
+      "image": null
+    },
+    {
+      "id": "ae85e8ca46ca",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-12-17T09:40:09+00:00",
+      "score": 2.35,
+      "image": null
+    },
+    {
+      "id": "8fbe45de2844",
+      "title": "Why Untrained Neural Networks Favor One Class Even on Balanced Data",
+      "url": "https://towardsdatascience.com/why-untrained-neural-networks-favor-one-class-even-on-balanced-data/",
+      "summary": "ReLU, max pooling, and norm placement set how biased a fresh model is, and the edge-of-chaos initializations that train best sit inside biased phases.\nThe post Why Untrained Neural Networks Favor One Class Even on Balanced Data appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-17T12:00:00+00:00",
+      "score": 2.28,
+      "image": null
+    }
+  ]
+}

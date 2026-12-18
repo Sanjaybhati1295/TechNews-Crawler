@@ -7662,3 +7662,37 @@
 2026-12-17 13:53:28,133  INFO     ────────────────────────────────────────────────────────────
 2026-12-17 13:53:28,133  INFO     Done!  Open: output/index.html
 2026-12-17 13:53:28,133  INFO     Headline: Agentic Ads Are Putting Unreviewed Dependencies in Your Repo
+2026-12-18 13:29:54,523  INFO     ============================================================
+2026-12-18 13:29:54,523  INFO     TECHPULSE Digest — 2026-12-18 13:29 UTC
+2026-12-18 13:29:54,523  INFO     ============================================================
+2026-12-18 13:29:54,523  INFO     Step 1/3 — Crawling feeds…
+2026-12-18 13:29:54,713  INFO       Hacker News                    → 0 significant articles
+2026-12-18 13:29:54,841  INFO       VentureBeat AI                 → 0 significant articles
+2026-12-18 13:29:54,987  INFO       Ars Technica                   → 0 significant articles
+2026-12-18 13:29:55,628  INFO       The Register AI                → 0 significant articles
+2026-12-18 13:29:55,856  INFO       MIT Tech Review                → 2 significant articles
+2026-12-18 13:29:55,994  INFO       Dev.to AI                      → 5 significant articles
+2026-12-18 13:29:56,151  INFO       Dev.to Programming             → 3 significant articles
+2026-12-18 13:29:56,310  INFO       GitHub Blog                    → 1 significant articles
+2026-12-18 13:29:56,960  INFO       Google Research                → 0 significant articles
+2026-12-18 13:29:57,089  INFO       Reddit r/MachineLearning       → 0 significant articles
+2026-12-18 13:29:57,184  INFO       Reddit r/LocalLLaMA            → 0 significant articles
+2026-12-18 13:29:57,475  INFO       InfoQ                          → 4 significant articles
+2026-12-18 13:29:57,613  INFO       Towards Data Science           → 3 significant articles
+2026-12-18 13:29:57,944  INFO       Wired AI                       → 0 significant articles
+2026-12-18 13:29:58,040  INFO       TechCrunch AI                  → 5 significant articles
+2026-12-18 13:29:58,040  INFO     Fetching images for top articles…
+2026-12-18 13:29:58,173  INFO       🖼  Mozuk is on PyPI: one-command install for Claude Code memory
+2026-12-18 13:29:58,279  INFO       🖼  We launched Sidekick Pro, an AGI executive assistant for ema
+2026-12-18 13:29:58,505  INFO       🖼  Grafana Cloud Agent Observability Reaches GA
+2026-12-18 13:29:58,650  INFO       🖼  1,145 Articles In, Agent Skills Became an Open Standard — an
+2026-12-18 13:29:58,884  INFO       🖼  GitLab Demonstrates Governed Agentic Engineering Across the 
+2026-12-18 13:29:58,915  INFO     Total selected: 23 articles from 15 feeds
+2026-12-18 13:29:58,915  INFO     Selected 23 significant articles
+2026-12-18 13:29:58,915  INFO     Step 2/3 — Generating digest…
+2026-12-18 13:29:59,135  WARNING  Groq summarization failed (Client.__init__() got an unexpected keyword argument 'proxies'), using extractive fallback
+2026-12-18 13:29:59,136  WARNING  GROQ_API_KEY not set — using extractive fallback (no LLM)
+2026-12-18 13:29:59,136  INFO     Step 3/3 — Rendering HTML…
+2026-12-18 13:29:59,137  INFO     ────────────────────────────────────────────────────────────
+2026-12-18 13:29:59,137  INFO     Done!  Open: output/index.html
+2026-12-18 13:29:59,137  INFO     Headline: Mozuk is on PyPI: one-command install for Claude Code memory
