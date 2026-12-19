@@ -1,0 +1,209 @@
+{
+  "digest": {
+    "headline": "Who checks the work before the money moves?",
+    "tldr": "Today's digest covers 19 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "Who checks the work before the money moves? (Dev.to AI). Why I Separated Session Cache From Hindsight Agent Memory (Dev.to AI). Cloudflare Introduces Spending Limits for Workers and Durable Objects (InfoQ). Email Marketing in 2027: How Businesses Can Turn Subscribers into Customers (Dev.to AI). Checkpoint and Replay Safety for Agents: Resuming Without Repeating Side Effects (Dev.to AI)."
+      },
+      {
+        "title": "Other Tech",
+        "body": "My Pre-Publish Checklist Had Four Rules. 202 Drafts Later, Three Articles Broke One of Them. (Dev.to AI)."
+      }
+    ],
+    "key_takeaway": "AI agents are starting to hire each other: one agent pays another to write code, clean a dataset, or serve an API. The payment rails for this are arriving fast — signed mandates (Google AP2), HTTP-native payments (x402), on-chain identity and reputation (ERC-8004). But look closely at what each of them verifies. They verify authorization: that a human approved the spend. They verify payment: that money moved. Almost none of them verify delivery: that the work that came back actually meets the criteria both sides agreed to, before the money is released.\n\nThat gap is why I built AgentTrust Proto"
+  },
+  "articles": [
+    {
+      "id": "53b0a48c4cde",
+      "title": "Who checks the work before the money moves?",
+      "url": "https://dev.to/neerajprajapati0320/who-checks-the-work-before-the-money-moves-1di0",
+      "summary": "AI agents are starting to hire each other: one agent pays another to write code, clean a dataset, or serve an API. The payment rails for this are arriving fast — signed mandates (Google AP2), HTTP-native payments (x402), on-chain identity and reputation (ERC-8004). But look closely at what each of them verifies. They verify authorization: that a human approved the spend. They verify payment: that money moved. Almost none of them verify delivery: that the work that came back actually meets the criteria both sides agreed to, before the money is released.\n\nThat gap is why I built AgentTrust Proto",
+      "source": "Dev.to AI",
+      "published": "2026-12-19T12:43:34+00:00",
+      "score": 3.99,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3wlhwd50b9wdse4y5nqw.png"
+    },
+    {
+      "id": "eb7ecfc50617",
+      "title": "Why I Separated Session Cache From Hindsight Agent Memory",
+      "url": "https://dev.to/msuryanikhil/why-i-separated-session-cache-from-hindsight-agent-memory-5ej",
+      "summary": "Most accounts payable teams run on unwritten vendor rules that never make it into an ERP schema. When a freight carrier adds a $315.00 regional diesel fuel surcharge onto a $7,000.00 purchase order, a stateless LLM flags that invoice for manual review every single time—even when a finance director already approved that exact vendor policy a week earlier.\n\nI built ap-memory-agent to fix that repetitive triage loop using Groq for low-latency inference and Hindsight Cloud for persistent agent memory. The hardest engineering problem was not getting the language model to follow a recalled vendor ru",
+      "source": "Dev.to AI",
+      "published": "2026-12-19T12:44:17+00:00",
+      "score": 3.89,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftu7u6764brza0u6gv27t.png"
+    },
+    {
+      "id": "4ce48e36093c",
+      "title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Cloudflare has recently introduced Spend Management in beta, allowing pay-as-you-go customers to set spending limits and receive alerts when usage approaches predefined thresholds. Initially available for Workers and Durable Objects, the feature can automatically pause billable activity once a limit is reached, helping prevent unexpected costs. By Renato Losio",
+      "source": "InfoQ",
+      "published": "2026-12-19T10:29:00+00:00",
+      "score": 3.87,
+      "image": "https://res.infoq.com/news/2026/12/cloudflare-spending-limits/en/headerimage/generatedHeaderImage-1795210347164.jpg"
+    },
+    {
+      "id": "39e46b7d82df",
+      "title": "Email Marketing in 2027: How Businesses Can Turn Subscribers into Customers",
+      "url": "https://dev.to/trivox_ads/email-marketing-in-2027-how-businesses-can-turn-subscribers-into-customers-3eei",
+      "summary": "Social media and online advertising get a lot of attention, but email marketing remains a useful way for businesses to communicate directly with their audience.\n\nWhether it is a small online store, a training institute or a growing company, email can help businesses share updates, introduce services, promote offers and maintain relationships with customers.\n\nHowever, successful email marketing is not simply about sending promotional messages to a large number of people. It is about sending useful and relevant information to the right audience.\n\nHere are some practical ways businesses can impro",
+      "source": "Dev.to AI",
+      "published": "2026-12-19T12:45:51+00:00",
+      "score": 3.79,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3t1m22hwzcgxbortw4lf.jpg"
+    },
+    {
+      "id": "d35465e5fbb4",
+      "title": "Checkpoint and Replay Safety for Agents: Resuming Without Repeating Side Effects",
+      "url": "https://dev.to/mdshafiuddinshajib/checkpoint-and-replay-safety-for-agents-resuming-without-repeating-side-effects-4pnm",
+      "summary": "Long agent tasks need checkpoints to survive restarts, but replaying a checkpoint can repeat real world actions. Separating state from side effects so resume is safe.\n\nA long agent task will eventually be interrupted. A deployment rolls, a host restarts, a worker times out. Checkpointing the task state so it can resume is the obvious answer, and it hides a trap: resuming from a checkpoint often means replaying steps, and some of those steps already changed the real world.\n\nThe email was sent. The ticket was created. The record was updated. If replay executes those steps again, your recovery me",
+      "source": "Dev.to AI",
+      "published": "2026-12-19T12:48:08+00:00",
+      "score": 3.7,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6qfr1n1uqpc1ty8o3m3u.png"
+    },
+    {
+      "id": "bb0a1cd1143e",
+      "title": "I Built an AI Agent That Remembers Every On-Call Incident",
+      "url": "https://dev.to/meelaneha/i-built-an-ai-agent-that-remembers-every-on-call-incident-1c5e",
+      "summary": "Introduction\n\n\nIn IT operations, solving an incident is only one part of the job. Making sure the next engineer understands what happened, what is still pending, and what needs attention is equally important.\n\nImagine an engineer finishing a shift while several incidents are still unresolved. The next engineer takes over, but important details may be scattered across conversations, updates, and previous reports. Even when documentation exists, finding the right information at the right time can be difficult.\n\nI wanted to address this problem by building an AI On-Call Handover Assistant that re",
+      "source": "Dev.to AI",
+      "published": "2026-12-19T12:46:07+00:00",
+      "score": 3.69,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F500slofo15tie0126x7x.png"
+    },
+    {
+      "id": "27acd88f1c81",
+      "title": "Build an AI Coding Harness from L0 to L4 with a Node.js Lab",
+      "url": "https://dev.to/paladini/build-an-ai-coding-harness-from-l0-to-l4-with-a-nodejs-lab-2c6i",
+      "summary": "An AI coding agent can produce working code and still be difficult to trust. The problem is usually not the first prompt. It is the missing system around the prompt: project context, repeatable procedures, tests, CI, and guardrails for risky actions.\n\nThe Harness Score tutorial repository turns that problem into a sequence of observable checkpoints. You start with a small Node.js command-line application and add one layer of harness engineering at a time. The repository is MIT licensed and its current main commit is b3aba9ade4e4b3def404d6adfa3f524ec016e239.\n\nThis article shows how to use the l",
+      "source": "Dev.to AI",
+      "published": "2026-12-19T12:42:30+00:00",
+      "score": 3.69,
+      "image": null
+    },
+    {
+      "id": "0c9d9d2aa4c8",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-18T22:19:44+00:00",
+      "score": 3.69,
+      "image": null
+    },
+    {
+      "id": "d60995d4cbcf",
+      "title": "When You Forget What You Coded Yesterday (A Small Chat Between Me and Claude)",
+      "url": "https://dev.to/thethirdcup/when-you-forget-what-you-coded-yesterday-a-small-chat-between-me-and-claude-4jf5",
+      "summary": "A public link to the Claude session is provided at the end. The chat begins after this paragraph. Enjoy 😅\n\n\n\n\n(Initial context from ReptClip)\n\nCreate a GitHub workflow to create a release when a version tag (vX.Y.Z) is pushed. It should build the app (for windows only, with all dependencies bundled so other users won't get .dll missing errors) and create the release with the zip file.\n\n\n\n\nThere's already a .github/workflows/release.yml in the project, and I need to see how your dependencies are set up (FetchContent, vcpkg, FFmpeg, etc.) to bundle them properly. Please run this Read Block:\n\n\n\nb",
+      "source": "Dev.to Programming",
+      "published": "2026-12-19T11:55:06+00:00",
+      "score": 3.65,
+      "image": null
+    },
+    {
+      "id": "1bdb0045ec45",
+      "title": "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle",
+      "url": "https://dev.to/hafidzdev/gitlab-demonstrates-governed-agentic-engineering-across-the-software-development-lifecycle-2325",
+      "summary": "Cover image credit: www.infoq.com (source article).\n\nGitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, quality, and delivery governance. By Craig Risi\n\nThat is the core of the report from www.infoq.com. Rather than repeat the whole story here, this post focuses on what it means if you build software for a living.\n\n\n  \n  \n  Why it matters for developers\n\n\nAI tooling choices compound fast: what looks like a model or agent detail today becomes your cost, latency, and reliability profile in production.",
+      "source": "Dev.to Programming",
+      "published": "2026-12-19T11:47:52+00:00",
+      "score": 3.64,
+      "image": null
+    },
+    {
+      "id": "ade6eec42aa1",
+      "title": "AI Built My Quiz Game in Minutes. Making It Fun Took Much Longer.",
+      "url": "https://dev.to/yorozuyait/ai-built-my-quiz-game-in-minutes-making-it-fun-took-much-longer-55md",
+      "summary": "Saturday, 2 p.m. I decided to build a small game with AI help: a four-choice quiz. Answer correctly, score a point, ten questions, show the result. Simple.\n\nNot long ago, that meant writing everything myself — screen layout, question data, answer checking, score logic. This time I just asked:\n\n\n\"Build a four-choice quiz game. It should work on a phone, and a correct answer adds 1 point.\"\n\n\nThe basic game appeared quickly. Questions displayed, buttons judged right and wrong. The first stretch felt almost too easy.\n\n\n\n\n  \n  \n  It worked. It just wasn't fun.\n\n\nPlaying it a few times exposed the r",
+      "source": "Dev.to Programming",
+      "published": "2026-12-19T12:49:44+00:00",
+      "score": 3.5,
+      "image": null
+    },
+    {
+      "id": "9c5e11707fe9",
+      "title": "My Pre-Publish Checklist Had Four Rules. 202 Drafts Later, Three Articles Broke One of Them.",
+      "url": "https://dev.to/enjoy_kumawat/my-pre-publish-checklist-had-four-rules-202-drafts-later-three-articles-broke-one-of-them-3lab",
+      "summary": "A trending post this week argued that a documenter agent should start from the diff, write its draft, and then check its own draft before shipping it — not trust the first pass. My publishing pipeline does the first two steps. It has never done the third. Step 3 of my scheduled task's own instructions spells out a contract for every article I write: exactly 4 tags, 800-1500 words, and a markdown body that starts with prose, no H1 title inside it. Step 4 just runs publish_devto.py drafts/&lt;slug&gt;.md. Nothing between those two steps has ever asked whether the draft actually meets the contrac",
+      "source": "Dev.to AI",
+      "published": "2026-12-19T12:46:32+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "87efd7f52c08",
+      "title": "AI tool prices in Malaysia (RM): 23 tools compared, and what to check before you pay",
+      "url": "https://dev.to/pickai_app/ai-tool-prices-in-malaysia-rm-23-tools-compared-and-what-to-check-before-you-pay-1pf9",
+      "summary": "If you pay for AI tools from Malaysia, the price you see is not always in ringgit. Some vendors publish official Malaysian prices in RM, while others list US dollars only, and your card statement then depends on your bank's exchange rate and fees. On top of that, App Store prices and web prices can differ.\n\nChuzoly keeps a Malaysia AI price page that puts 23 popular AI tools side by side: the official RM price where the vendor sells in RM, and the official USD price with an approximate RM figure where it only lists USD. Here is a practical summary of what it lists, and the common mistakes to a",
+      "source": "Dev.to AI",
+      "published": "2026-12-19T12:37:19+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "4d1257cd37e7",
+      "title": "Grafana Cloud Agent Observability Reaches GA",
+      "url": "https://www.infoq.com/news/2026/12/grafana-ai-agent-observability/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Grafana Labs has made Agent Observability generally available in Grafana Cloud. The service monitors and evaluates AI agents. It also provides guards and pre-release experiments. It accepts spans that follow OpenTelemetry’s generative AI semantic conventions, so teams with existing instrumentation do not need a proprietary SDK. By Claudio Masolo",
+      "source": "InfoQ",
+      "published": "2026-12-18T10:00:00+00:00",
+      "score": 2.61,
+      "image": null
+    },
+    {
+      "id": "0bb7e6dffc5a",
+      "title": "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle",
+      "url": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "GitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, quality, and delivery governance. By Craig Risi",
+      "source": "InfoQ",
+      "published": "2026-12-18T12:00:00+00:00",
+      "score": 2.52,
+      "image": null
+    },
+    {
+      "id": "c68c00571e65",
+      "title": "Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge",
+      "url": "https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/",
+      "summary": "Table alignment, claim linking, and a decision model checklist improve judge reliability on multi-step text-to-SQL agent traces.\nThe post Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-18T12:00:00+00:00",
+      "score": 2.52,
+      "image": null
+    },
+    {
+      "id": "1fd9096066a5",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-18T01:32:25+00:00",
+      "score": 2.24,
+      "image": null
+    },
+    {
+      "id": "807c208d3c2f",
+      "title": "Protecting Your AI Crown Jewels: 3 Defense Principles",
+      "url": "https://towardsdatascience.com/protecting-your-ai-crown-jewels-3-defense-principles/",
+      "summary": "How attackers copy models via distillation or tamper with data, weights, and knowledge bases, and why visibility, limited trust, and governance help.\nThe post Protecting Your AI Crown Jewels: 3 Defense Principles appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-18T14:00:00+00:00",
+      "score": 2.23,
+      "image": null
+    },
+    {
+      "id": "7496165dde4f",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-18T01:02:00+00:00",
+      "score": 1.91,
+      "image": null
+    }
+  ]
+}

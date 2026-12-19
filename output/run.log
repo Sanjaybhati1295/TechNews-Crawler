@@ -7696,3 +7696,38 @@
 2026-12-18 13:29:59,137  INFO     ────────────────────────────────────────────────────────────
 2026-12-18 13:29:59,137  INFO     Done!  Open: output/index.html
 2026-12-18 13:29:59,137  INFO     Headline: Mozuk is on PyPI: one-command install for Claude Code memory
+2026-12-19 12:52:03,801  INFO     ============================================================
+2026-12-19 12:52:03,801  INFO     TECHPULSE Digest — 2026-12-19 12:52 UTC
+2026-12-19 12:52:03,801  INFO     ============================================================
+2026-12-19 12:52:03,801  INFO     Step 1/3 — Crawling feeds…
+2026-12-19 12:52:04,041  INFO       Hacker News                    → 0 significant articles
+2026-12-19 12:52:04,184  INFO       VentureBeat AI                 → 0 significant articles
+2026-12-19 12:52:04,362  INFO       Ars Technica                   → 0 significant articles
+2026-12-19 12:52:04,974  INFO       The Register AI                → 0 significant articles
+2026-12-19 12:52:05,112  INFO       MIT Tech Review                → 0 significant articles
+2026-12-19 12:52:05,269  INFO       Dev.to AI                      → 8 significant articles
+2026-12-19 12:52:05,407  INFO       Dev.to Programming             → 3 significant articles
+2026-12-19 12:52:05,783  INFO       GitHub Blog                    → 0 significant articles
+2026-12-19 12:52:06,490  INFO       Google Research                → 0 significant articles
+2026-12-19 12:52:06,635  INFO       Reddit r/MachineLearning       → 0 significant articles
+2026-12-19 12:52:06,739  INFO       Reddit r/LocalLLaMA            → 0 significant articles
+2026-12-19 12:52:07,153  INFO       InfoQ                          → 3 significant articles
+2026-12-19 12:52:07,327  INFO       Towards Data Science           → 2 significant articles
+2026-12-19 12:52:07,520  INFO       Wired AI                       → 0 significant articles
+2026-12-19 12:52:07,631  INFO       TechCrunch AI                  → 3 significant articles
+2026-12-19 12:52:07,631  INFO     Fetching images for top articles…
+2026-12-19 12:52:07,737  INFO       🖼  Who checks the work before the money moves?
+2026-12-19 12:52:07,842  INFO       🖼  Why I Separated Session Cache From Hindsight Agent Memory
+2026-12-19 12:52:08,227  INFO       🖼  Cloudflare Introduces Spending Limits for Workers and Durabl
+2026-12-19 12:52:08,317  INFO       🖼  Email Marketing in 2027: How Businesses Can Turn Subscribers
+2026-12-19 12:52:08,427  INFO       🖼  Checkpoint and Replay Safety for Agents: Resuming Without Re
+2026-12-19 12:52:08,518  INFO       🖼  I Built an AI Agent That Remembers Every On-Call Incident
+2026-12-19 12:52:08,518  INFO     Total selected: 19 articles from 15 feeds
+2026-12-19 12:52:08,518  INFO     Selected 19 significant articles
+2026-12-19 12:52:08,518  INFO     Step 2/3 — Generating digest…
+2026-12-19 12:52:08,783  WARNING  Groq summarization failed (Client.__init__() got an unexpected keyword argument 'proxies'), using extractive fallback
+2026-12-19 12:52:08,783  WARNING  GROQ_API_KEY not set — using extractive fallback (no LLM)
+2026-12-19 12:52:08,783  INFO     Step 3/3 — Rendering HTML…
+2026-12-19 12:52:08,784  INFO     ────────────────────────────────────────────────────────────
+2026-12-19 12:52:08,784  INFO     Done!  Open: output/index.html
+2026-12-19 12:52:08,784  INFO     Headline: Who checks the work before the money moves?
