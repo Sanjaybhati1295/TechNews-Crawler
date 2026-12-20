@@ -1,0 +1,85 @@
+{
+  "digest": {
+    "headline": "Stop Polling: Make Your Coding Agent React to MCP Events",
+    "tldr": "Today's digest covers 7 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "Stop Polling: Make Your Coding Agent React to MCP Events (Dev.to AI). Audit Untrusted Repos Before Your Coding Agent Opens Them (Without Breaking Persian ZWNJ or Emoji) (Dev.to AI). SLO Alignment: The First Layer of Approaching.AI Token as a Service (Dev.to AI). We Wanted the LLM So Much That We Forgot the Basics. (Dev.to AI). Headline LLM Token Prices Are Obsolete: Why Cached-Read Rates & Two-Tier Routing Rule Late 2026 (Dev.to AI)."
+      }
+    ],
+    "key_takeaway": "Stop Polling: Make Your Coding Agent React to MCP Events\n\n\nYour coding agent spends a lot of time waiting. Not for you, for your build, your test suite, your deploy. And while it waits, you are either polling manually or letting the agent spin useless checks.\n\nThere is a better way: MCP events. Instead of asking \"is it done yet?\" every N seconds, your agent subscribes to a completion event and acts the moment it fires.\n\nThis is not theory. Claude Code 2.1.349 (released Dec 16-17, 2026) added opt-in MCP event subscriptions. The December 2026 release window also brought GitHub Copilot MCP Apps, "
+  },
+  "articles": [
+    {
+      "id": "d2f4f15c42e5",
+      "title": "Stop Polling: Make Your Coding Agent React to MCP Events",
+      "url": "https://dev.to/dekita/stop-polling-make-your-coding-agent-react-to-mcp-events-2col",
+      "summary": "Stop Polling: Make Your Coding Agent React to MCP Events\n\n\nYour coding agent spends a lot of time waiting. Not for you, for your build, your test suite, your deploy. And while it waits, you are either polling manually or letting the agent spin useless checks.\n\nThere is a better way: MCP events. Instead of asking \"is it done yet?\" every N seconds, your agent subscribes to a completion event and acts the moment it fires.\n\nThis is not theory. Claude Code 2.1.349 (released Dec 16-17, 2026) added opt-in MCP event subscriptions. The December 2026 release window also brought GitHub Copilot MCP Apps, ",
+      "source": "Dev.to AI",
+      "published": "2026-12-20T12:49:53+00:00",
+      "score": 4.39,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpnbvjcb6x1wn69uj9dyy.png"
+    },
+    {
+      "id": "04e90161344b",
+      "title": "Audit Untrusted Repos Before Your Coding Agent Opens Them (Without Breaking Persian ZWNJ or Emoji)",
+      "url": "https://dev.to/sinaestavi/audit-untrusted-repos-before-your-coding-agent-opens-them-without-breaking-persian-zwnj-or-emoji-156g",
+      "summary": "Opening an untrusted repository in an AI coding agent is no longer passive reading.\n\nWhen you open a cloned repo, downloaded zip, or handed-over worktree in Claude Code, Codex CLI, Gemini CLI, Cursor, or VS Code, workspace files can execute commands, override endpoints, or smuggle hidden prompt instructions before you type your first message.\n\nI built cloneveil (v0.1.0, MIT, zero runtime dependencies, Node &gt;=22.13.0, 100% offline) as a read-only pre-flight quarantine you run from a trusted directory before opening an untrusted codebase.\n\n\nTry the offline Unicode diff inspector right in your",
+      "source": "Dev.to AI",
+      "published": "2026-12-20T12:52:25+00:00",
+      "score": 4.1,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo2g3v9s7dxrpcdelmgp1.png"
+    },
+    {
+      "id": "69a424e00780",
+      "title": "SLO Alignment: The First Layer of Approaching.AI Token as a Service",
+      "url": "https://dev.to/top_aba9a6b530cc6812b9/slo-alignment-the-first-layer-of-approachingai-token-as-a-service-4jlg",
+      "summary": "Why aligning compute resources to business service levels is the starting point for High-Quality AI Token delivery, not an afterthought.\n\nCompany Watch This article is based on materials provided by Approaching.AI. Company-reported figures, product claims and translated quotations have not been independently verified by Inference Watch.\n\nFOR IMMEDIATE RELEASE\n\nBEIJING, November 30, 2026 — Most infrastructure is measured in the wrong units. A business cares about response time, uptime and cost per result; a cluster reports GPU utilization and memory occupancy. Token Services, the first layer of",
+      "source": "Dev.to AI",
+      "published": "2026-12-20T12:56:46+00:00",
+      "score": 4.0,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe5h7xlwo9o8m4f95xxp4.png"
+    },
+    {
+      "id": "de4a04ec206b",
+      "title": "We Wanted the LLM So Much That We Forgot the Basics.",
+      "url": "https://dev.to/andresclua/we-wanted-the-llm-so-much-that-we-forgot-the-basics-5ga5",
+      "summary": "Open almost any product launched this year and you will find the same three things: a text input at the bottom, a small icon with stars, and a line that says \"Ask me anything\".\n\nI use AI every day, to write code and to plan projects, so this is not a post against AI. It is a post about a question that I can not answer quickly anymore, which is when a product surprised me for the last time.\n\n\n  \n  \n  Three answers before the question\n\n\nIf you look at any product roadmap this year, you will probably find the same three ideas: add an LLM, add a chat, and ship an MCP server. None of them is a bad ",
+      "source": "Dev.to AI",
+      "published": "2026-12-20T12:53:07+00:00",
+      "score": 4.0,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcgcdmzhdn681gd64knbk.png"
+    },
+    {
+      "id": "4bb5a810a6a8",
+      "title": "Headline LLM Token Prices Are Obsolete: Why Cached-Read Rates & Two-Tier Routing Rule Late 2026",
+      "url": "https://dev.to/ooyu_a97cfac41c3/headline-llm-token-prices-are-obsolete-why-cached-read-rates-two-tier-routing-rule-late-2026-7l2",
+      "summary": "If you are still picking a coding-agent model by staring at the big bold \"$X per 1M input tokens\" number on a pricing page, you are optimizing the wrong variable.\n\nIn late 2026, an autonomous coding agent doesn't send 800-token prompts. It re-sends:\n\n\nYour static system prompt &amp; tool schemas (4K–8K tokens)\nActive repo files &amp; git diffs (8K–20K tokens)\nThe rolling conversation history (5K–30K tokens)\n\n\nOn a 30-turn refactor, 85% to 92% of your input tokens are identical prefix bytes from the previous turn.\n\n\n  \n  \n  Cached-read pricing is the real bill\n\n\nLet's run the exact math for 45 ",
+      "source": "Dev.to AI",
+      "published": "2026-12-20T12:49:19+00:00",
+      "score": 3.69,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2mb3dfvuntrqn9yn0lry.png"
+    },
+    {
+      "id": "4ce48e36093c",
+      "title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Cloudflare has recently introduced Spend Management in beta, allowing pay-as-you-go customers to set spending limits and receive alerts when usage approaches predefined thresholds. Initially available for Workers and Durable Objects, the feature can automatically pause billable activity once a limit is reached, helping prevent unexpected costs. By Renato Losio",
+      "source": "InfoQ",
+      "published": "2026-12-19T10:29:00+00:00",
+      "score": 2.53,
+      "image": "https://res.infoq.com/news/2026/12/cloudflare-spending-limits/en/headerimage/generatedHeaderImage-1795210347164.jpg"
+    },
+    {
+      "id": "434d1d5a1d6b",
+      "title": "10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54%",
+      "url": "https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/",
+      "summary": "On a simulated birthday-recall test, standard 0/1 grading scored both near 90%, while a -1 penalty for wrong answers ranked the abstaining model first.\nThe post 10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54% appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-19T13:00:00+00:00",
+      "score": 2.17,
+      "image": null
+    }
+  ]
+}

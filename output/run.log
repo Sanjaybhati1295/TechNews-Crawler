@@ -7731,3 +7731,38 @@
 2026-12-19 12:52:08,784  INFO     ────────────────────────────────────────────────────────────
 2026-12-19 12:52:08,784  INFO     Done!  Open: output/index.html
 2026-12-19 12:52:08,784  INFO     Headline: Who checks the work before the money moves?
+2026-12-20 12:57:26,895  INFO     ============================================================
+2026-12-20 12:57:26,895  INFO     TECHPULSE Digest — 2026-12-20 12:57 UTC
+2026-12-20 12:57:26,896  INFO     ============================================================
+2026-12-20 12:57:26,896  INFO     Step 1/3 — Crawling feeds…
+2026-12-20 12:57:26,957  INFO       Hacker News                    → 0 significant articles
+2026-12-20 12:57:27,084  INFO       VentureBeat AI                 → 0 significant articles
+2026-12-20 12:57:27,181  INFO       Ars Technica                   → 0 significant articles
+2026-12-20 12:57:28,235  INFO       The Register AI                → 0 significant articles
+2026-12-20 12:57:28,368  INFO       MIT Tech Review                → 0 significant articles
+2026-12-20 12:57:28,593  INFO       Dev.to AI                      → 5 significant articles
+2026-12-20 12:57:28,801  INFO       Dev.to Programming             → 0 significant articles
+2026-12-20 12:57:29,028  INFO       GitHub Blog                    → 0 significant articles
+2026-12-20 12:57:30,032  INFO       Google Research                → 0 significant articles
+2026-12-20 12:57:30,162  INFO       Reddit r/MachineLearning       → 0 significant articles
+2026-12-20 12:57:30,276  INFO       Reddit r/LocalLLaMA            → 0 significant articles
+2026-12-20 12:57:30,543  INFO       InfoQ                          → 1 significant articles
+2026-12-20 12:57:30,701  INFO       Towards Data Science           → 1 significant articles
+2026-12-20 12:57:30,881  INFO       Wired AI                       → 0 significant articles
+2026-12-20 12:57:30,979  INFO       TechCrunch AI                  → 0 significant articles
+2026-12-20 12:57:30,979  INFO     Fetching images for top articles…
+2026-12-20 12:57:31,123  INFO       🖼  Stop Polling: Make Your Coding Agent React to MCP Events
+2026-12-20 12:57:31,249  INFO       🖼  Audit Untrusted Repos Before Your Coding Agent Opens Them (W
+2026-12-20 12:57:31,400  INFO       🖼  SLO Alignment: The First Layer of Approaching.AI Token as a 
+2026-12-20 12:57:31,517  INFO       🖼  We Wanted the LLM So Much That We Forgot the Basics.
+2026-12-20 12:57:31,653  INFO       🖼  Headline LLM Token Prices Are Obsolete: Why Cached-Read Rate
+2026-12-20 12:57:31,952  INFO       🖼  Cloudflare Introduces Spending Limits for Workers and Durabl
+2026-12-20 12:57:31,952  INFO     Total selected: 7 articles from 15 feeds
+2026-12-20 12:57:31,952  INFO     Selected 7 significant articles
+2026-12-20 12:57:31,952  INFO     Step 2/3 — Generating digest…
+2026-12-20 12:57:32,188  WARNING  Groq summarization failed (Client.__init__() got an unexpected keyword argument 'proxies'), using extractive fallback
+2026-12-20 12:57:32,189  WARNING  GROQ_API_KEY not set — using extractive fallback (no LLM)
+2026-12-20 12:57:32,189  INFO     Step 3/3 — Rendering HTML…
+2026-12-20 12:57:32,189  INFO     ────────────────────────────────────────────────────────────
+2026-12-20 12:57:32,189  INFO     Done!  Open: output/index.html
+2026-12-20 12:57:32,190  INFO     Headline: Stop Polling: Make Your Coding Agent React to MCP Events
