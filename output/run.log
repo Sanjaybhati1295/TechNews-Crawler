@@ -7766,3 +7766,38 @@
 2026-12-20 12:57:32,189  INFO     ────────────────────────────────────────────────────────────
 2026-12-20 12:57:32,189  INFO     Done!  Open: output/index.html
 2026-12-20 12:57:32,190  INFO     Headline: Stop Polling: Make Your Coding Agent React to MCP Events
+2026-12-21 16:27:22,282  INFO     ============================================================
+2026-12-21 16:27:22,282  INFO     TECHPULSE Digest — 2026-12-21 16:27 UTC
+2026-12-21 16:27:22,282  INFO     ============================================================
+2026-12-21 16:27:22,282  INFO     Step 1/3 — Crawling feeds…
+2026-12-21 16:27:22,488  INFO       Hacker News                    → 1 significant articles
+2026-12-21 16:27:22,699  INFO       VentureBeat AI                 → 0 significant articles
+2026-12-21 16:27:22,880  INFO       Ars Technica                   → 0 significant articles
+2026-12-21 16:27:23,668  INFO       The Register AI                → 0 significant articles
+2026-12-21 16:27:23,810  INFO       MIT Tech Review                → 0 significant articles
+2026-12-21 16:27:23,964  INFO       Dev.to AI                      → 3 significant articles
+2026-12-21 16:27:24,100  INFO       Dev.to Programming             → 2 significant articles
+2026-12-21 16:27:24,310  INFO       GitHub Blog                    → 1 significant articles
+2026-12-21 16:27:25,050  INFO       Google Research                → 0 significant articles
+2026-12-21 16:27:25,181  INFO       Reddit r/MachineLearning       → 0 significant articles
+2026-12-21 16:27:25,286  INFO       Reddit r/LocalLLaMA            → 0 significant articles
+2026-12-21 16:27:25,659  INFO       InfoQ                          → 1 significant articles
+2026-12-21 16:27:25,843  INFO       Towards Data Science           → 3 significant articles
+2026-12-21 16:27:26,092  INFO       Wired AI                       → 0 significant articles
+2026-12-21 16:27:26,179  INFO       TechCrunch AI                  → 0 significant articles
+2026-12-21 16:27:26,179  INFO     Fetching images for top articles…
+2026-12-21 16:27:26,282  INFO       🖼  OpenAI Announces Voyager Program for Company and Researcher 
+2026-12-21 16:27:26,633  INFO       🖼  Storybook Releases Version 11 with Agent Skills, CSF 4 Facto
+2026-12-21 16:27:26,699  INFO       🖼  No-Claude License Hits 9.5K Stars, OpenAI Cuts Energy 27% & 
+2026-12-21 16:27:26,894  INFO       🖼  OpenAI Voyager announced
+2026-12-21 16:27:27,021  INFO       🖼  Token Prices Fell 90%—So Why Did Our AI Coding Bill Triple? 
+2026-12-21 16:27:27,138  INFO       🖼  I Built My Portfolio Around an Ouroboros — Here's What Went 
+2026-12-21 16:27:27,138  INFO     Total selected: 11 articles from 15 feeds
+2026-12-21 16:27:27,138  INFO     Selected 11 significant articles
+2026-12-21 16:27:27,139  INFO     Step 2/3 — Generating digest…
+2026-12-21 16:27:27,329  WARNING  Groq summarization failed (Client.__init__() got an unexpected keyword argument 'proxies'), using extractive fallback
+2026-12-21 16:27:27,329  WARNING  GROQ_API_KEY not set — using extractive fallback (no LLM)
+2026-12-21 16:27:27,329  INFO     Step 3/3 — Rendering HTML…
+2026-12-21 16:27:27,330  INFO     ────────────────────────────────────────────────────────────
+2026-12-21 16:27:27,330  INFO     Done!  Open: output/index.html
+2026-12-21 16:27:27,330  INFO     Headline: OpenAI Announces Voyager Program for Company and Researcher Access to Future AI Capabilities

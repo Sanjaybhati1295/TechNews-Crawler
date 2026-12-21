@@ -1,0 +1,129 @@
+{
+  "digest": {
+    "headline": "OpenAI Announces Voyager Program for Company and Researcher Access to Future AI Capabilities",
+    "tldr": "Today's digest covers 11 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "OpenAI Announces Voyager Program for Company and Researcher Access to Future AI Capabilities (Dev.to AI). Storybook Releases Version 11 with Agent Skills, CSF 4 Factories and a Headless CLI (InfoQ). No-Claude License Hits 9.5K Stars, OpenAI Cuts Energy 27% & Water 49%, Gujarat Semiconductor Policy 2.0 & India's AI Grants (Dev.to AI). OpenAI Voyager announced (Hacker News). Token Prices Fell 90%—So Why Did Our AI Coding Bill Triple? (The Tokenmaxxing Trap) (Dev.to Programming)."
+      },
+      {
+        "title": "Other Tech",
+        "body": "These are the Copilot skills GitHub employees use every day (GitHub Blog). Turn the SDLC Into a Loop for Agents That Build and Become Software (Towards Data Science)."
+      }
+    ],
+    "key_takeaway": "OpenAI has announced Voyager, a program intended to give companies and researchers access to future AI capabilities beyond the company's lab. The announcement points to a first model, but it does not establish a general release or availability to all customers.\n\nThe development signals a new way for selected organizations to engage with OpenAI's technology. For businesses interested in using advanced AI, the distinction matters: Voyager is an announced access program, not a product that OpenAI has said anyone can purchase or use.\n\n\n\n\n\n\n  \n  \n  What OpenAI has announced about Voyager\n\n\nIn its a"
+  },
+  "articles": [
+    {
+      "id": "a984b84efb05",
+      "title": "OpenAI Announces Voyager Program for Company and Researcher Access to Future AI Capabilities",
+      "url": "https://dev.to/alifar/openai-announces-voyager-program-for-company-and-researcher-access-to-future-ai-capabilities-2nb5",
+      "summary": "OpenAI has announced Voyager, a program intended to give companies and researchers access to future AI capabilities beyond the company's lab. The announcement points to a first model, but it does not establish a general release or availability to all customers.\n\nThe development signals a new way for selected organizations to engage with OpenAI's technology. For businesses interested in using advanced AI, the distinction matters: Voyager is an announced access program, not a product that OpenAI has said anyone can purchase or use.\n\n\n\n\n\n\n  \n  \n  What OpenAI has announced about Voyager\n\n\nIn its a",
+      "source": "Dev.to AI",
+      "published": "2026-12-21T16:15:30+00:00",
+      "score": 4.89,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fscalevise.com%2Fresources%2Fcontent%2Fimages%2F2026%2F12%2Fopenai-voyager-ai-access-program.webp"
+    },
+    {
+      "id": "518e033c04ec",
+      "title": "Storybook Releases Version 11 with Agent Skills, CSF 4 Factories and a Headless CLI",
+      "url": "https://www.infoq.com/news/2026/12/storybook-11-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Chromatic has released Storybook 11, which adds support for AI coding agents. It includes four agent skills, a headless CLI, stable CSF 4 type-safe stories, and improved docgen across major frameworks. A vendor benchmark reported faster tasks and fewer tokens, but results may not generalize. Upgrading requires replacing @storybook/test-runner with the Vitest addon. By Daniel Curtis",
+      "source": "InfoQ",
+      "published": "2026-12-21T15:39:00+00:00",
+      "score": 4.46,
+      "image": "https://res.infoq.com/news/2026/12/storybook-11-agent-skills/en/headerimage/generatedHeaderImage-1797856844919.jpg"
+    },
+    {
+      "id": "ac351975686d",
+      "title": "No-Claude License Hits 9.5K Stars, OpenAI Cuts Energy 27% & Water 49%, Gujarat Semiconductor Policy 2.0 & India's AI Grants",
+      "url": "https://dev.to/jhparmar/no-claude-license-hits-95k-stars-openai-cuts-energy-27-water-49-gujarat-semiconductor-policy-3no7",
+      "summary": "December 21, 2026 · 9:42 PM IST Edition — Open-source licensing pushback, AI data-center efficiency, India's chip-policy push, and key builder grants closing tomorrow.\n\nTonight's late-evening edition covers four shifts shaping open-source governance, AI infrastructure sustainability, and India's builder ecosystem — plus three major grant deadlines closing December 22, 2026.\n\n\n  \n  \n  1. Open-Source Backlash: MIT + NO CLAUDE (MITNC-1.0) Hits ~9,500 Stars\n\n\nOn December 19, Osijek-based web agency The Shop published MITNC-1.0 (\"MIT + NO CLAUDE\") on GitHub in response to Anthropic's December 18 pr",
+      "source": "Dev.to AI",
+      "published": "2026-12-21T16:16:15+00:00",
+      "score": 4.09,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxy1gvc2dwn3vzuz3dnmy.png"
+    },
+    {
+      "id": "e337acc79ce4",
+      "title": "OpenAI Voyager announced",
+      "url": "https://openai.com/index/voyager/",
+      "summary": "Comments",
+      "source": "Hacker News",
+      "published": "2026-12-21T13:58:01+00:00",
+      "score": 4.06,
+      "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png"
+    },
+    {
+      "id": "32dfbb2611a7",
+      "title": "Token Prices Fell 90%—So Why Did Our AI Coding Bill Triple? (The Tokenmaxxing Trap)",
+      "url": "https://dev.to/ooyu_a97cfac41c3/token-prices-fell-90-so-why-did-our-ai-coding-bill-triple-the-tokenmaxxing-trap-6hi",
+      "summary": "If you look at raw API pricing charts from 2023 to late 2026, GPT-4-class intelligence is roughly 90%–99% cheaper per million tokens.\n\nSo why are engineering teams on Hacker News and Reddit complaining about $500 to $1,500/month per developer in AI coding bills right now?\n\nBecause cheap tokens triggered \"tokenmaxxing\"—and unattended background coding agents (\"dim factories\").\n\n\n  \n  \n  How a Cheap Token Rate Turns Into a $1,000 Invoice\n\n\n\n\nParallel Autonomous Loops: Instead of one interactive chat, devs kick off 3–5 background agent sessions overnight to refactor modules, run test suites, read",
+      "source": "Dev.to Programming",
+      "published": "2026-12-21T16:09:41+00:00",
+      "score": 3.88,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqmy7iwl9al6f8qlp6pml.png"
+    },
+    {
+      "id": "bc69f9b5e09d",
+      "title": "I Built My Portfolio Around an Ouroboros — Here's What Went Into It 🐍",
+      "url": "https://dev.to/vansh_ouroboros/-i-built-my-portfolio-around-an-ouroboros-heres-what-went-into-it-3pfj",
+      "summary": "I've finally launched my personal portfolio, and I wanted it to feel like more than a collection of project cards and links.\n\nI call the creative direction THE DIGITAL MIND.\n\nThe idea was to build a space that represents how I approach engineering: experimenting, learning, building systems, breaking things, and making them better.\n\nThe visual identity takes inspiration from the Ouroboros — a serpent eating its own tail, symbolising continuous creation, evolution and reinvention.\n\n\n  \n  \n  What you'll find inside\n\n\nI've brought together six projects covering different parts of my engineering jo",
+      "source": "Dev.to Programming",
+      "published": "2026-12-21T16:19:20+00:00",
+      "score": 3.79,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0tkq5djks41exzwfuttg.png"
+    },
+    {
+      "id": "ea65f29e8f91",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.\nThe post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog.",
+      "source": "GitHub Blog",
+      "published": "2026-12-21T16:00:00+00:00",
+      "score": 3.77,
+      "image": null
+    },
+    {
+      "id": "53855cc8aff7",
+      "title": "Turn the SDLC Into a Loop for Agents That Build and Become Software",
+      "url": "https://towardsdatascience.com/turn-the-sdlc-into-a-loop-for-agents-that-build-and-become-software/",
+      "summary": "Engineers set policy, operational agents triage and propose fixes, and only deterministic checks, lineage, and real outcomes count as verification.\nThe post Turn the SDLC Into a Loop for Agents That Build and Become Software appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-21T14:00:00+00:00",
+      "score": 3.66,
+      "image": null
+    },
+    {
+      "id": "ad7a22c94ece",
+      "title": "How Much of a Long Context Can an AI Model Actually Use?",
+      "url": "https://dev.to/folkbench/how-much-of-a-long-context-can-an-ai-model-actually-use-1fop",
+      "summary": "Originally published on the Folkbench blog: https://folkbench.com/en/blog/dev/long-context-effective-understanding\n\n\n  \n  \n  How much long context is useful? From retrieval to cross-document reasoning\n\n\nIris Wu · Nov 14, 2026 · 7 min\n\nA long context window first answers whether a request fits. What readers often need is something else: finding relevant information, resolving conflicts, and connecting evidence far apart in the material. Accepting more tokens does not automatically establish that these steps succeed.\n\nThis article proposes long-context evaluation practices based on papers checke",
+      "source": "Dev.to AI",
+      "published": "2026-12-21T16:16:38+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "01616033ada1",
+      "title": "OLS vs. Bottom-Up Forecast Reconciliation: Weights Decide Who Wins",
+      "url": "https://towardsdatascience.com/ols-vs-bottom-up-forecast-reconciliation-weights-decide-who-wins/",
+      "summary": "In a 10,000-run simulation, plain OLS wins when all models are equally good, while backtest-based weights beat bottom-up on all eight series.\nThe post OLS vs. Bottom-Up Forecast Reconciliation: Weights Decide Who Wins appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-21T12:00:00+00:00",
+      "score": 3.25,
+      "image": null
+    },
+    {
+      "id": "b33435a4b078",
+      "title": "Inverse Problem Identifiability, Explained Through Constraint Sets",
+      "url": "https://towardsdatascience.com/inverse-problem-identifiability-explained-through-constraint-sets/",
+      "summary": "A Hessian determinant test for local identifiability, plus a two-parameter toy model where the intersection angle sets loss conditioning.\nThe post Inverse Problem Identifiability, Explained Through Constraint Sets appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-20T13:00:00+00:00",
+      "score": 1.97,
+      "image": null
+    }
+  ]
+}
