@@ -7836,3 +7836,38 @@
 2026-12-22 14:42:57,177  INFO     ────────────────────────────────────────────────────────────
 2026-12-22 14:42:57,177  INFO     Done!  Open: output/index.html
 2026-12-22 14:42:57,177  INFO     Headline: Earendil releases Pi Roam, an open source agentic operating system
+2026-12-23 14:30:51,296  INFO     ============================================================
+2026-12-23 14:30:51,296  INFO     TECHPULSE Digest — 2026-12-23 14:30 UTC
+2026-12-23 14:30:51,297  INFO     ============================================================
+2026-12-23 14:30:51,297  INFO     Step 1/3 — Crawling feeds…
+2026-12-23 14:30:51,462  INFO       Hacker News                    → 0 significant articles
+2026-12-23 14:30:51,594  INFO       VentureBeat AI                 → 0 significant articles
+2026-12-23 14:30:51,710  INFO       Ars Technica                   → 0 significant articles
+2026-12-23 14:30:52,305  INFO       The Register AI                → 0 significant articles
+2026-12-23 14:30:52,543  INFO       MIT Tech Review                → 1 significant articles
+2026-12-23 14:30:52,707  INFO       Dev.to AI                      → 5 significant articles
+2026-12-23 14:30:52,894  INFO       Dev.to Programming             → 3 significant articles
+2026-12-23 14:30:53,095  INFO       GitHub Blog                    → 1 significant articles
+2026-12-23 14:30:53,920  INFO       Google Research                → 0 significant articles
+2026-12-23 14:30:54,034  INFO       Reddit r/MachineLearning       → 0 significant articles
+2026-12-23 14:30:54,142  INFO       Reddit r/LocalLLaMA            → 0 significant articles
+2026-12-23 14:30:54,585  INFO       InfoQ                          → 5 significant articles
+2026-12-23 14:30:54,751  INFO       Towards Data Science           → 4 significant articles
+2026-12-23 14:30:55,002  INFO       Wired AI                       → 0 significant articles
+2026-12-23 14:30:55,107  INFO       TechCrunch AI                  → 1 significant articles
+2026-12-23 14:30:55,107  INFO     Fetching images for top articles…
+2026-12-23 14:30:55,242  INFO       🖼  How to Build a Business with AI: From First Idea to a Launch
+2026-12-23 14:30:55,299  INFO       🖼  Before You Let an AI Approve Pull Requests: A Policy Checkli
+2026-12-23 14:30:55,480  INFO       🖼  Anthropic Shifts Claude Code Best Practices From Prompt Tuni
+2026-12-23 14:30:55,718  INFO       🖼  Article: Your Evals Are Lying to You: Debugging LLM-as-Judge
+2026-12-23 14:30:55,788  INFO       🖼  From 3 to 10 of 15: what changed when the memory came first
+2026-12-23 14:30:55,848  INFO       🖼  4 AI API Billing Changes Hitting in January 2027 (Worked Mat
+2026-12-23 14:30:55,848  INFO     Total selected: 20 articles from 15 feeds
+2026-12-23 14:30:55,848  INFO     Selected 20 significant articles
+2026-12-23 14:30:55,848  INFO     Step 2/3 — Generating digest…
+2026-12-23 14:30:56,023  WARNING  Groq summarization failed (Client.__init__() got an unexpected keyword argument 'proxies'), using extractive fallback
+2026-12-23 14:30:56,023  WARNING  GROQ_API_KEY not set — using extractive fallback (no LLM)
+2026-12-23 14:30:56,023  INFO     Step 3/3 — Rendering HTML…
+2026-12-23 14:30:56,024  INFO     ────────────────────────────────────────────────────────────
+2026-12-23 14:30:56,024  INFO     Done!  Open: output/index.html
+2026-12-23 14:30:56,024  INFO     Headline: How to Build a Business with AI: From First Idea to a Launched Store

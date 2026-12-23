@@ -1,0 +1,219 @@
+{
+  "digest": {
+    "headline": "How to Build a Business with AI: From First Idea to a Launched Store",
+    "tldr": "Today's digest covers 20 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "How to Build a Business with AI: From First Idea to a Launched Store (Dev.to AI). Before You Let an AI Approve Pull Requests: A Policy Checklist for Claude Ship and Copilot (Dev.to AI). Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls (InfoQ). Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship (InfoQ). From 3 to 10 of 15: what changed when the memory came first (Dev.to AI)."
+      },
+      {
+        "title": "Other Tech",
+        "body": "What if your data analytics agent can learn in between requests? (GitHub Blog)."
+      }
+    ],
+    "key_takeaway": "Learning how to build a business with AI is no longer a question of whether the technology can write a paragraph or generate a logo. The real question is whether it can carry an idea through every step a launch actually requires — in the right order, without leaving the founder to connect a dozen disconnected tools by hand.\n\n\n  \n  \n  Start With the Name, Not the Website\n\n\nMost launches go wrong before the website exists. A name is chosen because it sounds good, then discovered to be taken as a domain, crowded on social platforms, or too close to an existing brand. A proper launch checks the na"
+  },
+  "articles": [
+    {
+      "id": "6ed717516956",
+      "title": "How to Build a Business with AI: From First Idea to a Launched Store",
+      "url": "https://dev.to/tochukwu_mbiamnozie/how-to-build-a-business-with-ai-from-first-idea-to-a-launched-store-53kb",
+      "summary": "Learning how to build a business with AI is no longer a question of whether the technology can write a paragraph or generate a logo. The real question is whether it can carry an idea through every step a launch actually requires — in the right order, without leaving the founder to connect a dozen disconnected tools by hand.\n\n\n  \n  \n  Start With the Name, Not the Website\n\n\nMost launches go wrong before the website exists. A name is chosen because it sounds good, then discovered to be taken as a domain, crowded on social platforms, or too close to an existing brand. A proper launch checks the na",
+      "source": "Dev.to AI",
+      "published": "2026-12-23T14:21:12+00:00",
+      "score": 4.59,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fds3l5ljtb7ak00uch0q5.jpg"
+    },
+    {
+      "id": "eb4ba3898c54",
+      "title": "Before You Let an AI Approve Pull Requests: A Policy Checklist for Claude Ship and Copilot",
+      "url": "https://dev.to/toolpotion/before-you-let-an-ai-approve-pull-requests-a-policy-checklist-for-claude-ship-and-copilot-ee",
+      "summary": "Code review bots used to leave comments. Now some of them can leave an approval, and an approval is what lets a pull request merge. That changes the question from \"is the review any good?\" to \"can a change reach main without a person reading it?\"\n\nDisclosure: this is written by the ToolPotion Media Team, and ToolPotion is our product. The facts below come from our guide to Claude Ship and AI code approvals, which is based on Anthropic's and GitHub's own documentation. We have not run Claude Ship ourselves.\n\n\n  \n  \n  What Claude Ship actually does\n\n\nClaude Ship bundles three GitHub agents. Code",
+      "source": "Dev.to AI",
+      "published": "2026-12-23T14:20:46+00:00",
+      "score": 4.29,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj13spb0avuwg1tce30zv.png"
+    },
+    {
+      "id": "21516a2f1bdc",
+      "title": "Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls",
+      "url": "https://www.infoq.com/news/2026/12/claude-code-playbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Anthropic's updated Claude Code guidance moves from detailed prompt writing to automated configuration, permission classification, and verification. Auto mode is now the default and uses a classifier to block risky commands. It blocked 89 percent of planted dangerous commands in a study, but it is probabilistic. Deterministic deny rules, hooks, and CI checks are still advised. By Olimpiu Pop",
+      "source": "InfoQ",
+      "published": "2026-12-23T12:12:00+00:00",
+      "score": 3.97,
+      "image": "https://res.infoq.com/news/2026/12/claude-code-playbook/en/headerimage/generatedHeaderImage-1798026589820.jpg"
+    },
+    {
+      "id": "b4ed9f199fe4",
+      "title": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship",
+      "url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "As software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code is right. In this article, author Tejas Kumar discusses the failures an LLM judge can hide, the experiments that expose them, and the application changes needed to turn those findings into reliable release checks. By Tejas Kumar",
+      "source": "InfoQ",
+      "published": "2026-12-23T09:00:00+00:00",
+      "score": 3.79,
+      "image": "https://res.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/en/headerimage/header-1797415407218.jpg"
+    },
+    {
+      "id": "24c4d286c38f",
+      "title": "From 3 to 10 of 15: what changed when the memory came first",
+      "url": "https://dev.to/doan_idriz/from-3-to-10-of-15-what-changed-when-the-memory-came-first-193b",
+      "summary": "Mozuk gives Claude Code a memory that stays on your own computer. Last week I tested it on 15 hard tasks with one-line descriptions, and it solved 3. I changed how it hands over what it remembers and ran the same 15 again.\n\n\n  \n  \n  The result\n\n\n\n\n\nSetup\nSolved (of 15)\nCost\n\n\n\n\nHaiku 5.5 with Mozuk\n10\nabout €1.94\n\n\nHaiku 5.5, no memory\n4\nabout €1.44\n\n\nOpus 5.6, no memory\n6\nabout €21.68\n\n\n\n\nHaiku with Mozuk solved every task that Haiku solved alone, plus six more. Each solved task cost about €0.19 with memory and €0.36 without. With Opus it was €3.61.\n\nOpus solved two tasks that Haiku with Mozu",
+      "source": "Dev.to AI",
+      "published": "2026-12-23T14:18:22+00:00",
+      "score": 3.69,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F62a80syppx9mi3ej200p.png"
+    },
+    {
+      "id": "e4b4711950c1",
+      "title": "4 AI API Billing Changes Hitting in January 2027 (Worked Math + Python Script)",
+      "url": "https://dev.to/linqiangmax/4-ai-api-billing-changes-hitting-in-january-2027-worked-math-python-script-490i",
+      "summary": "Four scheduled AI API pricing and retirement changes take effect between January 1 and January 14, 2027. If your team froze Q1 budgets using December rate cards, a few of these will show up on your January invoice even if traffic stays flat.\n\nI track official provider rate cards in an open-source dataset (ai-api-pricing-data, 210+ models). Below are the four changes that actually move production bills, with worked monthly math that includes retries, cache write fees, audio token rates, and long-context cliffs.\n\n\n\n\n\n  \n  \n  1. Jan 1, 2027: Gemini 3.6 / 3.8 Flash and Flash TTS double (standard_2",
+      "source": "Dev.to AI",
+      "published": "2026-12-23T14:17:27+00:00",
+      "score": 3.69,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frtkdk0o9knl7zyl4opgx.png"
+    },
+    {
+      "id": "630e937c1899",
+      "title": "How Do You Get Stakeholders to Actually Use the Dashboards You Build Them?",
+      "url": "https://dev.to/benjohnson77/how-do-you-get-stakeholders-to-actually-use-the-dashboards-you-build-them-3pl",
+      "summary": "Data teams spend months modeling schemas, tuning queries, and building interfaces, only to watch usage drop to zero within weeks of release. Stakeholders ask for comprehensive visibility, then revert to spreadsheet exports, slide decks, or gut instinct when making daily decisions. Getting business stakeholders to use analytics tools requires treating dashboards as operational products tied to specific actions, not passive reporting surfaces.\n\nAdoption fails when technical teams act as feature factories, delivering every metric requested instead of identifying the single decision an operator mu",
+      "source": "Dev.to Programming",
+      "published": "2026-12-23T14:11:55+00:00",
+      "score": 3.68,
+      "image": null
+    },
+    {
+      "id": "1d1d88490450",
+      "title": "How to Share Claude Dashboards With Row-Level Security on Google Cloud",
+      "url": "https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/",
+      "summary": "A starter kit with three Claude skills, a permission table, and IAM conditions gives each viewer a private page containing only their own numbers.\nThe post How to Share Claude Dashboards With Row-Level Security on Google Cloud appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-23T14:00:00+00:00",
+      "score": 3.67,
+      "image": null
+    },
+    {
+      "id": "49851fd728a8",
+      "title": "7 Steps to AI-Ready Production Tables, From Data Catalog to Evals",
+      "url": "https://towardsdatascience.com/7-steps-to-ai-ready-production-tables-from-data-catalog-to-evals/",
+      "summary": "Only 8.4% of survey respondents call their data production-ready—definitely not ready for AI. Here is how data teams add the context and guardrails required to prepare tables for AI agents.\nThe post 7 Steps to AI-Ready Production Tables, From Data Catalog to Evals appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-23T12:00:00+00:00",
+      "score": 3.56,
+      "image": null
+    },
+    {
+      "id": "5fd2a3c0334b",
+      "title": "Why JSON.stringify(tool) Can Print {} for a Working WebMCP Tool",
+      "url": "https://dev.to/gde/why-jsonstringifytool-can-print-for-a-working-webmcp-tool-283e",
+      "summary": "You can have a tool with a perfectly readable name and still get this pair of results:\n\n\n\ntool.name             // \"read_preview_opacity\"\nJSON.stringify(tool)  // \"{}\"\n\n\n\n\n\n\nThe natural reaction is to debug registration. Did the page pass an empty description? Did the browser lose the name? On a Chrome build with the new WebMCP tool interface, neither is the first thing to check. Look at the line that prepared the debug record. It may have thrown away the only information you meant to inspect.\n\n\n\n\n  \n  \n  Reproduce the JavaScript surprise first\n\n\nThis version runs in Node or a browser console.",
+      "source": "Dev.to AI",
+      "published": "2026-12-23T14:20:00+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "65f69f697f09",
+      "title": "Turning Figma Design Systems Into Maintainable Multi-Platform Front-Ends",
+      "url": "https://dev.to/melissadissouza/turning-figma-design-systems-into-maintainable-multi-platform-front-ends-4ek8",
+      "summary": "Most teams do not struggle to build the first version of a user interface from Figma; they struggle to keep version forty-eight coherent across web, tablet, and mobile. Early handoffs feel fast because a small codebase tolerates shortcuts. Once dozens of engineers ship in parallel, however, ad-hoc overrides accumulate, theme tokens drift out of sync, and every design polish turns into a regression hunt.Within WaveMaker AI, scaling from Figma to production hinges on treating design-to-code as a disciplined compilation and governance pipeline rather than a single-pass prompt. Instead of asking a",
+      "source": "Dev.to Programming",
+      "published": "2026-12-23T14:08:12+00:00",
+      "score": 3.48,
+      "image": null
+    },
+    {
+      "id": "8ff6365a7dd2",
+      "title": "When a Law Firm's Online Intake Form Needs a Workflow Behind It",
+      "url": "https://dev.to/benjohnson77/when-a-law-firms-online-intake-form-needs-a-workflow-behind-it-kkc",
+      "summary": "A standard web form collects static data, but a mid sized or large law firm generating ten million dollars or more in annual revenue needs an active workflow engine instead. High value prospective clients abandon long questionnaires midway through, upload blurry phone photos of court notices, or wait days for staff to run a manual conflict check. When intake does not function like an intelligent application, marketing spend leaks away and retainers migrate to more responsive competitors.\n\nModern legal intake calls for an application that holds persistent session state, validates identity docum",
+      "source": "Dev.to Programming",
+      "published": "2026-12-23T14:06:43+00:00",
+      "score": 3.48,
+      "image": null
+    },
+    {
+      "id": "fb71c2f04f50",
+      "title": "Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage",
+      "url": "https://www.infoq.com/news/2026/12/strands-harness-optimizer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "AWS released harness optimization for Strands Evals, a feature that automatically tunes agent harness settings and prompts to maximize a target objective subject to constraints. By applying the optimizer on a baseline agent, AWS showed it improved pass rate and token usage on τ²-bench telecom and other benchmarks. By Anthony Alford",
+      "source": "InfoQ",
+      "published": "2026-12-22T13:00:00+00:00",
+      "score": 2.98,
+      "image": null
+    },
+    {
+      "id": "25a3e407cb94",
+      "title": "Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two-Thirds",
+      "url": "https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Anthropic redesigned code review after pull request volume surged. It built Claude Approvals, a beta policy engine that routes changes to zero, one, or two human reviewers and runs daily audits of production outcomes. By November 2026, 96 per cent of changes needed one reviewer or fewer, reverts fell from 4.9 to 1.6 per 1000 merges, and approval waits shortened. By Olimpiu Pop",
+      "source": "InfoQ",
+      "published": "2026-12-22T14:14:00+00:00",
+      "score": 2.75,
+      "image": null
+    },
+    {
+      "id": "bb5b5535dff8",
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-22T15:00:00+00:00",
+      "score": 2.59,
+      "image": null
+    },
+    {
+      "id": "1e960c35a766",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "summary": "This is a first step toward a self-improving analytics agent.\nThe post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.",
+      "source": "GitHub Blog",
+      "published": "2026-12-22T16:00:00+00:00",
+      "score": 2.55,
+      "image": null
+    },
+    {
+      "id": "454545459dca",
+      "title": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-12-22T10:00:00+00:00",
+      "score": 2.32,
+      "image": null
+    },
+    {
+      "id": "70b5ea83de57",
+      "title": "Article: AI-Assisted Discovery of Legacy Systems: Recovering Business Context and System Structure in Apache OFBiz",
+      "url": "https://www.infoq.com/articles/ai-legacy-system-discovery-ofbiz/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Modernizing legacy systems starts with discovery - and AI agents can speed it up without replacing human judgment. This Apache OFBiz case study covers anchoring scope to business goals, having agents write repeatable scanners instead of reading code directly, uncovering hidden ECA and shared-data coupling, and extracting a first capability safely through parallel runs and simple rollbacks. By Ashok Patidar, David Gagne, Joshua Hoke, Leela Kumili",
+      "source": "InfoQ",
+      "published": "2026-12-22T09:00:00+00:00",
+      "score": 2.26,
+      "image": null
+    },
+    {
+      "id": "8d58843d5310",
+      "title": "How to Pause a LangGraph Agent for Human Approval and Resume It After a Shutdown",
+      "url": "https://towardsdatascience.com/how-to-pause-a-langgraph-agent-for-human-approval-and-resume-it-after-a-shutdown/",
+      "summary": "With interrupt(), SqliteSaver, and a FastAPI review page, the gate catches a gpt-4.1-mini draft that promised an unapproved $49 shipping refund.\nThe post How to Pause a LangGraph Agent for Human Approval and Resume It After a Shutdown appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-22T12:00:00+00:00",
+      "score": 2.23,
+      "image": null
+    },
+    {
+      "id": "0c6f10a1d20b",
+      "title": "5 Spark 4.3 Features You Can Use Now, From ASOF JOIN to ZIP Reads",
+      "url": "https://towardsdatascience.com/5-spark-43-features-you-can-use-now-from-asof-join-to-zip-reads/",
+      "summary": "Each feature comes with runnable PySpark code on Windows, plus a timing test where single-task execution took a median 51.5 ms against 92.9 ms.\nThe post 5 Spark 4.3 Features You Can Use Now, From ASOF JOIN to ZIP Reads appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-22T14:00:00+00:00",
+      "score": 2.14,
+      "image": null
+    }
+  ]
+}
