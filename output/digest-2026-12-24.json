@@ -1,0 +1,165 @@
+{
+  "digest": {
+    "headline": "I told an AI agent to say \"OK\". Its first request was 44,798 bytes.",
+    "tldr": "Today's digest covers 15 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "I told an AI agent to say \"OK\". Its first request was 44,798 bytes. (Dev.to AI). OpenAI has banned composing music in Codex (Hacker News). Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor (InfoQ). I Spent 2026 Evaluating 39 OCR Engines on 6 Tasks (Towards Data Science). Building a Manifest V3 Chrome Side-Panel AI Video Editor with Context Menus and Zero Page Injection (Dev.to AI)."
+      }
+    ],
+    "key_takeaway": "I told an AI agent to say OK.\n\nTwo letters. No tools, no files, no memory.\n\nThe first request it built was 44,798 bytes.\n\nMy part of that was six characters. Then I gave the same agent a tool it didn't need, and the request shrank to 11,144.\n\nI found this while building Gauntlet, a test suite that asks one question 36 different ways: when an agent framework says it can do something, can it?\n\n\n\n  \n    \n      \n      \n        codeswithroh\n       / \n        openminion-gauntlet\n      \n    \n    \n      Checks which OpenMinion building blocks hold up on Cortensor, Groq or Gemini, and triages every fai"
+  },
+  "articles": [
+    {
+      "id": "278b5b5b598c",
+      "title": "I told an AI agent to say \"OK\". Its first request was 44,798 bytes.",
+      "url": "https://dev.to/codeswithroh/i-told-an-ai-agent-to-say-ok-its-first-request-was-44798-bytes-34ma",
+      "summary": "I told an AI agent to say OK.\n\nTwo letters. No tools, no files, no memory.\n\nThe first request it built was 44,798 bytes.\n\nMy part of that was six characters. Then I gave the same agent a tool it didn't need, and the request shrank to 11,144.\n\nI found this while building Gauntlet, a test suite that asks one question 36 different ways: when an agent framework says it can do something, can it?\n\n\n\n  \n    \n      \n      \n        codeswithroh\n       / \n        openminion-gauntlet\n      \n    \n    \n      Checks which OpenMinion building blocks hold up on Cortensor, Groq or Gemini, and triages every fai",
+      "source": "Dev.to AI",
+      "published": "2026-12-24T14:22:06+00:00",
+      "score": 3.89,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Feu3hpmtp9yt1pcceijpk.png"
+    },
+    {
+      "id": "136f15c289a8",
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "summary": "Comments",
+      "source": "Hacker News",
+      "published": "2026-12-24T12:47:51+00:00",
+      "score": 3.8,
+      "image": null
+    },
+    {
+      "id": "e0596cfc35d9",
+      "title": "Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor",
+      "url": "https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Microsoft has released WinApp CLI 0.9.0, the Windows App Development CLI, which remains in public preview. The release adds experimental DevTools, Hot Reload, and render profiling for Microsoft.UI.Reactor, a winapp ask command that searches WinUI samples and Microsoft Learn, AAC audio capture in UI recordings, per-run MSIX versions, and a security fix. By Almir Vuk",
+      "source": "InfoQ",
+      "published": "2026-12-24T09:46:00+00:00",
+      "score": 3.74,
+      "image": "https://res.infoq.com/news/2026/12/microsoft-winapp-cli-09/en/headerimage/generatedHeaderImage-1798055406893.jpg"
+    },
+    {
+      "id": "356f786cca4b",
+      "title": "I Spent 2026 Evaluating 39 OCR Engines on 6 Tasks",
+      "url": "https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/",
+      "summary": "How Gemini, Claude, Qwen, Mistral, Textract, and others compare on text, tables, schema, geometry, and price\nThe post I Spent 2026 Evaluating 39 OCR Engines on 6 Tasks appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-24T14:18:00+00:00",
+      "score": 3.69,
+      "image": null
+    },
+    {
+      "id": "db407803c3ca",
+      "title": "Building a Manifest V3 Chrome Side-Panel AI Video Editor with Context Menus and Zero Page Injection",
+      "url": "https://dev.to/pipe2-ai/building-a-manifest-v3-chrome-side-panel-ai-video-editor-with-context-menus-and-zero-page-injection-2kj",
+      "summary": "When we built the Pipe2 Chrome extension, our first design decision was what not to put in manifest.json: no content_scripts, no &lt;all_urls&gt;, and no activeTab scraping.\n\nBrowser-side AI tools routinely inject floating overlays into YouTube, Google Drive, or every tab the user opens. That breaks host-page CSS, triggers CSP violations, and greets people at install time with Chrome's \"Read and change all your data on all websites\" warning. For an AI video editor, none of that is necessary. You rarely want to rewrite someone's webpage DOM; you want a persistent studio beside the tab while the",
+      "source": "Dev.to AI",
+      "published": "2026-12-24T14:24:05+00:00",
+      "score": 3.49,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F18t3qh5f3uxzgj5o3kq0.png"
+    },
+    {
+      "id": "ade313a95d59",
+      "title": "Gamma vs. Decktopus (2026): Best AI Presentation Maker for Pitch & Sales Decks",
+      "url": "https://dev.to/signalstackai/gamma-vs-decktopus-2026-best-ai-presentation-maker-for-pitch-sales-decks-19nd",
+      "summary": "Both Gamma and Decktopus turn an outline, prompt, or uploaded document into a polished presentation in minutes. On annual solo billing they sit barely a dollar a month apart—so the real decision comes down to free access, monthly flexibility, export formats, and whether you want rehearsal coaching built in.\n\n\n  \n  \n  How Gamma charges\n\n\nGamma only spends AI credits when AI generates or edits cards and images—manual edits are free. On US list prices checked in December 2026 (guide updated December 23, 2026):\n\n\n\nFree: $0 — 400 one-time signup credits (no monthly refill), up to 10 slides per prom",
+      "source": "Dev.to AI",
+      "published": "2026-12-24T14:22:24+00:00",
+      "score": 3.49,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1uw837118f0a6vb9f6xu.png"
+    },
+    {
+      "id": "44376e2a54ce",
+      "title": "I made a small preflight check for MCP servers",
+      "url": "https://dev.to/ksh_96/i-made-a-small-preflight-check-for-mcp-servers-ej7",
+      "summary": "I kept adding MCP servers to Claude Code without really looking at what they'd run. That's a bit uncomfortable once you think about it — an MCP server is someone else's code, running with your credentials. Some malicious ones have even shipped infostealers that run on startup.\n\nSo I made a small tool to check a server before adding it.\n\n\n  \n  \n  How it checks\n\n\n\n\n\n  MCP config / plugin folder\n              |\n              v\n  +-------------------------------+\n  | config   shell launchers,     |\n  |          unpinned npx/uvx,    |\n  |          inline secrets,      |\n  |          broad file acce",
+      "source": "Dev.to AI",
+      "published": "2026-12-24T14:20:34+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "f59354206eb2",
+      "title": "Tracing an MCP agent with Sentry: 56K tokens per call and 33 broken tools",
+      "url": "https://dev.to/crjstobal/tracing-an-mcp-agent-with-sentry-56k-tokens-per-call-and-33-broken-tools-p7b",
+      "summary": "This is a submission for the Sentry Agent Tracing Challenge\n\nTL;DR. I pointed a small agent at my homelab's MCP server and it worked on the first try. Then I opened the trace in Sentry:\n\n\nEvery model call carried 56,000 input tokens to produce about 100. The agent was sending 165 tool definitions per turn and using 2.\nA tool was called with {}, crashed, and its span was green. The agent quietly dropped that part of the report.\nChasing those two findings cut input tokens by 94% and cost by 13×, and uncovered 33 broken tools I had been using every day without knowing.\n\n\nNone of this was visible ",
+      "source": "Dev.to AI",
+      "published": "2026-12-24T14:19:33+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "bbea5f812d0d",
+      "title": "Why autonomous driving behavioral planning moved from FSMs and MPC to POMDPs",
+      "url": "https://dev.to/victor_liu/why-autonomous-driving-behavioral-planning-moved-from-fsms-and-mpc-to-pomdps-cm2",
+      "summary": "When you open the HKUST EUDM paper (Lu Zhang et al., Efficient Uncertainty-aware Decision-making for Automated Driving Using Guided Branching, ICRA 2020), Section IV drops you straight into the POMDP 7-tuple ⟨S, A, T, R, Z, O, γ⟩ and a complexity bound of O(|A|^h |Z|^h). If you are reading these papers while trying to build a working planner, it is easy to lose track of why all that probability machinery is there in the first place.\n\nThis is the first post in a series walking through how behavioral planning evolved from rule tables to real-time closed-loop planners like MPDM, EUDM, and game-th",
+      "source": "Dev.to Programming",
+      "published": "2026-12-24T14:15:16+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "4dc729063e96",
+      "title": "I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%.",
+      "url": "https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/",
+      "summary": "A seed bug, a MuJoCo friction rule, and 4,500 test tries on a laptop show why one RL run can bury a method that actually works.\nThe post I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%. appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-24T12:00:00+00:00",
+      "score": 3.36,
+      "image": null
+    },
+    {
+      "id": "cd2da7871ea3",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-23T18:51:10+00:00",
+      "score": 3.21,
+      "image": null
+    },
+    {
+      "id": "21516a2f1bdc",
+      "title": "Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls",
+      "url": "https://www.infoq.com/news/2026/12/claude-code-playbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Anthropic's updated Claude Code guidance moves from detailed prompt writing to automated configuration, permission classification, and verification. Auto mode is now the default and uses a classifier to block risky commands. It blocked 89 percent of planted dangerous commands in a study, but it is probabilistic. Deterministic deny rules, hooks, and CI checks are still advised. By Olimpiu Pop",
+      "source": "InfoQ",
+      "published": "2026-12-23T12:12:00+00:00",
+      "score": 2.64,
+      "image": null
+    },
+    {
+      "id": "b4ed9f199fe4",
+      "title": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship",
+      "url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "As software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code is right. In this article, author Tejas Kumar discusses the failures an LLM judge can hide, the experiments that expose them, and the application changes needed to turn those findings into reliable release checks. By Tejas Kumar",
+      "source": "InfoQ",
+      "published": "2026-12-23T09:00:00+00:00",
+      "score": 2.46,
+      "image": null
+    },
+    {
+      "id": "1d1d88490450",
+      "title": "How to Share Claude Dashboards With Row-Level Security on Google Cloud",
+      "url": "https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/",
+      "summary": "A starter kit with three Claude skills, a permission table, and IAM conditions gives each viewer a private page containing only their own numbers.\nThe post How to Share Claude Dashboards With Row-Level Security on Google Cloud appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-23T14:00:00+00:00",
+      "score": 2.34,
+      "image": null
+    },
+    {
+      "id": "49851fd728a8",
+      "title": "7 Steps to AI-Ready Production Tables, From Data Catalog to Evals",
+      "url": "https://towardsdatascience.com/7-steps-to-ai-ready-production-tables-from-data-catalog-to-evals/",
+      "summary": "Only 8.4% of survey respondents call their data production-ready—definitely not ready for AI. Here is how data teams add the context and guardrails required to prepare tables for AI agents.\nThe post 7 Steps to AI-Ready Production Tables, From Data Catalog to Evals appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-23T12:00:00+00:00",
+      "score": 2.23,
+      "image": null
+    }
+  ]
+}

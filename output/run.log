@@ -7871,3 +7871,36 @@
 2026-12-23 14:30:56,024  INFO     ────────────────────────────────────────────────────────────
 2026-12-23 14:30:56,024  INFO     Done!  Open: output/index.html
 2026-12-23 14:30:56,024  INFO     Headline: How to Build a Business with AI: From First Idea to a Launched Store
+2026-12-24 14:30:50,954  INFO     ============================================================
+2026-12-24 14:30:50,954  INFO     TECHPULSE Digest — 2026-12-24 14:30 UTC
+2026-12-24 14:30:50,954  INFO     ============================================================
+2026-12-24 14:30:50,954  INFO     Step 1/3 — Crawling feeds…
+2026-12-24 14:30:51,052  INFO       Hacker News                    → 1 significant articles
+2026-12-24 14:30:51,182  INFO       VentureBeat AI                 → 0 significant articles
+2026-12-24 14:30:51,265  INFO       Ars Technica                   → 0 significant articles
+2026-12-24 14:30:51,822  INFO       The Register AI                → 0 significant articles
+2026-12-24 14:30:51,996  INFO       MIT Tech Review                → 0 significant articles
+2026-12-24 14:30:52,207  INFO       Dev.to AI                      → 5 significant articles
+2026-12-24 14:30:52,365  INFO       Dev.to Programming             → 1 significant articles
+2026-12-24 14:30:52,524  INFO       GitHub Blog                    → 0 significant articles
+2026-12-24 14:30:53,383  INFO       Google Research                → 0 significant articles
+2026-12-24 14:30:53,483  INFO       Reddit r/MachineLearning       → 0 significant articles
+2026-12-24 14:30:53,728  INFO       Reddit r/LocalLLaMA            → 0 significant articles
+2026-12-24 14:30:53,940  INFO       InfoQ                          → 3 significant articles
+2026-12-24 14:30:54,074  INFO       Towards Data Science           → 4 significant articles
+2026-12-24 14:30:54,239  INFO       Wired AI                       → 0 significant articles
+2026-12-24 14:30:54,305  INFO       TechCrunch AI                  → 1 significant articles
+2026-12-24 14:30:54,305  INFO     Fetching images for top articles…
+2026-12-24 14:30:54,431  INFO       🖼  I told an AI agent to say "OK". Its first request was 44,798
+2026-12-24 14:30:54,659  INFO       🖼  Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload 
+2026-12-24 14:30:54,844  INFO       🖼  Building a Manifest V3 Chrome Side-Panel AI Video Editor wit
+2026-12-24 14:30:54,940  INFO       🖼  Gamma vs. Decktopus (2026): Best AI Presentation Maker for P
+2026-12-24 14:30:54,940  INFO     Total selected: 15 articles from 15 feeds
+2026-12-24 14:30:54,940  INFO     Selected 15 significant articles
+2026-12-24 14:30:54,940  INFO     Step 2/3 — Generating digest…
+2026-12-24 14:30:55,440  WARNING  Groq summarization failed (Client.__init__() got an unexpected keyword argument 'proxies'), using extractive fallback
+2026-12-24 14:30:55,440  WARNING  GROQ_API_KEY not set — using extractive fallback (no LLM)
+2026-12-24 14:30:55,440  INFO     Step 3/3 — Rendering HTML…
+2026-12-24 14:30:55,441  INFO     ────────────────────────────────────────────────────────────
+2026-12-24 14:30:55,441  INFO     Done!  Open: output/index.html
+2026-12-24 14:30:55,441  INFO     Headline: I told an AI agent to say "OK". Its first request was 44,798 bytes.
