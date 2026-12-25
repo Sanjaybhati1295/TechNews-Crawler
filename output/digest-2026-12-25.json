@@ -1,0 +1,175 @@
+{
+  "digest": {
+    "headline": "AI May Have Solved a 167-Year-Old Mathematical Mystery. But There's a Problem.",
+    "tldr": "Today's digest covers 16 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "AI May Have Solved a 167-Year-Old Mathematical Mystery. But There's a Problem. (Dev.to AI). AstroId - LLM powered AI chatbot with conversational STM (Dev.to AI). AWS AgentFlo Shows What Production AI Agents Actually Need (Dev.to Programming). Cheapest AI Model for JSON Extraction (Oct 2026) (Dev.to Programming). 4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts (Towards Data Science)."
+      }
+    ],
+    "key_takeaway": "Imagine looking at a single straight line on a mathematical graph.\n\nFor 167 years, some of the world's brightest mathematicians tried to prove something about that line. They developed theories, explored complicated equations, and spent generations searching for an answer.\n\nBut nobody could prove it.\n\nThen, in November 2026, a mathematician named Levent Alpöge published something extraordinary.\n\nHe announced that, working with Claude, an artificial intelligence model developed by Anthropic, he believed he had discovered a proof of the Riemann Hypothesis.\n\nThe proof was not an ordinary mathemat"
+  },
+  "articles": [
+    {
+      "id": "690df83f4881",
+      "title": "AI May Have Solved a 167-Year-Old Mathematical Mystery. But There's a Problem.",
+      "url": "https://dev.to/malang_star/ai-may-have-solved-a-167-year-old-mathematical-mystery-but-theres-a-problem-632",
+      "summary": "Imagine looking at a single straight line on a mathematical graph.\n\nFor 167 years, some of the world's brightest mathematicians tried to prove something about that line. They developed theories, explored complicated equations, and spent generations searching for an answer.\n\nBut nobody could prove it.\n\nThen, in November 2026, a mathematician named Levent Alpöge published something extraordinary.\n\nHe announced that, working with Claude, an artificial intelligence model developed by Anthropic, he believed he had discovered a proof of the Riemann Hypothesis.\n\nThe proof was not an ordinary mathemat",
+      "source": "Dev.to AI",
+      "published": "2026-12-25T14:17:14+00:00",
+      "score": 4.39,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh4txf7tblmaj5vnqb4sm.png"
+    },
+    {
+      "id": "acafc0e02825",
+      "title": "AstroId - LLM powered AI chatbot with conversational STM",
+      "url": "https://dev.to/krishna_kulkarni/astroid-llm-powered-ai-chatbot-with-conversational-stm-l84",
+      "summary": "Introducing AstroId — The Genesis of Something New.\n\nAfter months of planning, learning, building, debugging, and countless iterations, I'm excited to introduce AstroId, my first major AI chatbot project, built during my first semester of engineering.\n\nBuilt using:\n\n\nNode.js\nExpress.js\nMongoDB\nEJS, HTML, CSS &amp; JavaScript\nGoogle Gemini API\n\n\nAstroId brings together AI-powered conversations, chat history management, and a custom-designed user interface.\n\nThis project represents much more than just writing code. It's a journey of learning backend development, working with databases, integrati",
+      "source": "Dev.to AI",
+      "published": "2026-12-25T14:20:23+00:00",
+      "score": 4.2,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fytqa7zoej6p9mc6a010o.png"
+    },
+    {
+      "id": "b664a1e946d2",
+      "title": "AWS AgentFlo Shows What Production AI Agents Actually Need",
+      "url": "https://dev.to/echakiri/aws-agentflo-shows-what-production-ai-agents-actually-need-3k22",
+      "summary": "TL;DR • AgentFlo describes a commerce-agent architecture built around recipes, tools, context, memory, channels, policy, and observability—not just a model and a system prompt.[1] • Its most important design choice is the separation of reasoning from tool execution and authorization: Gateway manages integrations and credentials while policy decides which sessions may call which tools.[1] • The lesson for businesses is simple: the hard part is not making an agent answer. It is making the agent act repeatedly, safely, and predictably across real systems. The sections cover What happened, Netics'",
+      "source": "Dev.to Programming",
+      "published": "2026-12-25T14:00:52+00:00",
+      "score": 3.88,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fblog.neticslabs.com%2Fcontent%2Fimages%2F2026%2F08%2Fthumb-agentflo-production-ai-agents-template-a-v5-2026-08-20-2.webp"
+    },
+    {
+      "id": "a62c7dc731cb",
+      "title": "Cheapest AI Model for JSON Extraction (Oct 2026)",
+      "url": "https://dev.to/scorpion4ik26lang/cheapest-ai-model-for-json-extraction-oct-2026-499n",
+      "summary": "I am the founder of PromptUnit. This post first appeared on the PromptUnit blog, where it is kept up to date.\n\nFor simple, flat JSON schemas (under roughly 10 fields, no deep nesting), GPT-6 Luna and Claude Haiku 5.5 are the cheapest capable options at $0.10 per million input tokens and $0.50 per million output tokens, with native schema-constrained generation supported on both. When schemas grow more complex, with conditional fields, deep nesting, or large arrays, a mid-tier model like Claude Sonnet 5.5 ($2.00/$10.00) or GPT-6.1 Sol ($2.00/$10.00) typically pays back its cost in avoided retry",
+      "source": "Dev.to Programming",
+      "published": "2026-12-25T14:00:37+00:00",
+      "score": 3.88,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjo7e22giegx5ny4oigsc.png"
+    },
+    {
+      "id": "b1fe2924be66",
+      "title": "4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts",
+      "url": "https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/",
+      "summary": "Skills as commands, plain files as memory, a graph for cross-file questions, and a shot review page, drawn from 634 lessons and shared on GitHub.\nThe post 4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-25T12:00:00+00:00",
+      "score": 3.77,
+      "image": null
+    },
+    {
+      "id": "0cd74d32e8d4",
+      "title": "How to Score an LLM That Gets Several Tries at Each Task",
+      "url": "https://dev.to/theaicommit/how-to-score-an-llm-that-gets-several-tries-at-each-task-5gca",
+      "summary": "Two models can pass the same share of tasks on the first try and still rank in opposite order once you allow ten tries. The overall success rate cannot tell you which one wins.\n\n\nEngineer's view. This is predicting clean user sessions from the fleet-wide error rate. If failures cluster on a few accounts, 99% to the tenth power is wrong. A model's repeated tries have the same trap. Each task has its own success rate, so score tasks one at a time. Skip it and you ship the wrong model.\n\nTL;DR. Pass@k asks whether any of k tries succeeds, and pass^k asks whether all of them do. Score both task by ",
+      "source": "Dev.to AI",
+      "published": "2026-12-25T14:25:01+00:00",
+      "score": 3.7,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Ftheaicommit.com%2Fog%2F2026-12-18.png"
+    },
+    {
+      "id": "6cdd45fe8b76",
+      "title": "How I pass a PDF from Claude to ChatGPT for a second opinion",
+      "url": "https://dev.to/olshen/how-i-pass-a-pdf-from-claude-to-chatgpt-for-a-second-opinion-3np1",
+      "summary": "I use Claude. My partner uses ChatGPT. Sometimes I want her to take a look at something I’ve been working on. Sometimes I just want a second opinion myself.\n\nThe obvious thing to do is ask Claude for a summary and send it along with the files. There’s something odd about that. I want a second opinion, and the first thing I give the second assistant is the first assistant’s opinion.\n\nNow I pass the question, the original documents and any decisions I’ve already made. I leave out the proposed answer.\n\nHere’s a case you can try with two public PDFs. There’s an easy answer on page 6 of one of them",
+      "source": "Dev.to AI",
+      "published": "2026-12-25T14:18:26+00:00",
+      "score": 3.69,
+      "image": null
+    },
+    {
+      "id": "cc00b626fe80",
+      "title": "My Kharagpur Winter of Code (KWoC) 2026 Open-Source Journey",
+      "url": "https://dev.to/28vishnu/my-kharagpur-winter-of-code-kwoc-2026-open-source-journey-59mh",
+      "summary": "My Kharagpur Winter of Code (KWoC) 2026 Open-Source Journey\n\n\nName: Vishnu Saketh Nanduri\nGitHub: @28vishnu\nInstitute: Gayatri Vidya Parishad College for Degree and PG Courses (Autonomous), Visakhapatnam  \n\n\n\n\n\n  \n  \n  Overview\n\n\nParticipating in Kharagpur Winter of Code (KWoC) 2026, organized by the Kharagpur Open Source Society (KOSS), IIT Kharagpur, was a rewarding hands-on experience in collaborating with maintainers, following repository standards, and shipping clean pull requests. Over the coding period, I contributed to 2 open-source projects and got 4 pull requests merged (+1,085 lines",
+      "source": "Dev.to Programming",
+      "published": "2026-12-25T14:04:08+00:00",
+      "score": 3.68,
+      "image": null
+    },
+    {
+      "id": "0fe1e85b3703",
+      "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+      "summary": "Comments",
+      "source": "Hacker News",
+      "published": "2026-12-25T12:36:02+00:00",
+      "score": 3.6,
+      "image": null
+    },
+    {
+      "id": "ad4b868ff72e",
+      "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
+      "url": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "AWS recently introduced Database Cluster Groups in preview for Aurora MySQL and PostgreSQL, allowing multiple independent database clusters to be managed as a single group. The feature coordinates upgrades, maintenance, telemetry, and backups, including point-in-time recovery across clusters. By Renato Losio",
+      "source": "InfoQ",
+      "published": "2026-12-25T07:09:00+00:00",
+      "score": 3.5,
+      "image": null
+    },
+    {
+      "id": "eddc01e15c38",
+      "title": "Apresentando o ai-automation-toolkit: automação open source em Python, com segurança por padrão",
+      "url": "https://dev.to/sanfranciscocostadamascena/apresentando-o-ai-automation-toolkit-automacao-open-source-em-python-com-seguranca-por-padrao-481c",
+      "summary": "Olá, comunidade! Acabei de abrir o ai-automation-toolkit, um projeto open source (licença MIT) em Python, de propósito geral, para automatizar o que precisar de automação — na internet e na vida real — e ajudar quem precisar.\n\n\n  \n  \n  A ideia\n\n\nMuita automação útil fica presa em scripts soltos, difíceis de reaproveitar e de confiar. Quero construir uma base comum, aberta, em que qualquer programador possa adicionar uma nova automação como uma \"receita\" em um registro aberto, e outras pessoas e empresas possam usar, revisar e melhorar.\n\n\n  \n  \n  O que já tem\n\n\n\n\nRegistro aberto de receitas: qu",
+      "source": "Dev.to AI",
+      "published": "2026-12-25T14:16:51+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "27d24a6e5235",
+      "title": "10 Technical Interview Tips for Computer Science Freshers",
+      "url": "https://dev.to/intques/10-technical-interview-tips-for-computer-science-freshers-51o",
+      "summary": "Your first technical interview can feel unpredictable, but most rounds test the same few things: your fundamentals, how you think through a problem, and how clearly you explain your work. Here are ten tips that help freshers prepare.\n\n\n  \n  \n  1. Revise the fundamentals first\n\n\nData structures, algorithms, OOP, DBMS, operating systems and networking basics come up again and again. Make short notes for each topic and revise them before you start solving hard problems.\n\n\n  \n  \n  2. Think out loud\n\n\nInterviewers want to see your reasoning, not just the final answer. Talk through your approach, th",
+      "source": "Dev.to Programming",
+      "published": "2026-12-25T14:07:10+00:00",
+      "score": 3.48,
+      "image": null
+    },
+    {
+      "id": "48d5fad0bbcb",
+      "title": "NLang 0.13.0: Value Comparison, Containers, and a Fuller Standard Library",
+      "url": "https://dev.to/dliting/nlang-0130-value-comparison-containers-and-a-fuller-standard-library-2c1j",
+      "summary": "NLang 0.13.0 brings five improvements to the language and its libraries: structs and containers now compare by value; const writes immutability into the type, and exceptions carry a cause; classes gain static members, initialized exactly once; arrays collapse into a single type, and reshaping no longer moves elements; the standard library splits into packages by responsibility, and the networking library becomes its own module.\n\nThe first four are language semantics; the last changes how the standard library is organized and touches existing code: import builtins; no longer works, and the conc",
+      "source": "Dev.to Programming",
+      "published": "2026-12-25T14:07:07+00:00",
+      "score": 3.48,
+      "image": null
+    },
+    {
+      "id": "54ae2cccca82",
+      "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+      "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, synthetic task datasets, and evaluation harness. By Sergio De Simone",
+      "source": "InfoQ",
+      "published": "2026-12-24T21:00:00+00:00",
+      "score": 2.93,
+      "image": null
+    },
+    {
+      "id": "e0596cfc35d9",
+      "title": "Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor",
+      "url": "https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Microsoft has released WinApp CLI 0.9.0, the Windows App Development CLI, which remains in public preview. The release adds experimental DevTools, Hot Reload, and render profiling for Microsoft.UI.Reactor, a winapp ask command that searches WinUI samples and Microsoft Learn, AAC audio capture in UI recordings, per-run MSIX versions, and a security fix. By Almir Vuk",
+      "source": "InfoQ",
+      "published": "2026-12-24T09:46:00+00:00",
+      "score": 2.41,
+      "image": null
+    },
+    {
+      "id": "4dc729063e96",
+      "title": "I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%.",
+      "url": "https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/",
+      "summary": "A seed bug, a MuJoCo friction rule, and 4,500 test tries on a laptop show why one RL run can bury a method that actually works.\nThe post I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%. appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-24T12:00:00+00:00",
+      "score": 2.03,
+      "image": null
+    }
+  ]
+}

@@ -7904,3 +7904,37 @@
 2026-12-24 14:30:55,441  INFO     ────────────────────────────────────────────────────────────
 2026-12-24 14:30:55,441  INFO     Done!  Open: output/index.html
 2026-12-24 14:30:55,441  INFO     Headline: I told an AI agent to say "OK". Its first request was 44,798 bytes.
+2026-12-25 14:25:15,218  INFO     ============================================================
+2026-12-25 14:25:15,218  INFO     TECHPULSE Digest — 2026-12-25 14:25 UTC
+2026-12-25 14:25:15,218  INFO     ============================================================
+2026-12-25 14:25:15,218  INFO     Step 1/3 — Crawling feeds…
+2026-12-25 14:25:15,464  INFO       Hacker News                    → 1 significant articles
+2026-12-25 14:25:15,502  INFO       VentureBeat AI                 → 0 significant articles
+2026-12-25 14:25:15,635  INFO       Ars Technica                   → 0 significant articles
+2026-12-25 14:25:16,042  INFO       The Register AI                → 0 significant articles
+2026-12-25 14:25:16,162  INFO       MIT Tech Review                → 0 significant articles
+2026-12-25 14:25:16,240  INFO       Dev.to AI                      → 5 significant articles
+2026-12-25 14:25:16,382  INFO       Dev.to Programming             → 5 significant articles
+2026-12-25 14:25:16,574  INFO       GitHub Blog                    → 0 significant articles
+2026-12-25 14:25:17,335  INFO       Google Research                → 0 significant articles
+2026-12-25 14:25:17,370  INFO       Reddit r/MachineLearning       → 0 significant articles
+2026-12-25 14:25:17,400  INFO       Reddit r/LocalLLaMA            → 0 significant articles
+2026-12-25 14:25:17,919  INFO       InfoQ                          → 3 significant articles
+2026-12-25 14:25:18,070  INFO       Towards Data Science           → 2 significant articles
+2026-12-25 14:25:18,279  INFO       Wired AI                       → 0 significant articles
+2026-12-25 14:25:18,352  INFO       TechCrunch AI                  → 0 significant articles
+2026-12-25 14:25:18,352  INFO     Fetching images for top articles…
+2026-12-25 14:25:18,398  INFO       🖼  AI May Have Solved a 167-Year-Old Mathematical Mystery. But 
+2026-12-25 14:25:18,441  INFO       🖼  AstroId - LLM powered AI chatbot with conversational STM
+2026-12-25 14:25:18,476  INFO       🖼  AWS AgentFlo Shows What Production AI Agents Actually Need
+2026-12-25 14:25:18,539  INFO       🖼  Cheapest AI Model for JSON Extraction (Oct 2026)
+2026-12-25 14:25:18,614  INFO       🖼  How to Score an LLM That Gets Several Tries at Each Task
+2026-12-25 14:25:18,614  INFO     Total selected: 16 articles from 15 feeds
+2026-12-25 14:25:18,614  INFO     Selected 16 significant articles
+2026-12-25 14:25:18,614  INFO     Step 2/3 — Generating digest…
+2026-12-25 14:25:18,894  WARNING  Groq summarization failed (Client.__init__() got an unexpected keyword argument 'proxies'), using extractive fallback
+2026-12-25 14:25:18,894  WARNING  GROQ_API_KEY not set — using extractive fallback (no LLM)
+2026-12-25 14:25:18,894  INFO     Step 3/3 — Rendering HTML…
+2026-12-25 14:25:18,895  INFO     ────────────────────────────────────────────────────────────
+2026-12-25 14:25:18,895  INFO     Done!  Open: output/index.html
+2026-12-25 14:25:18,895  INFO     Headline: AI May Have Solved a 167-Year-Old Mathematical Mystery. But There's a Problem.
