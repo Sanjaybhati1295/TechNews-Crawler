@@ -1,0 +1,129 @@
+{
+  "digest": {
+    "headline": "1,226 Articles In, Ling-3.3-flash Is 560B Under MIT — and Its 566.7 GB of Weights Need 8 GPUs",
+    "tldr": "Today's digest covers 11 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "1,226 Articles In, Ling-3.3-flash Is 560B Under MIT — and Its 566.7 GB of Weights Need 8 GPUs (Dev.to Programming). AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes (InfoQ). How to Merge Two Fine-Tunes of the Same LLM Into One Model (Dev.to AI). Should You Cancel Anthropic Max Subscription to Cut AI API Costs (Dev.to Programming). Global SaaS AI Workflow & Calculator Hub (Dev.to AI)."
+      },
+      {
+        "title": "Other Tech",
+        "body": "0.12x in the Title, 0.18 in the Body: Multiplier Pricing Can't Be Audited (Dev.to AI)."
+      }
+    ],
+    "key_takeaway": "566.7 GB is the number to start with tonight: that is the size of the official FP8 checkpoint for Ling-3.3-flash, the model Ant Group's inclusionAI team open-sourced today under the MIT license. The license could hardly be more open. The download could hardly be less casual.\n\n\n  \n  \n  What was released on December 26\n\n\nAnt Group announced the release this morning (Business Wire, December 26), and the weights have been on Hugging Face since December 24. Ling-3.3-flash is a native multimodal mixture-of-experts model: 560 billion parameters in total, 25 billion active per token, a 1M-token contex"
+  },
+  "articles": [
+    {
+      "id": "573d75fcf27b",
+      "title": "1,226 Articles In, Ling-3.3-flash Is 560B Under MIT — and Its 566.7 GB of Weights Need 8 GPUs",
+      "url": "https://dev.to/tomoyacreater/1226-articles-in-ling-33-flash-is-560b-under-mit-and-its-5667-gb-of-weights-need-8-gpus-2jbi",
+      "summary": "566.7 GB is the number to start with tonight: that is the size of the official FP8 checkpoint for Ling-3.3-flash, the model Ant Group's inclusionAI team open-sourced today under the MIT license. The license could hardly be more open. The download could hardly be less casual.\n\n\n  \n  \n  What was released on December 26\n\n\nAnt Group announced the release this morning (Business Wire, December 26), and the weights have been on Hugging Face since December 24. Ling-3.3-flash is a native multimodal mixture-of-experts model: 560 billion parameters in total, 25 billion active per token, a 1M-token contex",
+      "source": "Dev.to Programming",
+      "published": "2026-12-26T13:19:44+00:00",
+      "score": 4.37,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F356204079%2Frectangle_large_type_2_a91fc80a0e46ebd831edb8a11a5607ed.png"
+    },
+    {
+      "id": "e6dd702d8567",
+      "title": "AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes",
+      "url": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "AWS has introduced two new features for Amazon EBS: Adaptive Volumes (gp3a and io2a), which charge based on the actual data stored rather than provisioned capacity, reducing storage costs for underutilized volumes. Multi-AZ volumes synchronously replicate data across two Availability Zones, providing zero data loss in the event of a failover. By Renato Losio",
+      "source": "InfoQ",
+      "published": "2026-12-26T05:09:00+00:00",
+      "score": 4.21,
+      "image": "https://res.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/en/headerimage/generatedHeaderImage-1797174792261.jpg"
+    },
+    {
+      "id": "3198d08f7589",
+      "title": "How to Merge Two Fine-Tunes of the Same LLM Into One Model",
+      "url": "https://dev.to/theaicommit/how-to-merge-two-fine-tunes-of-the-same-llm-into-one-model-4n7",
+      "summary": "You can combine two fine-tuned copies of one model by adding up what each one changed. Which changes you keep decides whether both skills survive.\n\n\nEngineer's view. This is a three-way git merge. The base model is the merge base, and each fine-tune's change to the weights is a branch's diff. Diffs to different weights combine cleanly. Diffs to the same weight collide. Unlike git, a weight merge never raises a conflict, so a bad one ships silently.\n\nTL;DR. Two fine-tunes of the same base model can be merged by combining what each changed, with no new training. Keep each one's large changes, dr",
+      "source": "Dev.to AI",
+      "published": "2026-12-26T13:47:50+00:00",
+      "score": 3.69,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Ftheaicommit.com%2Fog%2F2026-12-19.png"
+    },
+    {
+      "id": "7fbd38614079",
+      "title": "Should You Cancel Anthropic Max Subscription to Cut AI API Costs",
+      "url": "https://dev.to/guang_diyuzhi_74b0fec2c09/should-you-cancel-anthropic-max-subscription-to-cut-ai-api-costs-4m9b",
+      "summary": "Yes, you should cancel your Anthropic Max subscription if your SaaS usage has outgrown flat-rate caps and pay-per-token API pricing is cheaper. A recent Hacker News thread sparked by the trending post \"I'm canceling my Anthropic Max subscription\" perfectly captures a growing realization among indie SaaS founders: flat-rate consumption plans are fantastic for predictable personal use, but they become a costly bottleneck when building a scalable product. Before you pull the plug, you need to accurately compare the flat-rate limits against raw pay-per-token API economics to see if the switch actu",
+      "source": "Dev.to Programming",
+      "published": "2026-12-26T13:22:01+00:00",
+      "score": 3.67,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fq64eznjuyuhmtiz7rv8j.png"
+    },
+    {
+      "id": "4addddc15552",
+      "title": "Global SaaS AI Workflow & Calculator Hub",
+      "url": "https://dev.to/xmclrejdpsgw/global-saas-ai-workflow-calculator-hub-2i5a",
+      "summary": "Global SaaS AI Workflow &amp; Calculator Hub — built for solo creators &amp; 24/7 automation.\n\n\n  \n  \n  Try the Live Tool\n\n\n\nLaunch Global SaaS AI Workflow &amp; Calculator Hub\n\n\nOriginally published at https://global-saas-hub.pages.dev.",
+      "source": "Dev.to AI",
+      "published": "2026-12-26T13:41:05+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "523020d661f0",
+      "title": "0.12x in the Title, 0.18 in the Body: Multiplier Pricing Can't Be Audited",
+      "url": "https://dev.to/zhuanxyz/012x-in-the-title-018-in-the-body-multiplier-pricing-cant-be-audited-3kea",
+      "summary": "There is a whole genre of API relay pricing that never states a price.\n\nInstead of dollars per million tokens, you get a multiplier: 0.12x. 0.06x. 0.25 for the \"stable\" group, 1.4 for the premium one, 0.001 on weekends for a special zone. The thread title says one number. Scroll into the body and an edit from two weeks ago quietly says another — the promotion ended, it's 0.18 now. The title, of course, still says 0.12x, because the title is what brings people in.\n\nI watched a version of this play out this week in a large developer community. Two relay promo threads sat near the top of the fron",
+      "source": "Dev.to AI",
+      "published": "2026-12-26T13:40:05+00:00",
+      "score": 3.49,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhq8hh844icjegn5tp73n.png"
+    },
+    {
+      "id": "dd8b07d5cc59",
+      "title": "Teaching Claude My Dashboard Style With One Reusable Skill",
+      "url": "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/",
+      "summary": "How you can build a skill in Claude to set up a consistent design for all your dashboards\nThe post Teaching Claude My Dashboard Style With One Reusable Skill appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-26T11:09:00+00:00",
+      "score": 3.35,
+      "image": null
+    },
+    {
+      "id": "a8120882957d",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-25T23:25:29+00:00",
+      "score": 3.3,
+      "image": null
+    },
+    {
+      "id": "4c240012d94f",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "summary": "Comments",
+      "source": "Hacker News",
+      "published": "2026-12-26T06:21:09+00:00",
+      "score": 3.28,
+      "image": null
+    },
+    {
+      "id": "b1fe2924be66",
+      "title": "4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts",
+      "url": "https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/",
+      "summary": "Skills as commands, plain files as memory, a graph for cross-file questions, and a shot review page, drawn from 634 lessons and shared on GitHub.\nThe post 4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-25T12:00:00+00:00",
+      "score": 2.46,
+      "image": null
+    },
+    {
+      "id": "ad4b868ff72e",
+      "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
+      "url": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "AWS recently introduced Database Cluster Groups in preview for Aurora MySQL and PostgreSQL, allowing multiple independent database clusters to be managed as a single group. The feature coordinates upgrades, maintenance, telemetry, and backups, including point-in-time recovery across clusters. By Renato Losio",
+      "source": "InfoQ",
+      "published": "2026-12-25T07:09:00+00:00",
+      "score": 2.19,
+      "image": null
+    }
+  ]
+}
