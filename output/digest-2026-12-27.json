@@ -1,0 +1,105 @@
+{
+  "digest": {
+    "headline": "What Tech Leaders Expect From AI in 2027",
+    "tldr": "Today's digest covers 9 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "What Tech Leaders Expect From AI in 2027 (Dev.to AI). I simulated payment holds for AI agents. Turns out buyers can cheat, too. (Dev.to AI). What our MCP server receives when a coding agent finishes a task (Dev.to AI). Best Local LLM for 16GB VRAM (and 8GB): 2026 Picks That Actually Fit (Dev.to AI). How I Accidentally Burned 33M Tokens in One AI Coding Session (And the 2 Rules I Added After) (Dev.to Programming)."
+      }
+    ],
+    "key_takeaway": "NVIDIA CEO Jensen Huang calls AI data centers \"AI factories\" that make intelligence, and he expects AI agents to talk to each other across companies, cars, robots and buildings. That's one of several views collected in the 125x.app roundup of AI predictions for 2027, which was updated in December 2026.\n\nMicrosoft CEO Satya Nadella thinks people will work with AI agents much like they work with coworkers. He says it will matter a lot that companies can check what those agents did and see how they did it, and he expects AI companies to compete hard on price and value. Amazon CEO Andy Jassy says "
+  },
+  "articles": [
+    {
+      "id": "f76495e4bd7d",
+      "title": "What Tech Leaders Expect From AI in 2027",
+      "url": "https://dev.to/blakelabs/what-tech-leaders-expect-from-ai-in-2027-3glb",
+      "summary": "NVIDIA CEO Jensen Huang calls AI data centers \"AI factories\" that make intelligence, and he expects AI agents to talk to each other across companies, cars, robots and buildings. That's one of several views collected in the 125x.app roundup of AI predictions for 2027, which was updated in December 2026.\n\nMicrosoft CEO Satya Nadella thinks people will work with AI agents much like they work with coworkers. He says it will matter a lot that companies can check what those agents did and see how they did it, and he expects AI companies to compete hard on price and value. Amazon CEO Andy Jassy says ",
+      "source": "Dev.to AI",
+      "published": "2026-12-27T14:00:43+00:00",
+      "score": 3.89,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fulz8z9xxpeozjuhbc0pj.png"
+    },
+    {
+      "id": "ffeb237075fb",
+      "title": "I simulated payment holds for AI agents. Turns out buyers can cheat, too.",
+      "url": "https://dev.to/agent402dev/i-simulated-payment-holds-for-ai-agents-turns-out-buyers-can-cheat-too-2efb",
+      "summary": "This project is about two problems in transactions between AI agents: whether they can be trusted, and whether they actually get completed. I expect the kinds of problems we see in real-world trade to keep coming up between AI agents too. I started this project to reduce that bottleneck as much as possible.\n\nTo show what I mean, here's a one-minute story about an AI that goes shopping with $100. The first time, it pays up front and the shop disappears. The second time, it puts the money on hold first.\n\nSend the AI on an errand (scripted, pretend money, no sign-up)\n\nA story can end however I li",
+      "source": "Dev.to AI",
+      "published": "2026-12-27T14:00:50+00:00",
+      "score": 3.69,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fb56mcdyftn9o4pk9dan6.png"
+    },
+    {
+      "id": "361992b1897c",
+      "title": "What our MCP server receives when a coding agent finishes a task",
+      "url": "https://dev.to/atomicreps/what-our-mcp-server-receives-when-a-coding-agent-finishes-a-task-3jhg",
+      "summary": "A coding agent finishes a task, the tests pass, and the engineer who asked for the change has to own code they did not type. This build log shows the hook we added to that moment: the exact MCP call an agent sends to Atomic Reps when it finishes, and the question that comes back. By the end you will know the request shape, the response shape, and the rules the server applies before it answers.\n\n\n  \n  \n  The task: a tooltip that jumped on first paint\n\n\nThe example is a real kind of bug. A React tooltip measured its own height in a useEffect and then moved itself above the button. On slow machin",
+      "source": "Dev.to AI",
+      "published": "2026-12-27T14:00:14+00:00",
+      "score": 3.69,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhsiu5om76j5k3f0ui19t.png"
+    },
+    {
+      "id": "e52ddf71af32",
+      "title": "Best Local LLM for 16GB VRAM (and 8GB): 2026 Picks That Actually Fit",
+      "url": "https://dev.to/llms_query/best-local-llm-for-16gb-vram-and-8gb-2026-picks-that-actually-fit-pk",
+      "summary": "The best local LLM for 16GB VRAM in December 2026 is Gemma 4 12B for everyday chat, writing and image questions, gpt-oss-20b when you want a reasoning model with tool calling, and Gemma 4 26B A4B if you want the most capable model that still squeezes onto the card. On an 8GB GPU, start with Qwen3.5-9B at 4-bit. All of these are Apache 2.0, and each one’s real 4-bit GGUF file leaves room for a useful context window, which is where most “it fits” lists go wrong.\n\nLast updated: 17 December 2026. This guide covers general use (chat, writing, reasoning, document Q&amp;A and light coding) on 16GB an",
+      "source": "Dev.to AI",
+      "published": "2026-12-27T14:00:00+00:00",
+      "score": 3.69,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4l0e8aoilguxt7sb0hd7.png"
+    },
+    {
+      "id": "0061c3478867",
+      "title": "How I Accidentally Burned 33M Tokens in One AI Coding Session (And the 2 Rules I Added After)",
+      "url": "https://dev.to/darian_lee/how-i-accidentally-burned-33m-tokens-in-one-ai-coding-session-and-the-2-rules-i-added-after-3c75",
+      "summary": "Yesterday I checked my daily AI coding usage log and stared at a single session that had eaten 33 million tokens.\n\nThe worst part is that I was not building a massive distributed system or training anything. I had just made one lazy habit mistake that is painfully easy to fall into when working with coding agents all day.\n\n\n  \n  \n  What actually happened\n\n\nThe session started as a normal data-cleanup task. For the first 10 turns, the agent helped me parse and clean around 5,400 rows of messy spreadsheet data, run HTTP checks, and filter out noise. That part went smoothly, except by turn 10 the",
+      "source": "Dev.to Programming",
+      "published": "2026-12-27T13:50:53+00:00",
+      "score": 3.69,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fb9alee6x9lh2l1m8uldw.png"
+    },
+    {
+      "id": "3ade5c8d6b9e",
+      "title": "Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox",
+      "url": "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/",
+      "summary": "A practical comparison of three open-source detectors and a local LLM, based on 79 emails to a made-up customer support inbox. And why the polite attacks are the ones that get through.\nThe post Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-27T12:24:00+00:00",
+      "score": 3.6,
+      "image": null
+    },
+    {
+      "id": "a2c63a5590a1",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-26T18:25:12+00:00",
+      "score": 3.11,
+      "image": null
+    },
+    {
+      "id": "e6dd702d8567",
+      "title": "AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes",
+      "url": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "AWS has introduced two new features for Amazon EBS: Adaptive Volumes (gp3a and io2a), which charge based on the actual data stored rather than provisioned capacity, reducing storage costs for underutilized volumes. Multi-AZ volumes synchronously replicate data across two Availability Zones, providing zero data loss in the event of a failover. By Renato Losio",
+      "source": "InfoQ",
+      "published": "2026-12-26T05:09:00+00:00",
+      "score": 2.87,
+      "image": null
+    },
+    {
+      "id": "dd8b07d5cc59",
+      "title": "Teaching Claude My Dashboard Style With One Reusable Skill",
+      "url": "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/",
+      "summary": "How you can build a skill in Claude to set up a consistent design for all your dashboards\nThe post Teaching Claude My Dashboard Style With One Reusable Skill appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-26T11:09:00+00:00",
+      "score": 2.0,
+      "image": null
+    }
+  ]
+}

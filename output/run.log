@@ -7972,3 +7972,37 @@
 2026-12-26 13:53:27,048  INFO     ────────────────────────────────────────────────────────────
 2026-12-26 13:53:27,048  INFO     Done!  Open: output/index.html
 2026-12-26 13:53:27,048  INFO     Headline: 1,226 Articles In, Ling-3.3-flash Is 560B Under MIT — and Its 566.7 GB of Weights Need 8 GPUs
+2026-12-27 14:06:42,213  INFO     ============================================================
+2026-12-27 14:06:42,213  INFO     TECHPULSE Digest — 2026-12-27 14:06 UTC
+2026-12-27 14:06:42,213  INFO     ============================================================
+2026-12-27 14:06:42,213  INFO     Step 1/3 — Crawling feeds…
+2026-12-27 14:06:42,394  INFO       Hacker News                    → 0 significant articles
+2026-12-27 14:06:42,507  INFO       VentureBeat AI                 → 0 significant articles
+2026-12-27 14:06:42,655  INFO       Ars Technica                   → 0 significant articles
+2026-12-27 14:06:43,193  INFO       The Register AI                → 0 significant articles
+2026-12-27 14:06:43,353  INFO       MIT Tech Review                → 0 significant articles
+2026-12-27 14:06:43,534  INFO       Dev.to AI                      → 4 significant articles
+2026-12-27 14:06:43,726  INFO       Dev.to Programming             → 1 significant articles
+2026-12-27 14:06:44,047  INFO       GitHub Blog                    → 0 significant articles
+2026-12-27 14:06:44,803  INFO       Google Research                → 0 significant articles
+2026-12-27 14:06:44,940  INFO       Reddit r/MachineLearning       → 0 significant articles
+2026-12-27 14:06:45,041  INFO       Reddit r/LocalLLaMA            → 0 significant articles
+2026-12-27 14:06:45,432  INFO       InfoQ                          → 1 significant articles
+2026-12-27 14:06:45,630  INFO       Towards Data Science           → 2 significant articles
+2026-12-27 14:06:45,764  INFO       Wired AI                       → 0 significant articles
+2026-12-27 14:06:45,834  INFO       TechCrunch AI                  → 1 significant articles
+2026-12-27 14:06:45,834  INFO     Fetching images for top articles…
+2026-12-27 14:06:45,917  INFO       🖼  What Tech Leaders Expect From AI in 2027
+2026-12-27 14:06:46,008  INFO       🖼  I simulated payment holds for AI agents. Turns out buyers ca
+2026-12-27 14:06:46,120  INFO       🖼  What our MCP server receives when a coding agent finishes a 
+2026-12-27 14:06:46,258  INFO       🖼  Best Local LLM for 16GB VRAM (and 8GB): 2026 Picks That Actu
+2026-12-27 14:06:46,332  INFO       🖼  How I Accidentally Burned 33M Tokens in One AI Coding Sessio
+2026-12-27 14:06:46,376  INFO     Total selected: 9 articles from 15 feeds
+2026-12-27 14:06:46,376  INFO     Selected 9 significant articles
+2026-12-27 14:06:46,376  INFO     Step 2/3 — Generating digest…
+2026-12-27 14:06:46,660  WARNING  Groq summarization failed (Client.__init__() got an unexpected keyword argument 'proxies'), using extractive fallback
+2026-12-27 14:06:46,660  WARNING  GROQ_API_KEY not set — using extractive fallback (no LLM)
+2026-12-27 14:06:46,660  INFO     Step 3/3 — Rendering HTML…
+2026-12-27 14:06:46,661  INFO     ────────────────────────────────────────────────────────────
+2026-12-27 14:06:46,661  INFO     Done!  Open: output/index.html
+2026-12-27 14:06:46,661  INFO     Headline: What Tech Leaders Expect From AI in 2027
