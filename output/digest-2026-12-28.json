@@ -1,0 +1,175 @@
+{
+  "digest": {
+    "headline": "We let AI agents migrate our database. Here is how we checked their work",
+    "tldr": "Today's digest covers 16 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "We let AI agents migrate our database. Here is how we checked their work (Dev.to AI). What Each Adobe Header Column Promises, And How One Script Honors That Contract (Dev.to AI). Atomic credit holds for streaming LLMs and AI agents (Dev.to AI). OpenAI ML Debugging: Can a Falling Loss Hide a Broken GPT? (Dev.to Programming). Zero-Dependency Python Guardrails: Deterministic LLM Truthfulness & Thai PDPA PII Redaction in CI (Dev.to AI)."
+      }
+    ],
+    "key_takeaway": "AI coding agents (LLMs) are inherently probabilistic. Their most dangerous bugs aren't the ones that break the build, but the ones that compile successfully while silently altering system behaviour in production.\n\nThe real challenge isn't context limitations or prompt engineering. It's finding a way to achieve deterministic, verifiable, and provable outcomes on top of inherently non-deterministic intelligence.\n\nWe had to plan for that when we moved a live .NET 10 application from Gel (formerly EdgeDB) to PostgreSQL. In December 2025, Gel announced that the company was shutting down and that it"
+  },
+  "articles": [
+    {
+      "id": "207be13b651b",
+      "title": "We let AI agents migrate our database. Here is how we checked their work",
+      "url": "https://dev.to/ebrahimsamir102/we-let-ai-agents-migrate-our-database-here-is-how-we-checked-their-work-173b",
+      "summary": "AI coding agents (LLMs) are inherently probabilistic. Their most dangerous bugs aren't the ones that break the build, but the ones that compile successfully while silently altering system behaviour in production.\n\nThe real challenge isn't context limitations or prompt engineering. It's finding a way to achieve deterministic, verifiable, and provable outcomes on top of inherently non-deterministic intelligence.\n\nWe had to plan for that when we moved a live .NET 10 application from Gel (formerly EdgeDB) to PostgreSQL. In December 2025, Gel announced that the company was shutting down and that it",
+      "source": "Dev.to AI",
+      "published": "2026-12-28T17:19:19+00:00",
+      "score": 4.2,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F57zce6gxc33q0c1ekkod.png"
+    },
+    {
+      "id": "189f390d615f",
+      "title": "What Each Adobe Header Column Promises, And How One Script Honors That Contract",
+      "url": "https://dev.to/revanzart/what-each-adobe-header-column-promises-and-how-one-script-honors-that-contract-4lb7",
+      "summary": "First Adobe batch fail. Metadata CSV wrong. Rejection email instant. Header column mismatch. Not art problem. Contract problem.\n\nPlatform says: \"We expect X columns in Y order.\" I gave Z. Machine does not negotiate.\n\nAfter 1,860 assets, 1,077 ready or submitted, first paid sale $2.80, rules clear. Adobe header is a promise. Script must honor exactly.\n\n\n  \n  \n  The Five-Column Contract\n\n\nAdobe CSV header. Five columns. Fixed order.\n\nFilename,Title,Keywords,Category,Releases\n\nThat order. Not alphabetical. Not \"what makes sense\". That exact sequence.\n\nWrong header = instant reject. Before any hum",
+      "source": "Dev.to AI",
+      "published": "2026-12-28T17:22:15+00:00",
+      "score": 4.1,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Frevanzart-shop.revanzart.workers.dev%2Fpins%2Fmkt-digital-asset-factory-r0.png"
+    },
+    {
+      "id": "2806fba7f671",
+      "title": "Atomic credit holds for streaming LLMs and AI agents",
+      "url": "https://dev.to/jstadeusiak/atomic-credit-holds-for-streaming-llms-and-ai-agents-2f8l",
+      "summary": "Checking a user's credit balance before starting an LLM stream and deducting the cost inside onFinish looks fine in local tests. Under concurrency it breaks immediately: ten parallel generations against a $5 wallet all read $5 available, run for 10 to 90 seconds, and drive the account negative.\n\nThe fix is a two-phase atomic hold:\n\n\n\nReserve upfront (reserve): isolate the worst-case charge from available balance before calling the model provider. Set overage_behavior: \"cap_or_reject\" on prepaid wallets and attach a TTL (on_timeout: \"release\").\n\nSettle exact cost (finalize): once the stream com",
+      "source": "Dev.to AI",
+      "published": "2026-12-28T17:18:38+00:00",
+      "score": 4.1,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fziq03oif6jn7qnc7j76h.png"
+    },
+    {
+      "id": "fc4563d5c217",
+      "title": "OpenAI ML Debugging: Can a Falling Loss Hide a Broken GPT?",
+      "url": "https://dev.to/prachub/openai-ml-debugging-can-a-falling-loss-hide-a-broken-gpt-1do1",
+      "summary": "Yes. A small GPT can drive training loss down by learning to copy the current token if the loss scores position t against token t. Check a four-token example with hand-built logits first, then verify that cached decoding reproduces the logits from a full forward pass. Those tests catch different failures, even if the training curve looks healthy.\n\nLast updated: 2026-12-13\n\nA November 2026 OpenAI software engineer report on PracHub, posted December 10, describes a 60-minute screen with two tasks: debug a small Transformer and then add KV-cache decoding through a provided interface. This was one",
+      "source": "Dev.to Programming",
+      "published": "2026-12-28T17:00:00+00:00",
+      "score": 4.08,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fic9fac0ked4hjwrvbw4g.png"
+    },
+    {
+      "id": "123f3c55be2e",
+      "title": "Zero-Dependency Python Guardrails: Deterministic LLM Truthfulness & Thai PDPA PII Redaction in CI",
+      "url": "https://dev.to/holyboom_81/zero-dependency-python-guardrails-deterministic-llm-truthfulness-thai-pdpa-pii-redaction-in-ci-2ka9",
+      "summary": "In regulated banking, insurance, fintech, and enterprise operations, probabilistic \"LLM-as-a-judge\" scoring alone cannot guarantee that forbidden financial promises stay blocked or that Thai personal identifiers stay masked under Thailand's Personal Data Protection Act (PDPA). LLM judges remain useful for tone and semantic rubrics, but they are non-deterministic and introduce network latency and API cost inside CI pipelines.\n\nholyboom/ai-eval-guardrails-starter (MIT License, Python 3.9+ stdlib) provides a zero-dependency Python 3.9+ standard-library baseline layer that runs deterministically o",
+      "source": "Dev.to AI",
+      "published": "2026-12-28T17:15:50+00:00",
+      "score": 3.99,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl61dltvaxq4hdtj7u8j5.png"
+    },
+    {
+      "id": "e061f0d1aea1",
+      "title": "Check the Unprovable: AI and the Lean Theorem Prover Are Transforming Critical Code Verification",
+      "url": "https://www.infoq.com/news/2026/12/lean-code-verification/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Levent Alpöge reports using Anthropic's Claude to produce a Lean-verified proof of the Riemann Hypothesis and its generalised form, and released only the machine-checkable formalisation. The case shows how formal verification can check complex AI-assisted work, as in AWS's Cedar. Verification confirms logical validity, not intent or maintainability. By Olimpiu Pop",
+      "source": "InfoQ",
+      "published": "2026-12-28T06:06:00+00:00",
+      "score": 3.97,
+      "image": "https://res.infoq.com/news/2026/12/lean-code-verification/en/headerimage/headerLean-1798420979896.jpg"
+    },
+    {
+      "id": "bf76d79cca43",
+      "title": "Extraction Models vs. Cheap LLMs: What You Get for the Lower Price",
+      "url": "https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/",
+      "summary": "I tested GPT-6 Luna, Claude Haiku 5.5, Mistral 5 Nano and ten other models on extracting structured data from documents.\nThe post Extraction Models vs. Cheap LLMs: What You Get for the Lower Price appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-28T14:36:00+00:00",
+      "score": 3.95,
+      "image": null
+    },
+    {
+      "id": "f02b72afedb9",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro…\nThe post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog.",
+      "source": "GitHub Blog",
+      "published": "2026-12-28T16:00:00+00:00",
+      "score": 3.72,
+      "image": null
+    },
+    {
+      "id": "f3ebb98f254d",
+      "title": "Zero-Trust Governance for AI Coding Agents in Pure Go: Per-Agent RBAC, PreToolUse Hook Hardening, and Tamper-Evident SHA-256 Audit Logs",
+      "url": "https://dev.to/rodrigodosanjosoliveira/zero-trust-governance-for-ai-coding-agents-in-pure-go-per-agent-rbac-pretooluse-hook-hardening-1egg",
+      "summary": "When you run a single AI coding assistant in a side project, telling it \"please do not edit tests while implementing\" or \"only touch files under docs/\" feels good enough.\n\nWhen you run a multi-agent engineering pipeline at scale—where test-writer, dev-implementation, code-reviewer, and docs-update operate autonomously across long context windows—prompt discipline fails silently and predictably. An implementation agent tweaks an inconvenient assertion in *_test.go to make a build green. A documentation agent drifts into internal/. A tool invocation passes a mixed-case path on macOS (INTERNAL/au",
+      "source": "Dev.to AI",
+      "published": "2026-12-28T17:17:31+00:00",
+      "score": 3.69,
+      "image": null
+    },
+    {
+      "id": "39f3545a2f02",
+      "title": "One line in the prompt cut my CPU agent's output by 47%: still 8 of 8 correct, 31% faster",
+      "url": "https://dev.to/thomasmetz/one-line-in-the-prompt-cut-my-cpu-agents-output-by-47-still-8-of-8-correct-31-faster-1c5k",
+      "summary": "Last week I ran the same 8 data questions against the same model twice: once with the model served next to the sandbox, once with the model running on the sandbox's own CPU. Both got 8 of 8 right. The CPU run took 217.3 seconds for the questions, the other one 5.8 seconds. (the original post)\n\nIn the comments, Frank Chu looked at the numbers more closely than I had. His point: once llama.cpp has cached the roughly 2,200-token smolagents prompt, each later request only adds 70 to 190 new prompt tokens. So the CPU run is bound by output, at about 8 tokens per second. That is why the first questi",
+      "source": "Dev.to AI",
+      "published": "2026-12-28T17:15:28+00:00",
+      "score": 3.69,
+      "image": null
+    },
+    {
+      "id": "4432d09b1c47",
+      "title": "We're Burning Compute to Guard unlocked doors",
+      "url": "https://dev.to/ar9avg/were-burning-compute-to-guard-unlocked-doors-4phf",
+      "summary": "Few thoughts on why fixing the lock is better than guarding a broken one\n\nIn 1903, two brothers got their plane off some sand in North Carolina. Eight years later, an Italian pilot flew over Libya and dropped grenades out of his plane\n\nGuns went similarly. Some new technology shows up, and whoever gets it first goes looking for shortcuts\n\nSo what about AI?\n\nI wake up every day to news of another company hit by some cyberattack. Attackers have AI agents now, which hack within seconds. Human hackers would have needed days\n\nOne of these tools is called ARTEX. Some security engineer built it for t",
+      "source": "Dev.to Programming",
+      "published": "2026-12-28T17:06:19+00:00",
+      "score": 3.68,
+      "image": null
+    },
+    {
+      "id": "72638b30e0d0",
+      "title": "One \"Equals\" Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117",
+      "url": "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/",
+      "summary": "All 143 tied scores went to Document.md, so failing a 5.0 cuts its pass rate by 23.5 points while the ChatGPT-named file holds at 25%.\nThe post One &quot;Equals&quot; Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117 appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-28T12:00:00+00:00",
+      "score": 3.6,
+      "image": null
+    },
+    {
+      "id": "b5ded3646b57",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "summary": "Comments",
+      "source": "Hacker News",
+      "published": "2026-12-28T12:36:17+00:00",
+      "score": 3.43,
+      "image": null
+    },
+    {
+      "id": "f1a3831a5d2c",
+      "title": "Podcast: Java Trends Report 2026 - Discussing Insights with Holly Cummins",
+      "url": "https://www.infoq.com/podcasts/java-trends-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "In this episode, Holly Cummins, Senior Technical Staff Member at IBM, sat down with podcast host Michael Redlich to discuss the key trends in the Java ecosystem for 2026. Topics discussed included the release of Quarkus 4.0, the impact of AI in software development and IT jobs, post-quantum cryptography, Java startup performance, and the evolution of the Java community. By Holly Cummins",
+      "source": "InfoQ",
+      "published": "2026-12-28T11:00:00+00:00",
+      "score": 3.35,
+      "image": null
+    },
+    {
+      "id": "5f0c0c4d590e",
+      "title": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
+      "url": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Google has expanded the Android CLI and the Android skills repository to enhance AI-assisted Android development across the whole development lifecycle, from UI implementation and testing to debugging, performance analysis, security, and Google Play compliance. By Sergio De Simone",
+      "source": "InfoQ",
+      "published": "2026-12-27T19:00:00+00:00",
+      "score": 2.46,
+      "image": null
+    },
+    {
+      "id": "3ade5c8d6b9e",
+      "title": "Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox",
+      "url": "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/",
+      "summary": "A practical comparison of three open-source detectors and a local LLM, based on 79 emails to a made-up customer support inbox. And why the polite attacks are the ones that get through.\nThe post Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-27T12:24:00+00:00",
+      "score": 2.09,
+      "image": null
+    }
+  ]
+}

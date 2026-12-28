@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tech Digest — Monday, December 28, 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink:      #1a1a1a;
+      --ink2:     #444;
+      --ink3:     #888;
+      --rule:     #d8d0c4;
+      --bg:       #faf8f4;
+      --accent:   #c0392b;
+      --surface:  #f2ede6;
+      --serif:    'Source Serif 4', Georgia, serif;
+      --display:  'Playfair Display', Georgia, serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--serif);
+      font-weight: 300;
+      line-height: 1.75;
+    }
+
+    /* ── Masthead ── */
+    .masthead {
+      border-bottom: 3px double var(--ink);
+      padding: 2.5rem 0 1.5rem;
+      text-align: center;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .masthead-label {
+      font-family: var(--serif);
+      font-size: 0.7rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      margin-bottom: 0.6rem;
+    }
+    .masthead-title {
+      font-family: var(--display);
+      font-size: clamp(2.4rem, 6vw, 4rem);
+      font-weight: 900;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+    .masthead-title em {
+      color: var(--accent);
+      font-style: normal;
+    }
+    .masthead-date {
+      margin-top: 0.9rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink3);
+    }
+
+    /* ── Layout ── */
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 1.5rem 4rem;
+    }
+
+    /* ── TLDR Banner ── */
+    .tldr {
+      border-left: 4px solid var(--accent);
+      background: var(--surface);
+      padding: 1.2rem 1.5rem;
+      margin: 2.5rem 0 2rem;
+      font-size: 1.05rem;
+      font-style: italic;
+      color: var(--ink2);
+    }
+    .tldr strong {
+      display: block;
+      font-family: var(--display);
+      font-size: 0.72rem;
+      font-style: normal;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.4rem;
+    }
+
+    /* ── Image Strip ── */
+    .image-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1px;
+      background: var(--rule);
+      border: 1px solid var(--rule);
+      margin: 2rem 0;
+      overflow: hidden;
+    }
+    .img-card {
+      display: block;
+      background: var(--surface);
+      text-decoration: none;
+      overflow: hidden;
+    }
+    .img-card img {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+    .img-card:hover img { transform: scale(1.03); }
+    .img-caption {
+      padding: 0.7rem 0.9rem;
+    }
+    .img-source {
+      display: block;
+      font-size: 0.62rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.2rem;
+    }
+    .img-title {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 400;
+      color: var(--ink2);
+      line-height: 1.4;
+    }
+
+    /* ── Rule ── */
+    hr {
+      border: none;
+      border-top: 1px solid var(--rule);
+      margin: 2.5rem 0;
+    }
+
+    /* ── Sections ── */
+    .section { margin: 2.5rem 0; }
+    .section h2 {
+      font-family: var(--display);
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--ink);
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 1.2rem;
+    }
+    .section-body p {
+      font-size: 1.02rem;
+      line-height: 1.8;
+      color: var(--ink2);
+      margin-bottom: 1rem;
+    }
+
+    /* ── Key Takeaway ── */
+    .takeaway {
+      background: var(--ink);
+      color: #f5f0e8;
+      padding: 1.5rem 2rem;
+      margin: 2.5rem 0;
+      font-family: var(--display);
+      font-size: 1.15rem;
+      font-weight: 400;
+      font-style: italic;
+      line-height: 1.55;
+      position: relative;
+    }
+    .takeaway::before {
+      content: '★  KEY TAKEAWAY';
+      display: block;
+      font-family: var(--serif);
+      font-size: 0.65rem;
+      font-style: normal;
+      letter-spacing: 0.18em;
+      color: #c0a882;
+      margin-bottom: 0.6rem;
+    }
+
+    /* ── Sources bar ── */
+    .sources-bar {
+      font-size: 0.72rem;
+      color: var(--ink3);
+      letter-spacing: 0.04em;
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+      padding: 0.6rem 0;
+      margin: 2rem 0;
+    }
+    .sources-bar span { margin-right: 0.5rem; }
+
+    /* ── References ── */
+    .refs-title {
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      margin-bottom: 1rem;
+    }
+    .ref-link {
+      display: flex;
+      gap: 0.7rem;
+      align-items: baseline;
+      padding: 0.5rem 0;
+      border-bottom: 1px solid var(--rule);
+      text-decoration: none;
+      transition: background 0.1s;
+    }
+    .ref-link:hover { background: var(--surface); padding-left: 0.4rem; }
+    .ref-source {
+      font-size: 0.63rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      white-space: nowrap;
+      flex-shrink: 0;
+      width: 130px;
+    }
+    .ref-title {
+      font-size: 0.85rem;
+      color: var(--ink2);
+      line-height: 1.4;
+    }
+
+    /* ── Footer ── */
+    footer {
+      border-top: 3px double var(--ink);
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 1.5rem;
+      text-align: center;
+      font-size: 0.72rem;
+      letter-spacing: 0.06em;
+      color: var(--ink3);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="masthead">
+    <div class="masthead-label">Daily AI & Tech Intelligence</div>
+    <div class="masthead-title">TECH<em>PULSE</em></div>
+    <div class="masthead-date">Monday, December 28, 2026</div>
+  </div>
+
+  <div class="container">
+
+    <div class="tldr">
+      <strong>Today in Brief</strong>
+      Today&#x27;s digest covers 16 significant stories across AI, developer tools, and the tech industry.
+    </div>
+
+    <div class="image-strip">
+            <a class="img-card" href="https://dev.to/ebrahimsamir102/we-let-ai-agents-migrate-our-database-here-is-how-we-checked-their-work-173b" target="_blank" rel="noopener">
+              <img src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F57zce6gxc33q0c1ekkod.png" alt="We let AI agents migrate our database. Here is how we checked their work" loading="lazy" onerror="this.parentElement.style.display='none'" />
+              <div class="img-caption">
+                <span class="img-source">Dev.to AI</span>
+                <span class="img-title">We let AI agents migrate our database. Here is how we checked their wo…</span>
+              </div>
+            </a>
+            <a class="img-card" href="https://dev.to/revanzart/what-each-adobe-header-column-promises-and-how-one-script-honors-that-contract-4lb7" target="_blank" rel="noopener">
+              <img src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Frevanzart-shop.revanzart.workers.dev%2Fpins%2Fmkt-digital-asset-factory-r0.png" alt="What Each Adobe Header Column Promises, And How One Script Honors That Contract" loading="lazy" onerror="this.parentElement.style.display='none'" />
+              <div class="img-caption">
+                <span class="img-source">Dev.to AI</span>
+                <span class="img-title">What Each Adobe Header Column Promises, And How One Script Honors That…</span>
+              </div>
+            </a>
+            <a class="img-card" href="https://dev.to/jstadeusiak/atomic-credit-holds-for-streaming-llms-and-ai-agents-2f8l" target="_blank" rel="noopener">
+              <img src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fziq03oif6jn7qnc7j76h.png" alt="Atomic credit holds for streaming LLMs and AI agents" loading="lazy" onerror="this.parentElement.style.display='none'" />
+              <div class="img-caption">
+                <span class="img-source">Dev.to AI</span>
+                <span class="img-title">Atomic credit holds for streaming LLMs and AI agents</span>
+              </div>
+            </a></div>
+
+    <div class="sources-bar">Sourced from: <span>Dev.to AI</span> · <span>Dev.to Programming</span> · <span>InfoQ</span> · <span>Towards Data Science</span> · <span>GitHub Blog</span> · <span>Hacker News</span></div>
+
+    
+        <div class="section">
+          <h2>AI &amp; ML</h2>
+          <div class="section-body"><p>We let AI agents migrate our database. Here is how we checked their work (Dev.to AI). What Each Adobe Header Column Promises, And How One Script Honors That Contract (Dev.to AI). Atomic credit holds for streaming LLMs and AI agents (Dev.to AI). OpenAI ML Debugging: Can a Falling Loss Hide a Broken GPT? (Dev.to Programming). Zero-Dependency Python Guardrails: Deterministic LLM Truthfulness &amp; Thai PDPA PII Redaction in CI (Dev.to AI).</p></div>
+        </div>
+
+    <div class="takeaway">AI coding agents (LLMs) are inherently probabilistic. Their most dangerous bugs aren&#x27;t the ones that break the build, but the ones that compile successfully while silently altering system behaviour in production.
+
+The real challenge isn&#x27;t context limitations or prompt engineering. It&#x27;s finding a way to achieve deterministic, verifiable, and provable outcomes on top of inherently non-deterministic intelligence.
+
+We had to plan for that when we moved a live .NET 10 application from Gel (formerly EdgeDB) to PostgreSQL. In December 2025, Gel announced that the company was shutting down and that it</div>
+
+    <hr />
+
+    <div class="refs-title">Source Articles (16 crawled)</div>
+    <div class="refs">
+        <a class="ref-link" href="https://dev.to/ebrahimsamir102/we-let-ai-agents-migrate-our-database-here-is-how-we-checked-their-work-173b" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to AI</span>
+          <span class="ref-title">We let AI agents migrate our database. Here is how we checked their work</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/revanzart/what-each-adobe-header-column-promises-and-how-one-script-honors-that-contract-4lb7" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to AI</span>
+          <span class="ref-title">What Each Adobe Header Column Promises, And How One Script Honors That Contract</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/jstadeusiak/atomic-credit-holds-for-streaming-llms-and-ai-agents-2f8l" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to AI</span>
+          <span class="ref-title">Atomic credit holds for streaming LLMs and AI agents</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/prachub/openai-ml-debugging-can-a-falling-loss-hide-a-broken-gpt-1do1" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to Programming</span>
+          <span class="ref-title">OpenAI ML Debugging: Can a Falling Loss Hide a Broken GPT?</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/holyboom_81/zero-dependency-python-guardrails-deterministic-llm-truthfulness-thai-pdpa-pii-redaction-in-ci-2ka9" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to AI</span>
+          <span class="ref-title">Zero-Dependency Python Guardrails: Deterministic LLM Truthfulness &amp; Thai PDPA PII Redaction in CI</span>
+        </a>
+        <a class="ref-link" href="https://www.infoq.com/news/2026/12/lean-code-verification/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener">
+          <span class="ref-source">InfoQ</span>
+          <span class="ref-title">Check the Unprovable: AI and the Lean Theorem Prover Are Transforming Critical Code Verification</span>
+        </a>
+        <a class="ref-link" href="https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/" target="_blank" rel="noopener">
+          <span class="ref-source">Towards Data Science</span>
+          <span class="ref-title">Extraction Models vs. Cheap LLMs: What You Get for the Lower Price</span>
+        </a>
+        <a class="ref-link" href="https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/" target="_blank" rel="noopener">
+          <span class="ref-source">GitHub Blog</span>
+          <span class="ref-title">Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/rodrigodosanjosoliveira/zero-trust-governance-for-ai-coding-agents-in-pure-go-per-agent-rbac-pretooluse-hook-hardening-1egg" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to AI</span>
+          <span class="ref-title">Zero-Trust Governance for AI Coding Agents in Pure Go: Per-Agent RBAC, PreToolUse Hook Hardening, and Tamper-Evident SHA-256 Audit Logs</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/thomasmetz/one-line-in-the-prompt-cut-my-cpu-agents-output-by-47-still-8-of-8-correct-31-faster-1c5k" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to AI</span>
+          <span class="ref-title">One line in the prompt cut my CPU agent&#x27;s output by 47%: still 8 of 8 correct, 31% faster</span>
+        </a>
+        <a class="ref-link" href="https://dev.to/ar9avg/were-burning-compute-to-guard-unlocked-doors-4phf" target="_blank" rel="noopener">
+          <span class="ref-source">Dev.to Programming</span>
+          <span class="ref-title">We&#x27;re Burning Compute to Guard unlocked doors</span>
+        </a>
+        <a class="ref-link" href="https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/" target="_blank" rel="noopener">
+          <span class="ref-source">Towards Data Science</span>
+          <span class="ref-title">One &quot;Equals&quot; Sign Flips Claude&#x27;s ChatGPT-Filename Gap From -26 to +117</span>
+        </a>
+        <a class="ref-link" href="https://twitter.com/centendwiz/status/2137249654743941211" target="_blank" rel="noopener">
+          <span class="ref-source">Hacker News</span>
+          <span class="ref-title">Anthropic is stealing researchers&#x27; work and banning their accounts?</span>
+        </a>
+        <a class="ref-link" href="https://www.infoq.com/podcasts/java-trends-report-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener">
+          <span class="ref-source">InfoQ</span>
+          <span class="ref-title">Podcast: Java Trends Report 2026 - Discussing Insights with Holly Cummins</span>
+        </a>
+        <a class="ref-link" href="https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener">
+          <span class="ref-source">InfoQ</span>
+          <span class="ref-title">Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates</span>
+        </a>
+        <a class="ref-link" href="https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/" target="_blank" rel="noopener">
+          <span class="ref-source">Towards Data Science</span>
+          <span class="ref-title">Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox</span>
+        </a></div>
+
+  </div>
+
+  <footer>
+    TECHPULSE · Generated Monday, December 28, 2026 · 16 articles crawled from 6 sources
+  </footer>
+
+</body>
+</html>
