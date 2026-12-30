@@ -8076,3 +8076,37 @@
 2026-12-29 15:31:00,003  INFO     ────────────────────────────────────────────────────────────
 2026-12-29 15:31:00,003  INFO     Done!  Open: output/index.html
 2026-12-29 15:31:00,003  INFO     Headline: One of My AI Agents Is the Security Lead. It Held Back a Plan I Had Approved.
+2026-12-30 14:47:54,995  INFO     ============================================================
+2026-12-30 14:47:54,995  INFO     TECHPULSE Digest — 2026-12-30 14:47 UTC
+2026-12-30 14:47:54,995  INFO     ============================================================
+2026-12-30 14:47:54,995  INFO     Step 1/3 — Crawling feeds…
+2026-12-30 14:47:55,252  INFO       Hacker News                    → 0 significant articles
+2026-12-30 14:47:55,334  INFO       VentureBeat AI                 → 0 significant articles
+2026-12-30 14:47:55,407  INFO       Ars Technica                   → 0 significant articles
+2026-12-30 14:47:55,901  INFO       The Register AI                → 0 significant articles
+2026-12-30 14:47:56,007  INFO       MIT Tech Review                → 2 significant articles
+2026-12-30 14:47:56,079  INFO       Dev.to AI                      → 2 significant articles
+2026-12-30 14:47:56,251  INFO       Dev.to Programming             → 3 significant articles
+2026-12-30 14:47:56,600  INFO       GitHub Blog                    → 1 significant articles
+2026-12-30 14:47:57,304  INFO       Google Research                → 0 significant articles
+2026-12-30 14:47:57,367  INFO       Reddit r/MachineLearning       → 0 significant articles
+2026-12-30 14:47:57,422  INFO       Reddit r/LocalLLaMA            → 0 significant articles
+2026-12-30 14:47:57,762  INFO       InfoQ                          → 0 significant articles
+2026-12-30 14:47:57,912  INFO       Towards Data Science           → 4 significant articles
+2026-12-30 14:47:58,079  INFO       Wired AI                       → 0 significant articles
+2026-12-30 14:47:58,158  INFO       TechCrunch AI                  → 1 significant articles
+2026-12-30 14:47:58,158  INFO     Fetching images for top articles…
+2026-12-30 14:47:58,218  INFO       🖼  First 14 Days of Field of Work.ai: 13x Search Growth, Source
+2026-12-30 14:47:58,272  INFO       🖼  Teaching three agents one standard: design trails beyond a s
+2026-12-30 14:47:58,407  INFO       🖼  Splitting Plotting, Prose, and Revision Across Late-2026 LLM
+2026-12-30 14:47:58,485  INFO       🖼  Job titles of the future: Neural implant trainer
+2026-12-30 14:47:58,521  INFO       🖼  Running Embeddings Directly in BigQuery on 10K Documents: Wh
+2026-12-30 14:47:58,522  INFO     Total selected: 13 articles from 15 feeds
+2026-12-30 14:47:58,522  INFO     Selected 13 significant articles
+2026-12-30 14:47:58,522  INFO     Step 2/3 — Generating digest…
+2026-12-30 14:47:59,063  WARNING  Groq summarization failed (Client.__init__() got an unexpected keyword argument 'proxies'), using extractive fallback
+2026-12-30 14:47:59,063  WARNING  GROQ_API_KEY not set — using extractive fallback (no LLM)
+2026-12-30 14:47:59,064  INFO     Step 3/3 — Rendering HTML…
+2026-12-30 14:47:59,064  INFO     ────────────────────────────────────────────────────────────
+2026-12-30 14:47:59,065  INFO     Done!  Open: output/index.html
+2026-12-30 14:47:59,065  INFO     Headline: First 14 Days of Field of Work.ai: 13x Search Growth, Source #1 AI Citations, and What Is Still Broken

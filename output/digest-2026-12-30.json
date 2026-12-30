@@ -1,0 +1,145 @@
+{
+  "digest": {
+    "headline": "First 14 Days of Field of Work.ai: 13x Search Growth, Source #1 AI Citations, and What Is Still Broken",
+    "tldr": "Today's digest covers 13 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "First 14 Days of Field of Work.ai: 13x Search Growth, Source #1 AI Citations, and What Is Still Broken (Dev.to Programming). Teaching three agents one standard: design trails beyond a single agent (Dev.to Programming). LLM-Written Prolog Knowledge Bases Beat RAG, 0.968 F1 to 0.861 (Towards Data Science). Splitting Plotting, Prose, and Revision Across Late-2026 LLMs for Long-Form Fiction (Without BYOK Friction) (Dev.to AI). Job titles of the future: Neural implant trainer (MIT Tech Review)."
+      }
+    ],
+    "key_takeaway": "Fourteen days ago I launched Field of Work.ai — an independent technical site benchmarking spatial computing hardware (headsets, AR display glasses, and AI eyewear) specifically for multi-agent software engineering, with $0 in ad spend.\n\nMost launch recaps only show the vanity curve. Here are the exact Day-14 numbers — both what worked faster than expected and the two real bottlenecks still staring us in the face.\n\n\n  \n  \n  What Moved Fast (Dec 15 – Dec 29, $0 Ad Spend)\n\n\n\n\nSearch impression velocity: Up 13.0× in 10 days (98 → 1,277 Google Search impressions between Dec 19 and Dec 29, averagin"
+  },
+  "articles": [
+    {
+      "id": "00aee5e0d7d4",
+      "title": "First 14 Days of Field of Work.ai: 13x Search Growth, Source #1 AI Citations, and What Is Still Broken",
+      "url": "https://dev.to/simonbrownuscpu/first-14-days-of-field-of-workai-13x-search-growth-source-1-ai-citations-and-what-is-still-40b6",
+      "summary": "Fourteen days ago I launched Field of Work.ai — an independent technical site benchmarking spatial computing hardware (headsets, AR display glasses, and AI eyewear) specifically for multi-agent software engineering, with $0 in ad spend.\n\nMost launch recaps only show the vanity curve. Here are the exact Day-14 numbers — both what worked faster than expected and the two real bottlenecks still staring us in the face.\n\n\n  \n  \n  What Moved Fast (Dec 15 – Dec 29, $0 Ad Spend)\n\n\n\n\nSearch impression velocity: Up 13.0× in 10 days (98 → 1,277 Google Search impressions between Dec 19 and Dec 29, averagin",
+      "source": "Dev.to Programming",
+      "published": "2026-12-30T14:19:04+00:00",
+      "score": 4.47,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F588iq41n3j3erfpa12i3.png"
+    },
+    {
+      "id": "4754102a961b",
+      "title": "Teaching three agents one standard: design trails beyond a single agent",
+      "url": "https://dev.to/emecas/teaching-three-agents-one-standard-design-trails-beyond-a-single-agent-5360",
+      "summary": "Design trails worked while one agent kept them. When a second agent wrote its first trail, it missed most of the rules, because they had never left the first agent's memory. Making the standard hold for any agent took a day of short loops, and most of the rules ended up as checks.\n\n\n\nClaude Code kept the first trails\n\nJunie missed the rules\n\nomp was tested without help\n\nMistral Vibe came four days later\n\n\nIn part 3, every trail had been kept by one agent, Claude Code. Its rules had grown one correction at a time: times read from the clock, never guessed; one step for each thing I ask; a decisi",
+      "source": "Dev.to Programming",
+      "published": "2026-12-30T14:26:34+00:00",
+      "score": 3.88,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fblog.emecas.net%2Fdev%2Fpart-4%2Fcover.png"
+    },
+    {
+      "id": "831555ee06f8",
+      "title": "LLM-Written Prolog Knowledge Bases Beat RAG, 0.968 F1 to 0.861",
+      "url": "https://towardsdatascience.com/llm-written-prolog-knowledge-bases-beat-rag-0968-f1-to-0861/",
+      "summary": "Claude encodes text as Prolog facts and SWI-Prolog answers each question with a checkable proof; across 84 formalisms, query grounding mattered most.\nThe post LLM-Written Prolog Knowledge Bases Beat RAG, 0.968 F1 to 0.861 appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-30T14:00:00+00:00",
+      "score": 3.86,
+      "image": null
+    },
+    {
+      "id": "d3bc78ee3c7d",
+      "title": "Splitting Plotting, Prose, and Revision Across Late-2026 LLMs for Long-Form Fiction (Without BYOK Friction)",
+      "url": "https://dev.to/maliangwriter/splitting-plotting-prose-and-revision-across-late-2026-llms-for-long-form-fiction-without-byok-4e99",
+      "summary": "Most model comparisons for fiction still treat writing a novel like a one-prompt contest: feed one opening into five models, read five paragraphs, and pick a winner.\n\nOnce you are drafting a 100,000-word book, that single-model habit breaks down fast. Plotting a ten-chapter mystery arc, writing sharp dialogue between two characters with competing motives, and tightening a messy third draft are three different jobs. The model that gives you the cleanest causal plot beats is often not the model whose prose you want to read for fifty chapters—and the model with the strongest line-by-line voice ge",
+      "source": "Dev.to AI",
+      "published": "2026-12-30T14:37:19+00:00",
+      "score": 3.69,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiwcwgvaqpb3txda59fv3.png"
+    },
+    {
+      "id": "443f8329e5c1",
+      "title": "Job titles of the future: Neural implant trainer",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-12-30T10:00:00+00:00",
+      "score": 3.63,
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/JOVANAMugosa-jf27.jpg?resize=1200,600"
+    },
+    {
+      "id": "d309aed9f11d",
+      "title": "Running Embeddings Directly in BigQuery on 10K Documents: Where In-Warehouse Vector Search Shines",
+      "url": "https://dev.to/ccman82/running-embeddings-directly-in-bigquery-on-10k-documents-where-in-warehouse-vector-search-shines-3ja0",
+      "summary": "Whenever a team asks for semantic search over product tickets or support logs that already live in BigQuery, the first instinct is usually to stand up an external ingestion job, chunk records in Python, and sync them to a separate vector database.\n\nFor medium-sized enterprise tables (tens of thousands to a few million rows), keeping both embedding generation and VECTOR_SEARCH inside BigQuery eliminates an entire sync pipeline.\n\n\n  \n  \n  Minimal SQL pattern without external glue code\n\n\nOnce a Cloud Resource connection is linked to Vertex AI, generating embeddings and querying top-k neighbors st",
+      "source": "Dev.to AI",
+      "published": "2026-12-30T14:33:17+00:00",
+      "score": 3.49,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fap17wye5hjmusv35qtgs.png"
+    },
+    {
+      "id": "6bf98cd9f86b",
+      "title": "My Python Learning Journey – Day 1: Introduction to Python and Fundamentals",
+      "url": "https://dev.to/priyadharshini_elangovan/my-python-learning-journey-day-1-introduction-to-python-and-fundamentals-592n",
+      "summary": "1. Introduction\n\n\nHi everyone!\n\nToday, I started my Python programming learning journey.\n\nMy focus was to understand Python fundamentals, explore its history, learn basic programming concepts, and perform hands-on exercises.\n\nAlong with the learning resources introduced during training, I also explored additional websites to strengthen my understanding and learn from different explanations.\n\n\n  \n  \n  2. Understanding What Python Is\n\n\nI started by visiting the official Python website.\n\nPython is a high-level, interpreted programming language that supports dynamic typing, dynamic semantics, and ",
+      "source": "Dev.to Programming",
+      "published": "2026-12-30T14:16:57+00:00",
+      "score": 3.47,
+      "image": null
+    },
+    {
+      "id": "4666bd97e945",
+      "title": "Affine Transformations and Homography, Explained",
+      "url": "https://towardsdatascience.com/affine-transformations-and-homography-explained/",
+      "summary": "A visual derivation, from simple 2x2 transformations to the eigenvector that gives you the homography matrix\nThe post Affine Transformations and Homography, Explained appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-30T11:45:00+00:00",
+      "score": 3.33,
+      "image": null
+    },
+    {
+      "id": "6be8a29c0906",
+      "title": "A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct",
+      "url": "https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-157x-more-distinct/",
+      "summary": "Testing a storyboard product at three layers — the model, the task, and the agent — exposed retries that hid a 57% first-draw failure rate.\nThe post A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-29T18:00:00+00:00",
+      "score": 2.74,
+      "image": null
+    },
+    {
+      "id": "a2a1b4eb5669",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.\nThe post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog.",
+      "source": "GitHub Blog",
+      "published": "2026-12-29T16:00:00+00:00",
+      "score": 2.73,
+      "image": null
+    },
+    {
+      "id": "4578982f5daa",
+      "title": "Four predictions for cybersecurity in 2027",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-12-29T10:00:00+00:00",
+      "score": 2.7,
+      "image": null
+    },
+    {
+      "id": "bb7cf6f444d2",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-29T15:45:00+00:00",
+      "score": 2.62,
+      "image": null
+    },
+    {
+      "id": "7534157827d2",
+      "title": "Estimating the True Quality of Your AI Application With an Imperfect LLM Judge",
+      "url": "https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge/",
+      "summary": "How to account for LLM judge errors and uncertainty when measuring product quality\nThe post Estimating the True Quality of Your AI Application With an Imperfect LLM Judge appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-29T16:42:16+00:00",
+      "score": 2.47,
+      "image": null
+    }
+  ]
+}
