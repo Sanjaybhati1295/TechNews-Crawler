@@ -1,0 +1,149 @@
+{
+  "digest": {
+    "headline": "Student Agent Skills: Five Plain-Text AI Agent Skills for Students",
+    "tldr": "Today's digest covers 13 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "Student Agent Skills: Five Plain-Text AI Agent Skills for Students (Dev.to AI). SEO Pulse: Ask Your AI Chat What Changed in Search Console and GA4 (Dev.to AI). TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops (InfoQ). Left on README: See How You Treat Your Coding Agents and What They Cost (Dev.to Programming). If You Have Unused Codex or Claude Tokens, You MUST Do This (Dev.to Programming)."
+      },
+      {
+        "title": "Other Tech",
+        "body": "Coding agents, automation, and Git under the hood: Top blog posts of 2026 (GitHub Blog)."
+      }
+    ],
+    "key_takeaway": "Student Agent Skills launched on 31 December 2026. It is a set of five plain-text AI agent skills made for students.\n\n\n  \n  \n  Why plain text?\n\n\nA skill written in plain text can be read, edited, and shared. A student can open the file, see exactly what the agent is told to do, and change it. That beats a black-box study app.\n\n\n  \n  \n  How a student might use them\n\n\n\nPick the skill that matches the task, like summarising notes.\nRead the instructions before running it.\nChange the parts that do not fit your subject.\nKeep your own notes as the source, so answers stay grounded.\n\n\n\n  \n  \n  What to "
+  },
+  "articles": [
+    {
+      "id": "e0020d0e3be3",
+      "title": "Student Agent Skills: Five Plain-Text AI Agent Skills for Students",
+      "url": "https://dev.to/arhan_khan/student-agent-skills-five-plain-text-ai-agent-skills-for-students-44im",
+      "summary": "Student Agent Skills launched on 31 December 2026. It is a set of five plain-text AI agent skills made for students.\n\n\n  \n  \n  Why plain text?\n\n\nA skill written in plain text can be read, edited, and shared. A student can open the file, see exactly what the agent is told to do, and change it. That beats a black-box study app.\n\n\n  \n  \n  How a student might use them\n\n\n\nPick the skill that matches the task, like summarising notes.\nRead the instructions before running it.\nChange the parts that do not fit your subject.\nKeep your own notes as the source, so answers stay grounded.\n\n\n\n  \n  \n  What to ",
+      "source": "Dev.to AI",
+      "published": "2026-12-31T14:54:01+00:00",
+      "score": 4.3,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2eoqbirov1dde2qsrmjr.png"
+    },
+    {
+      "id": "52acde67c932",
+      "title": "SEO Pulse: Ask Your AI Chat What Changed in Search Console and GA4",
+      "url": "https://dev.to/arhan_khan/seo-pulse-ask-your-ai-chat-what-changed-in-search-console-and-ga4-bp",
+      "summary": "SEO Pulse launched on 31 December 2026. It lets you ask your AI chat what changed in Google Search Console and GA4.\n\n\n  \n  \n  Why ask instead of clicking?\n\n\nSearch Console answers most questions, but finding the right report takes time. Asking which pages lost clicks this week, in plain words, is faster for a site owner who checks once a week.\n\n\n  \n  \n  Questions worth asking\n\n\n\nWhich pages gained impressions but no clicks?\nWhich queries moved from page one to page two?\nDid traffic drop after the last deploy?\nWhich article should I update first?\n\n\n\n  \n  \n  What to check\n\n\nYou are connecting an",
+      "source": "Dev.to AI",
+      "published": "2026-12-31T14:54:32+00:00",
+      "score": 4.1,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy6abjs0vqekfade302ni.png"
+    },
+    {
+      "id": "2d0b88ca614a",
+      "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+      "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, macOS and Linux desktops. By Craig Risi",
+      "source": "InfoQ",
+      "published": "2026-12-31T12:00:00+00:00",
+      "score": 4.03,
+      "image": "https://res.infoq.com/news/2026/12/testmu-ai-embody/en/headerimage/generatedHeaderImage-1797946571695.jpg"
+    },
+    {
+      "id": "7c0783153ff2",
+      "title": "Left on README: See How You Treat Your Coding Agents and What They Cost",
+      "url": "https://dev.to/arhan_khan/left-on-readme-see-how-you-treat-your-coding-agents-and-what-they-cost-2ngi",
+      "summary": "Left on README launched on Product Hunt on 31 December 2026 and picked up 139 upvotes. It shows how you treat your coding agents and what they cost you.\n\n\n  \n  \n  Why track agent cost?\n\n\nA coding agent can burn through tokens on a task you could have done in ten minutes. Most of us never look at the bill per task. A tool that puts the cost next to the work makes that hard to ignore.\n\n\n  \n  \n  What would you check first?\n\n\n\nWhich agent you use most, and for what kind of task.\nWhat a typical fix costs compared with doing it yourself.\nWhere the agent loops, retries, or reads the same files again.",
+      "source": "Dev.to Programming",
+      "published": "2026-12-31T14:47:34+00:00",
+      "score": 3.99,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fite2map89dpxu7sw2h3s.png"
+    },
+    {
+      "id": "db37768244c7",
+      "title": "If You Have Unused Codex or Claude Tokens, You MUST Do This",
+      "url": "https://dev.to/rentierdigital/if-you-have-unused-codex-or-claude-tokens-you-must-do-this-3c5p",
+      "summary": "Ask your coding agent to pick an old linter warning and prove what could go wrong for a customer.\nWhen I tried this on my catalog app, the job reported 2 categories updated after writing exactly 1.\n\nI’d have been quite happy to see that 2 in a log.\n\nIf someone had complained about a product showing up in the wrong category, that line would have given me a pretty good reason to go looking elsewhere for the bug.\n\nAnd guess which log my AI coding agent would read when I asked it to investigate?\n\n  \n  \n  The warning I’d have skipped\n\n\nA linter reads your code and flags patterns that tend to cause ",
+      "source": "Dev.to Programming",
+      "published": "2026-12-31T14:41:10+00:00",
+      "score": 3.88,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Frentierdigital.xyz%2Fblog-images%2Faudit-eslint-warnings-claude-code-codex-2bf6accd.png"
+    },
+    {
+      "id": "9805b56a8bb0",
+      "title": "I priced Shrooms.md at 94k tokens of context",
+      "url": "https://dev.to/frankchu/i-priced-shroomsmd-at-94k-tokens-of-context-1kod",
+      "summary": "94,000 tokens. That is my estimate for what it costs, in context window, to load the main file of Shrooms.md — a repository that gives AI agents a \"recreational drugs\" skill — which collected 940 GitHub stars in its first 23 hours and hit 649 points on Hacker News. I measured the repository instead of installing it, because the interesting question is not what the skill says. It is what a joke skill costs when it is built like a real one.\n\n\n  \n  \n  The repo, by the numbers\n\n\n\n\n\ncreated                 2026-12-30T15:46Z\nstars at check          940  (~41/hour over 23.2 h)\nHN points              ",
+      "source": "Dev.to AI",
+      "published": "2026-12-31T14:57:57+00:00",
+      "score": 3.7,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Ffrankchu91%2FWhatTechPost%2Fmain%2Fpublished%2F2026-12-31-shrooms-94k-tokens%2Fcover.png"
+    },
+    {
+      "id": "75ef44a9f8ee",
+      "title": "Train a 291M Science LLM From Scratch on a Laptop and $30 of GPUs",
+      "url": "https://towardsdatascience.com/train-a-291m-science-llm-from-scratch-on-a-laptop-and-30-of-gpus/",
+      "summary": "Every run started with a written prediction: pretraining landed on target at 0.864 bits per byte, while SFT and RL taught format but no new knowledge.\nThe post Train a 291M Science LLM From Scratch on a Laptop and $30 of GPUs appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-31T12:00:00+00:00",
+      "score": 3.53,
+      "image": null
+    },
+    {
+      "id": "e30e0dc3c9cc",
+      "title": "182 ms per policy: SingGuard-RSI-4B, audited",
+      "url": "https://dev.to/frankchu/182-ms-per-policy-singguard-rsi-4b-audited-2na6",
+      "summary": "181.96 ms median per policy check, 227.88 ms mean, and 11.62 GB of weights for a model with \"4B\" in the name. That is SingGuard-RSI-4B, a policy-adaptive guardrail from Ant Group's inclusionAI team, posted to Hugging Face on December 29 under Apache-2.0. I audited the checkpoint metadata and the vendor's own numbers; I did not run the model.\n\nThe pitch is genuinely interesting: instead of generating chain-of-thought text and parsing a verdict out of it, the guard reads two logits — the probabilities of the single tokens \"A\" and \"B\" — in one forward pass per policy. No generation, no parser, no",
+      "source": "Dev.to AI",
+      "published": "2026-12-31T14:57:53+00:00",
+      "score": 3.5,
+      "image": null
+    },
+    {
+      "id": "c7c452a9a87a",
+      "title": "Drive index done: 8,387 files mapped, 35 of 35 chain paths found, zero mismatches",
+      "url": "https://dev.to/veknyreai/drive-index-done-8387-files-mapped-35-of-35-chain-paths-found-zero-mismatches-41lc",
+      "summary": "We are building a local AI/stream setup from nothing, on free tools, in public — failures included. This is job 10 of a 13-job overnight chain running on an old laptop (8 GB RAM, no GPU) through a shared mailbox queue. Each job reports, stops idle, and the next one only sends after the report is logged and an update like this one is posted.\n\nDid: a read-only drive index of the media/stream work areas. 8 roots, 708 folders, 8,387 files, 12.45 GiB mapped in a 0.6-second scan. Nothing deleted, moved, renamed, or overwritten — the only new files are the index itself (README 875 lines, plus CSV and",
+      "source": "Dev.to AI",
+      "published": "2026-12-31T14:53:32+00:00",
+      "score": 3.5,
+      "image": null
+    },
+    {
+      "id": "38fd1b18e825",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.\nThe post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog.",
+      "source": "GitHub Blog",
+      "published": "2026-12-30T16:00:00+00:00",
+      "score": 2.52,
+      "image": null
+    },
+    {
+      "id": "831555ee06f8",
+      "title": "LLM-Written Prolog Knowledge Bases Beat RAG, 0.968 F1 to 0.861",
+      "url": "https://towardsdatascience.com/llm-written-prolog-knowledge-bases-beat-rag-0968-f1-to-0861/",
+      "summary": "Claude encodes text as Prolog facts and SWI-Prolog answers each question with a checkable proof; across 84 formalisms, query grounding mattered most.\nThe post LLM-Written Prolog Knowledge Bases Beat RAG, 0.968 F1 to 0.861 appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-30T14:00:00+00:00",
+      "score": 2.51,
+      "image": null
+    },
+    {
+      "id": "443f8329e5c1",
+      "title": "Job titles of the future: Neural implant trainer",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no&#8230;",
+      "source": "MIT Tech Review",
+      "published": "2026-12-30T10:00:00+00:00",
+      "score": 2.29,
+      "image": null
+    },
+    {
+      "id": "4666bd97e945",
+      "title": "Affine Transformations and Homography, Explained",
+      "url": "https://towardsdatascience.com/affine-transformations-and-homography-explained/",
+      "summary": "A visual derivation, from simple 2x2 transformations to the eigenvector that gives you the homography matrix\nThe post Affine Transformations and Homography, Explained appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-30T11:45:00+00:00",
+      "score": 1.99,
+      "image": null
+    }
+  ]
+}
