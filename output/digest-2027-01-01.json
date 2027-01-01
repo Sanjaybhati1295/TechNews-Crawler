@@ -1,0 +1,115 @@
+{
+  "digest": {
+    "headline": "AI Model Releases of December 2026: What to Actually Use in January 2027",
+    "tldr": "Today's digest covers 10 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "AI Model Releases of December 2026: What to Actually Use in January 2027 (Dev.to AI). Grok 5 Beta Explained for Students: Who Can Use It, What It Costs and How to Apply (Dev.to AI). Gemini 3.8 Flash Price Doubles on Jan 1, 2027: What to Switch To (Dev.to AI). Reading Packets with an LLM: Count First, Then Ask (11/30 30/30) (Dev.to AI). 3 Claude Skills Every Data Scientist Needs in 2027 (Towards Data Science)."
+      }
+    ],
+    "key_takeaway": "December 2026 was busy. Here's what shipped, what each model costs on 01gate (30% of official rates), and which fits which workload. This is a price guide, not a quality ranking; I didn't re-run benchmarks for it.\n\n\n  \n  \n  What shipped\n\n\n\n\n\nDate\nRelease\nOn 01gate?\n\n\n\n\nDec 14\nDeepSeek-V4.1-Flash 1214 update, flat pricing 24/7\ndeepseek-v4.1-flash\n\n\nMid-Dec\nGPT-6.3 Astra\ngpt-6.3-astra\n\n\nDec 18\nGemini Helium\nCheck /v1/models\n\n\n\nDec 21\nClaude Opus 5.6 and Sonnet 5.6\n\nclaude-opus-5-6, claude-sonnet-5-6\n\n\n\nJan 1\nGemini Flash promo pricing ends, rates double\nSee rate card\n\n\n\n\nDates come from vendor a"
+  },
+  "articles": [
+    {
+      "id": "b60c1fb28b67",
+      "title": "AI Model Releases of December 2026: What to Actually Use in January 2027",
+      "url": "https://dev.to/01gate-com/ai-model-releases-of-december-2026-what-to-actually-use-in-january-2027-43dd",
+      "summary": "December 2026 was busy. Here's what shipped, what each model costs on 01gate (30% of official rates), and which fits which workload. This is a price guide, not a quality ranking; I didn't re-run benchmarks for it.\n\n\n  \n  \n  What shipped\n\n\n\n\n\nDate\nRelease\nOn 01gate?\n\n\n\n\nDec 14\nDeepSeek-V4.1-Flash 1214 update, flat pricing 24/7\ndeepseek-v4.1-flash\n\n\nMid-Dec\nGPT-6.3 Astra\ngpt-6.3-astra\n\n\nDec 18\nGemini Helium\nCheck /v1/models\n\n\n\nDec 21\nClaude Opus 5.6 and Sonnet 5.6\n\nclaude-opus-5-6, claude-sonnet-5-6\n\n\n\nJan 1\nGemini Flash promo pricing ends, rates double\nSee rate card\n\n\n\n\nDates come from vendor a",
+      "source": "Dev.to AI",
+      "published": "2027-01-01T15:24:56+00:00",
+      "score": 5.0,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5q7wa5xp2cmultfot1zz.png"
+    },
+    {
+      "id": "b059b1f09694",
+      "title": "Grok 5 Beta Explained for Students: Who Can Use It, What It Costs and How to Apply",
+      "url": "https://dev.to/gaurav-08-patel/grok-5-beta-explained-for-students-who-can-use-it-what-it-costs-and-how-to-apply-21j8",
+      "summary": "Grok 5 stopped being only a social media tease overnight. SpaceX Super Intelligence, the company behind Grok, has now published an official announcement, opened an application route for the beta, listed API pricing and shared benchmark results that students can actually check.\n\nThe official announcement is here: https://spacexsi.com/news/grok-5 — I have not used Grok 5 myself, and this post does not pretend otherwise.\n\nEverything below comes from that official announcement, the independent Artificial Analysis evaluation published on 31 December 2026, and reporting on who has access right now. ",
+      "source": "Dev.to AI",
+      "published": "2027-01-01T15:27:19+00:00",
+      "score": 3.8,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fihe0jdyq%2Fproduction%2Fa5786ed8d504dffd697558abf9410c1d043366ed-1600x840.png"
+    },
+    {
+      "id": "d42b61abf8c3",
+      "title": "Gemini 3.8 Flash Price Doubles on Jan 1, 2027: What to Switch To",
+      "url": "https://dev.to/01gate-com/gemini-38-flash-price-doubles-on-jan-1-2027-what-to-switch-to-2595",
+      "summary": "Per Google's published schedule (as reported by third-party trackers), the promotional rate for Gemini Flash models (3.8, 3.7, 3.6) ends on January 1, 2027. If a pipeline runs on gemini-3.8-flash, its bill doubles.\n\n\n\n\nPer 1M tokens (official)\nUntil Dec 31, 2026\nFrom Jan 1, 2027\n\n\n\n\nInput\n$0.75\n$1.50\n\n\nOutput (incl. thinking)\n$3.75\n$7.50\n\n\nCached input\n$0.075\n$0.15\n\n\n\n\nConfirm the final numbers on Google's pricing page; the rest of this post uses them.\n\n\n  \n  \n  Cost per 1,000 tasks (5K input, 1K output tokens each)\n\n\nPrices below are the 01gate rate card (30% of official, per 1M tokens in / o",
+      "source": "Dev.to AI",
+      "published": "2027-01-01T15:24:20+00:00",
+      "score": 3.5,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr41fllrfx6qxzts75ssg.png"
+    },
+    {
+      "id": "c767801affb0",
+      "title": "Reading Packets with an LLM: Count First, Then Ask (11/30 30/30)",
+      "url": "https://dev.to/windexm/reading-packets-with-an-llm-count-first-then-ask-1130-3030-23f1",
+      "summary": "Defensive and educational use, on networks you are authorised to monitor. All captures mentioned here are synthetic.\n\n\nPaste a packet list into a language model and it answers with confidence.\n\nIn our test, a small open model got 11 of 30 answers right that way.\n\nWhen a short script counted first and the model read the summary, it got 30 of 30.\n\nSame model. Same captures. The difference was not intelligence — it was division of labour. This post is about that second way: count, brief, ask, check.\n\n\n  \n  \n  Why the model miscounts\n\n\nA packet list is a counting problem wearing a language costume",
+      "source": "Dev.to AI",
+      "published": "2027-01-01T15:23:32+00:00",
+      "score": 3.5,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu6p27jj51jqjawhgz4dw.png"
+    },
+    {
+      "id": "69e6801a6e75",
+      "title": "3 Claude Skills Every Data Scientist Needs in 2027",
+      "url": "https://towardsdatascience.com/3-claude-skills-every-data-scientist-needs-in-2027/",
+      "summary": "A CLAUDE.md data dictionary, 100 hand-labeled comments scored on precision and recall, and a fresh-session review that hunts for leakage and bad splits.\nThe post 3 Claude Skills Every Data Scientist Needs in 2027 appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2027-01-01T12:00:00+00:00",
+      "score": 3.31,
+      "image": null
+    },
+    {
+      "id": "787488f77b6e",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "source": "TechCrunch AI",
+      "published": "2026-12-31T18:30:00+00:00",
+      "score": 2.93,
+      "image": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797"
+    },
+    {
+      "id": "9b84708413b1",
+      "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+      "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs. It adds append-only event streaming, normalized tool calls, and linked subagent histories. OpenTelemetry mapping is unfinished, and only three agents convert natively. Harbor plans to default to v2.0 from April 1, 2027. By Hien Luu",
+      "source": "InfoQ",
+      "published": "2026-12-31T15:00:00+00:00",
+      "score": 2.84,
+      "image": null
+    },
+    {
+      "id": "2d0b88ca614a",
+      "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+      "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, macOS and Linux desktops. By Craig Risi",
+      "source": "InfoQ",
+      "published": "2026-12-31T12:00:00+00:00",
+      "score": 2.67,
+      "image": null
+    },
+    {
+      "id": "19a1059a5a0c",
+      "title": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
+      "url": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "DBTrail has added PostgreSQL support to its open source database reporting tool. Using logical replication, DBTrail maintains a near-real-time copy of production data in Parquet files, queried through DuckDB, and exposes a PostgreSQL-compatible endpoint for reporting tools. By Renato Losio",
+      "source": "InfoQ",
+      "published": "2026-12-31T19:52:00+00:00",
+      "score": 2.61,
+      "image": null
+    },
+    {
+      "id": "75ef44a9f8ee",
+      "title": "Train a 291M Science LLM From Scratch on a Laptop and $30 of GPUs",
+      "url": "https://towardsdatascience.com/train-a-291m-science-llm-from-scratch-on-a-laptop-and-30-of-gpus/",
+      "summary": "Every run started with a written prediction: pretraining landed on target at 0.864 bits per byte, while SFT and RL taught format but no new knowledge.\nThe post Train a 291M Science LLM From Scratch on a Laptop and $30 of GPUs appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2026-12-31T12:00:00+00:00",
+      "score": 2.17,
+      "image": null
+    }
+  ]
+}
