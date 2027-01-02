@@ -1,0 +1,125 @@
+{
+  "digest": {
+    "headline": "Grok 5 vs Claude Opus 5.6 vs GPT-6.3 Benchmarks: Grok's Price Doubles at 256k",
+    "tldr": "Today's digest covers 11 significant stories across AI, developer tools, and the tech industry.",
+    "sections": [
+      {
+        "title": "AI & ML",
+        "body": "Grok 5 vs Claude Opus 5.6 vs GPT-6.3 Benchmarks: Grok's Price Doubles at 256k (Dev.to Programming). Why a Fast First Answer Can Be the Wrong Goal for an Agent (Dev.to AI). Building an LLM product for children: safety architecture beyond the content filter (Dev.to AI). An order for reviewing a 40-file PR your coding agent wrote (Dev.to AI). Romania: Employees Use AI at Work Twice as Often as Business Owners (INS 2026) (Dev.to AI)."
+      }
+    ],
+    "key_takeaway": "Grok 5 lists at half the input price of Claude Opus 5.6 and under a third of the output price. Once your prompt reaches 256k tokens, though, Grok's rates double, and on a mostly cached agent step with a short reply Claude ends up cheaper.\n\nOn benchmarks, Opus 5.6 wins all three independently run tests in the table below. In SpaceXSI's own launch table, the two models split the rows where both have a score, 7 to 7. And the day before launch, the New York Times reported that SpaceX engineers had covertly used Claude to train Grok.\n\nI haven't run any of these models for this post. The figures com"
+  },
+  "articles": [
+    {
+      "id": "e6f56b1904d2",
+      "title": "Grok 5 vs Claude Opus 5.6 vs GPT-6.3 Benchmarks: Grok's Price Doubles at 256k",
+      "url": "https://dev.to/alanwest/grok-5-vs-claude-opus-56-vs-gpt-63-benchmarks-groks-price-doubles-at-256k-4657",
+      "summary": "Grok 5 lists at half the input price of Claude Opus 5.6 and under a third of the output price. Once your prompt reaches 256k tokens, though, Grok's rates double, and on a mostly cached agent step with a short reply Claude ends up cheaper.\n\nOn benchmarks, Opus 5.6 wins all three independently run tests in the table below. In SpaceXSI's own launch table, the two models split the rows where both have a score, 7 to 7. And the day before launch, the New York Times reported that SpaceX engineers had covertly used Claude to train Grok.\n\nI haven't run any of these models for this post. The figures com",
+      "source": "Dev.to Programming",
+      "published": "2027-01-02T13:40:00+00:00",
+      "score": 4.07,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimages.pexels.com%2Fphotos%2F17489151%2Fpexels-photo-17489151.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26fit%3Dcrop%26h%3D627%26w%3D1200"
+    },
+    {
+      "id": "35faead82b71",
+      "title": "Why a Fast First Answer Can Be the Wrong Goal for an Agent",
+      "url": "https://dev.to/iamthedev/why-a-fast-first-answer-can-be-the-wrong-goal-for-an-agent-44o",
+      "summary": "I can make a hotel assistant look blazingly fast with one line of copy.\n\n“Great, I found your reservation!”\n\nShow that sentence as soon as the customer enters an email address. Start the actual lookup afterward. The first-response chart will look terrific, right up to the moment a guest walks to the front desk with a reservation that hasn't been confirmed.\n\nI'd keep the fast acknowledgment. I'd change what it claims, and I'd give the team a second clock.\n\n\n  \n  \n  What are we asking the customer to do?\n\n\nTake a fictional guest who paid for a room, closed the checkout tab and never saw a confir",
+      "source": "Dev.to AI",
+      "published": "2027-01-02T14:04:01+00:00",
+      "score": 3.69,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fuploads.postiz.com%2FzW6saFatm516TilQiVz2.jpg"
+    },
+    {
+      "id": "42c5fe869c6a",
+      "title": "Building an LLM product for children: safety architecture beyond the content filter",
+      "url": "https://dev.to/naizi_online/building-an-llm-product-for-children-safety-architecture-beyond-the-content-filter-4c92",
+      "summary": "Building an LLM product for children: safety architecture beyond the content filter\n\n\nWhen your users are schoolchildren aged ten to seventeen, \"we added a content filter\" is not a safety architecture. Here's what we actually had to build for a voice AI tutor, and what surprised us along the way.\n\n\n  \n  \n  The threat model is different from adult products\n\n\nAdult-facing LLM safety mostly means: don't produce harmful content. For a children's product, the list is longer and stranger:\n\n\n\nThe child tries to break the tutor's character. Within the first week, students attempted everything: asking ",
+      "source": "Dev.to AI",
+      "published": "2027-01-02T14:03:54+00:00",
+      "score": 3.69,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgoigb0hf68d09gp7huux.png"
+    },
+    {
+      "id": "63e8162ba0c5",
+      "title": "An order for reviewing a 40-file PR your coding agent wrote",
+      "url": "https://dev.to/atomicreps/an-order-for-reviewing-a-40-file-pr-your-coding-agent-wrote-189d",
+      "summary": "Your coding agent opens a pull request: 40 files changed, 2,003 lines added, all checks green. Reading it top to bottom in the order GitHub lists the files is slow, and the files that can hurt you are rarely first in that list. This article gives an order for reviewing a large agent-written PR, with one shell command per step, and makes the step most people skip concrete with a PostgreSQL migration.\n\nEvery command was run on Git 2.54. Replace main with your base branch.\n\n\n  \n  \n  Step 1: see where the lines went\n\n\nBefore you read a single line, see how the change is spread across files:\n\n\n\ngit",
+      "source": "Dev.to AI",
+      "published": "2027-01-02T14:01:02+00:00",
+      "score": 3.69,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnlujgsn66hlv16437bjt.png"
+    },
+    {
+      "id": "432487924a22",
+      "title": "Romania: Employees Use AI at Work Twice as Often as Business Owners (INS 2026)",
+      "url": "https://dev.to/devaland/romania-employees-use-ai-at-work-twice-as-often-as-business-owners-ins-2026-4n67",
+      "summary": "Do business owners in Romania use AI at work? Far less than their employees do. In the 2026 survey of the Romanian national statistics institute (INS), 19.1% of employees used generative AI professionally in the first three months of 2026, against 8% of the self-employed, a group that includes business owners. The owner is also the person who decides which job AI gets in the firm. That gap is the real finding.\n\nI run a small Python and AI automation company, and I read the numbers the way an owner of a firm with 5 to 50 people would. Below: what the survey says, what it does not say, and what ",
+      "source": "Dev.to AI",
+      "published": "2027-01-02T14:00:06+00:00",
+      "score": 3.69,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimages.unsplash.com%2Fphoto-1552664730-d307ca884978%3Fq%3D80%26w%3D2000%26h%3D840%26fit%3Dcrop%26crop%3Dentropy"
+    },
+    {
+      "id": "b533b3e757f7",
+      "title": "ISO Week Numbers Explained: Week 1, Week 53, Year Boundaries and Code",
+      "url": "https://dev.to/pulkitgovrani/iso-week-numbers-explained-week-1-week-53-year-boundaries-and-code-2361",
+      "summary": "January 1, 2027 is a Friday. Ask what week it falls in and you'll get \"week 1\" from one tool and \"week 53 of 2026\" from another. The second answer is correct under ISO 8601, the standard most of Europe, many businesses, and plenty of software use. Week numbers look simple until a report breaks at the turn of the year, so here's how they actually work and how to compute them correctly.\n\n\n  \n  \n  The ISO 8601 rules\n\n\nISO 8601 week numbering has three rules:\n\n\n\nWeeks start on Monday and end on Sunday.\nWeek 1 is the week that contains the year's first Thursday.\n\nEvery week belongs entirely to one ",
+      "source": "Dev.to Programming",
+      "published": "2027-01-02T14:00:00+00:00",
+      "score": 3.69,
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0ioc7pn4cvzwjogvat91.png"
+    },
+    {
+      "id": "3519e81fb4b7",
+      "title": "Keeping Eight AI Tarot Readers in Character Across App, Blog, and X",
+      "url": "https://dev.to/flow_labatelier_09712dbf/keeping-eight-ai-tarot-readers-in-character-across-app-blog-and-x-9ng",
+      "summary": "Ariadne is an app where you talk tarot with eight AI tarot readers. It is built by an indie developer.\n\nThe readers also write. Blog and X posts have nine narrators: the eight readers plus Aoi, a persona for the team behind the app. Their system prompts live in apps/web/lib/server/ai/personas.ts, in both Japanese and English. This post covers how those voices are kept consistent with the app and distinct from each other.\n\n\n  \n  \n  The problem: same character, different voice\n\n\nThe first version, on 2026-04-28, deliberately gave the readers a separate voice for the blog. The reasoning was that ",
+      "source": "Dev.to AI",
+      "published": "2027-01-02T14:00:58+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "24b874732477",
+      "title": "Your model commits to its first word before it knows its last",
+      "url": "https://dev.to/orbytlabs/your-model-commits-to-its-first-word-before-it-knows-its-last-1g1f",
+      "summary": "We ran a summarizer over METR's report on models fabricating work, and it fabricated METR's name: Machine Emergence Research Institute.\n\n\nGeneration is a loop: score every known token, pick one, append it, run again. The pick is not always the top scorer, which is why the same question can give different answers. No step in that loop consults a source.\nTraining leaves weights, not documents. A citation, a case number and an API response all have a shape, and the shape is what gets stored. So a model can hand you a perfectly formatted reference to nothing.\nWe have documented 68 failure modes in",
+      "source": "Dev.to AI",
+      "published": "2027-01-02T14:00:05+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "087638cd6575",
+      "title": "I Gave Claude a Crop Simulator via MCP and Tested It With 93 Evals",
+      "url": "https://towardsdatascience.com/i-gave-claude-a-crop-simulator-via-mcp-and-tested-it-with-93-evals/",
+      "summary": "Small composable tools, actionable errors, and provenance tracking, plus why Claude wasted runs in 10 of 32 attempts on names the server accepted.\nThe post I Gave Claude a Crop Simulator via MCP and Tested It With 93 Evals appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2027-01-02T14:00:00+00:00",
+      "score": 3.49,
+      "image": null
+    },
+    {
+      "id": "d95701d90267",
+      "title": "Presentation: Beyond Benchmarks: How Evaluations Ensure Safety at Scale in LLM Applications",
+      "url": "https://www.infoq.com/presentations/llm-evaluations-healthcare-production/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "summary": "Clara Matos explains how to build a robust, eval-driven lifecycle for LLMs in high-stakes healthcare applications. Drawing from scaling Phoenix, she details how to design representative datasets, align LLM-as-judge prompts with human annotators, enforce custom guardrails, and close the feedback loop between development and production via canary releases and trace observability. By Clara Matos",
+      "source": "InfoQ",
+      "published": "2027-01-01T11:00:00+00:00",
+      "score": 2.69,
+      "image": null
+    },
+    {
+      "id": "69e6801a6e75",
+      "title": "3 Claude Skills Every Data Scientist Needs in 2027",
+      "url": "https://towardsdatascience.com/3-claude-skills-every-data-scientist-needs-in-2027/",
+      "summary": "A CLAUDE.md data dictionary, 100 hand-labeled comments scored on precision and recall, and a fresh-session review that hunts for leakage and bad splits.\nThe post 3 Claude Skills Every Data Scientist Needs in 2027 appeared first on Towards Data Science.",
+      "source": "Towards Data Science",
+      "published": "2027-01-01T12:00:00+00:00",
+      "score": 2.05,
+      "image": null
+    }
+  ]
+}
